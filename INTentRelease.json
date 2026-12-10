@@ -1,14 +1,13 @@
 {
-  "version": "0.3.3",
+  "version": "0.3.4",
   "date": "2026-12-10",
-  "title": "Boss and spell trigger confidence",
+  "title": "Keep previews open and choose bar order",
   "changes": [
-    "Added coloured boss indicators and individual spell confidence: seen live, ID checked or unverified.",
-    "Compared current FojjiCore 4.1.4 and Naowh journal IDs; documented unmatched IDs as research candidates.",
-    "Actual rendered encounter alerts record local evidence; previews and estimated timers cannot promote confidence.",
-    "Timing estimates remain separate from trigger reliability."
+    "Test bars, Test icons and per-boss previews no longer close the settings window.",
+    "Added Appearance > Bar order: next ability at top or bottom, with immediate updates and saved preference.",
+    "Previews render above the settings window; real encounter positioning is unchanged."
   ],
   "install": "Close WoW. Remove the old INTentRaidCues folder (not its SavedVariables). Extract INTentRaidTimers from the ZIP into AddOns, replacing existing files. Restart and click the minimap button or type /irtools.",
-  "status": "Lua 5.1 simulated event/UI tests passed. No saved live raid pulls at release; no boss is claimed fully verified.",
+  "status": "Lua 5.1 simulated preview and sorting tests passed. In-game visual verification remains outstanding.",
   "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools.zip"
 }
