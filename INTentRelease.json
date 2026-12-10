@@ -1,14 +1,13 @@
 {
-  "version": "0.4.0",
+  "version": "0.4.1",
   "date": "2026-12-10",
-  "title": "Selective circular prewarnings",
+  "title": "Personal movement debuff circles",
   "changes": [
-    "Narrowed default circles to four time-critical movement mechanics; requires a non-approximate native countdown.",
-    "Ordinary cast alerts, damage and dispels do not get automatic circles. Existing manual per-spell preferences remain; estimated manual countdowns are marked ~.",
-    "Retained a single centered circle, prioritizing the earliest eligible warning.",
-    "Documented Naowh and Fojji source limitations and per-spell circle reasoning."
+    "Added personal movement debuff circles using readable aura expiration, independent of boss timer state.",
+    "Personal debuffs take priority for the single circle; refresh and dispel update immediately.",
+    "Labels identify actual debuff remaining, not assumed time until impact. No countdown when expiration is hidden."
   ],
   "install": "Close WoW. Remove the old INTentRaidCues folder (not its SavedVariables). Extract INTentRaidTimers from the ZIP into AddOns, replacing existing files. Restart and click the minimap button or type /irtools.",
-  "status": "Lua 5.1 simulated selective defaults, exact-timing requirement and manual override tests passed. No live trigger verification or external preset equivalence claimed.",
+  "status": "Lua 5.1 simulated aura lifecycle, priority and hidden timing tests passed. Actual live aura readability remains unverified.",
   "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools.zip"
 }
