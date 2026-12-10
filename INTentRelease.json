@@ -1,14 +1,14 @@
 {
-  "version": "0.3.1",
+  "version": "0.3.2",
   "date": "2026-12-10",
-  "title": "Cleaner mechanics navigation and alert spacing",
+  "title": "Varied previews and per-boss testing",
   "changes": [
-    "Fixed overlapping large alert icon labels: wider columns, two-line centered labels and a larger gap above timer bars.",
-    "Separated Hyjal Summit, Barrow Deeps and Onyxia into raid tabs with direct boss navigation on the left.",
-    "Replaced red default buttons with a flat dark interface, clearer selected states and readable white text.",
-    "Added enable/disable all for the selected boss, with individual spell IDs available on hover."
+    "General bar and icon tests now choose a different boss and vary sample countdowns.",
+    "Added Test boss and Test icons in the selected boss panel, previewing enabled mechanics for the selected role in batches.",
+    "Sample timer bars become NOW alerts when they expire; Stop test cancels all queued previews.",
+    "Reduced icon spacing from 114 to 96 UI units, with separate centered labels that wrap to three lines."
   ],
   "install": "Close WoW. Remove the old INTentRaidCues folder (not its SavedVariables). Extract INTentRaidTimers from the ZIP into AddOns, replacing existing files. Restart and click the minimap button or type /irtools.",
-  "status": "Lua 5.1 simulated UI and layout-coordinate tests passed. Actual in-game rendering and encounter behavior still require verification.",
+  "status": "Lua 5.1 simulated tests passed for all 19 boss previews, filtering and cancellation. Visual in-game verification remains outstanding; sample timings are not real boss predictions.",
   "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools.zip"
 }
