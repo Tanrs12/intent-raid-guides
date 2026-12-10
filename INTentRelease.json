@@ -1,12 +1,14 @@
 {
-  "version": "0.3.9",
+  "version": "0.4.0",
   "date": "2026-12-10",
-  "title": "One centered circular countdown",
+  "title": "Selective circular prewarnings",
   "changes": [
-    "Limited circular countdowns to one at a time, centered on the existing HUD anchor.",
-    "The earliest eligible countdown wins; the next eligible ring appears when it is due. Other configured timer bars and alerts remain unchanged."
+    "Narrowed default circles to four time-critical movement mechanics; requires a non-approximate native countdown.",
+    "Ordinary cast alerts, damage and dispels do not get automatic circles. Existing manual per-spell preferences remain; estimated manual countdowns are marked ~.",
+    "Retained a single centered circle, prioritizing the earliest eligible warning.",
+    "Documented Naowh and Fojji source limitations and per-spell circle reasoning."
   ],
   "install": "Close WoW. Remove the old INTentRaidCues folder (not its SavedVariables). Extract INTentRaidTimers from the ZIP into AddOns, replacing existing files. Restart and click the minimap button or type /irtools.",
-  "status": "Lua 5.1 simulated simultaneous countdown, handoff, paused and expired timer, and cleanup tests passed. In-game visual verification remains outstanding.",
+  "status": "Lua 5.1 simulated selective defaults, exact-timing requirement and manual override tests passed. No live trigger verification or external preset equivalence claimed.",
   "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools.zip"
 }
