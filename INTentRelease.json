@@ -1,14 +1,14 @@
 {
-  "version": "0.3.2",
+  "version": "0.3.3",
   "date": "2026-12-10",
-  "title": "Varied previews and per-boss testing",
+  "title": "Boss and spell trigger confidence",
   "changes": [
-    "General bar and icon tests now choose a different boss and vary sample countdowns.",
-    "Added Test boss and Test icons in the selected boss panel, previewing enabled mechanics for the selected role in batches.",
-    "Sample timer bars become NOW alerts when they expire; Stop test cancels all queued previews.",
-    "Reduced icon spacing from 114 to 96 UI units, with separate centered labels that wrap to three lines."
+    "Added coloured boss indicators and individual spell confidence: seen live, ID checked or unverified.",
+    "Compared current FojjiCore 4.1.4 and Naowh journal IDs; documented unmatched IDs as research candidates.",
+    "Actual rendered encounter alerts record local evidence; previews and estimated timers cannot promote confidence.",
+    "Timing estimates remain separate from trigger reliability."
   ],
   "install": "Close WoW. Remove the old INTentRaidCues folder (not its SavedVariables). Extract INTentRaidTimers from the ZIP into AddOns, replacing existing files. Restart and click the minimap button or type /irtools.",
-  "status": "Lua 5.1 simulated tests passed for all 19 boss previews, filtering and cancellation. Visual in-game verification remains outstanding; sample timings are not real boss predictions.",
+  "status": "Lua 5.1 simulated event/UI tests passed. No saved live raid pulls at release; no boss is claimed fully verified.",
   "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools.zip"
 }

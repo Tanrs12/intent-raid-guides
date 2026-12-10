@@ -1,5 +1,5 @@
 {
-  "version": "0.3.2",
+  "version": "0.3.3",
   "reviewed": "2026-12-10",
   "notes": "Readable native timeline events take precedence over estimates. Cast starts/channel starts and unmatched successes; personal harmful aura alerts only on verified ID matches. Unknown spells and trigger events recorded, not guessed. Combined timer and subtitle package; per-mechanic filters, settings window and minimap launcher.",
   "sources": [
@@ -28,7 +28,25 @@
           "first": 20,
           "learn": true,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Force of Nature",
+            "ids": [
+              1250316
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1250316
+            ],
+            "naowhIDs": [
+              1250316
+            ],
+            "signature": "e409d4d18f243e0b",
+            "timing": "estimated pull"
+          }
         },
         {
           "name": "Entangling Roots",
@@ -43,7 +61,25 @@
           "personalAura": [
             1250381
           ],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Entangling Roots",
+            "ids": [
+              1250381
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1250381
+            ],
+            "naowhIDs": [
+              1250381
+            ],
+            "signature": "017214945dd31300",
+            "timing": "event only"
+          }
         },
         {
           "name": "Heaven's Wrath",
@@ -57,7 +93,26 @@
           "first": null,
           "learn": true,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Heaven's Wrath",
+            "ids": [
+              1250387,
+              1250396
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1250387
+            ],
+            "naowhIDs": [
+              1250387
+            ],
+            "signature": "7c1f2961ba7d69d9",
+            "timing": "estimated repeat"
+          }
         },
         {
           "name": "Wild Slash",
@@ -70,7 +125,25 @@
           "first": null,
           "learn": true,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Wild Slash",
+            "ids": [
+              1250494
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1250494
+            ],
+            "naowhIDs": [
+              1250494
+            ],
+            "signature": "9e051aaafdf4a7aa",
+            "timing": "estimated repeat"
+          }
         }
       ]
     },
@@ -90,7 +163,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Beseech the Mists",
+            "ids": [
+              1315307
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1315307
+            ],
+            "naowhIDs": [
+              1315307
+            ],
+            "signature": "94ea5023590855ca",
+            "timing": "event only"
+          }
         },
         {
           "name": "Gruesome Wail",
@@ -103,7 +194,25 @@
           "first": null,
           "learn": true,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Gruesome Wail",
+            "ids": [
+              1271848
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1271848
+            ],
+            "naowhIDs": [
+              1271848
+            ],
+            "signature": "be4123d8c20e00dc",
+            "timing": "estimated repeat"
+          }
         },
         {
           "name": "Mournful Blow",
@@ -116,7 +225,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Mournful Blow",
+            "ids": [
+              1306438
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1306438
+            ],
+            "naowhIDs": [
+              1306438
+            ],
+            "signature": "f24b4ca5183f5928",
+            "timing": "event only"
+          }
         }
       ]
     },
@@ -137,7 +264,26 @@
           "first": null,
           "learn": true,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Rotting Spit",
+            "ids": [
+              1263726,
+              1263733
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1263726
+            ],
+            "naowhIDs": [
+              1263726
+            ],
+            "signature": "0f065a58c3d93a9c",
+            "timing": "estimated repeat"
+          }
         },
         {
           "name": "Reeking Miasma",
@@ -152,7 +298,25 @@
           "personalAura": [
             1298627
           ],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Reeking Miasma",
+            "ids": [
+              1298627
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1298627
+            ],
+            "naowhIDs": [
+              1298627
+            ],
+            "signature": "d9438932472fc113",
+            "timing": "event only"
+          }
         },
         {
           "name": "Vicious Bite",
@@ -165,7 +329,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Vicious Bite",
+            "ids": [
+              1263129
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1263129
+            ],
+            "naowhIDs": [
+              1263129
+            ],
+            "signature": "48752543f17a4468",
+            "timing": "event only"
+          }
         },
         {
           "name": "Boiling Scream",
@@ -178,7 +360,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Boiling Scream",
+            "ids": [
+              1263086
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1263086
+            ],
+            "naowhIDs": [
+              1263086
+            ],
+            "signature": "749cbeed30b3df11",
+            "timing": "event only"
+          }
         }
       ]
     },
@@ -198,7 +398,25 @@
           "first": null,
           "learn": true,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Shriek",
+            "ids": [
+              1269546
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1269546
+            ],
+            "naowhIDs": [
+              1269546
+            ],
+            "signature": "ade203015141cf34",
+            "timing": "estimated repeat"
+          }
         },
         {
           "name": "Shrouding Bolt",
@@ -211,7 +429,25 @@
           "first": null,
           "learn": true,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Shrouding Bolt",
+            "ids": [
+              1269404
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1269404
+            ],
+            "naowhIDs": [
+              1269404
+            ],
+            "signature": "13dfc82d79e8af07",
+            "timing": "estimated repeat"
+          }
         },
         {
           "name": "Soul Tether",
@@ -224,7 +460,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Soul Tether",
+            "ids": [
+              1270498
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1270498
+            ],
+            "naowhIDs": [
+              1270498
+            ],
+            "signature": "d5207834bc662a65",
+            "timing": "event only"
+          }
         },
         {
           "name": "Soul Rip",
@@ -237,7 +491,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Soul Rip",
+            "ids": [
+              1269555
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1269555
+            ],
+            "naowhIDs": [],
+            "signature": "883f799c8430e0d8",
+            "timing": "event only"
+          }
         },
         {
           "name": "Tortured Mind",
@@ -252,7 +521,22 @@
           "personalAura": [
             1289435
           ],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Tortured Mind",
+            "ids": [
+              1289435
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1289435
+            ],
+            "naowhIDs": [],
+            "signature": "32b6d63d8952b40d",
+            "timing": "event only"
+          }
         },
         {
           "name": "Haunt",
@@ -265,7 +549,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Haunt",
+            "ids": [
+              1269872
+            ],
+            "sources": [
+              "Naowh journal"
+            ],
+            "fojjiIDs": [],
+            "naowhIDs": [
+              1269872
+            ],
+            "signature": "c71dc9c0188276cd",
+            "timing": "event only"
+          }
         }
       ]
     },
@@ -289,7 +588,25 @@
           "personalAura": [
             1271351
           ],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Lunar Mark",
+            "ids": [
+              1271351
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1271351
+            ],
+            "naowhIDs": [
+              1271351
+            ],
+            "signature": "988eb812044b6348",
+            "timing": "event only"
+          }
         },
         {
           "name": "Lunar Fire",
@@ -304,7 +621,25 @@
           "personalAura": [
             1270650
           ],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Lunar Fire",
+            "ids": [
+              1270650
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1270650
+            ],
+            "naowhIDs": [
+              1270650
+            ],
+            "signature": "ad80b1f160584fd1",
+            "timing": "event only"
+          }
         },
         {
           "name": "Starfall",
@@ -317,7 +652,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Starfall",
+            "ids": [
+              1286114
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1286114
+            ],
+            "naowhIDs": [
+              1286114
+            ],
+            "signature": "a4398afa06258e3e",
+            "timing": "event only"
+          }
         },
         {
           "name": "Lunar Cascade",
@@ -331,7 +684,26 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Lunar Cascade",
+            "ids": [
+              1288388,
+              1294848
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1288388
+            ],
+            "naowhIDs": [
+              1288388
+            ],
+            "signature": "c3647c3d48bd2031",
+            "timing": "event only"
+          }
         },
         {
           "name": "Umbral Mark",
@@ -346,7 +718,25 @@
           "personalAura": [
             1271352
           ],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Umbral Mark",
+            "ids": [
+              1271352
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1271352
+            ],
+            "naowhIDs": [
+              1271352
+            ],
+            "signature": "ddca48b4577be574",
+            "timing": "event only"
+          }
         },
         {
           "name": "Umbral Fire",
@@ -361,7 +751,25 @@
           "personalAura": [
             1270651
           ],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Umbral Fire",
+            "ids": [
+              1270651
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1270651
+            ],
+            "naowhIDs": [
+              1270651
+            ],
+            "signature": "2abe926c5385754f",
+            "timing": "event only"
+          }
         },
         {
           "name": "Singularity",
@@ -374,7 +782,18 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Singularity",
+            "ids": [
+              1293991
+            ],
+            "sources": [],
+            "fojjiIDs": [],
+            "naowhIDs": [],
+            "signature": "0add7e439a53f347",
+            "timing": "event only"
+          }
         }
       ]
     },
@@ -396,7 +815,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Lunar Rage",
+            "ids": [
+              1306794
+            ],
+            "sources": [
+              "Naowh journal"
+            ],
+            "fojjiIDs": [],
+            "naowhIDs": [
+              1306794
+            ],
+            "signature": "a983d6992318f6e9",
+            "timing": "event only"
+          }
         },
         {
           "name": "Lucent Beam",
@@ -409,7 +843,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Lucent Beam",
+            "ids": [
+              1288490
+            ],
+            "sources": [
+              "Naowh journal"
+            ],
+            "fojjiIDs": [],
+            "naowhIDs": [
+              1288490
+            ],
+            "signature": "b1cea7e9864ad5b5",
+            "timing": "event only"
+          }
         },
         {
           "name": "Cyclone",
@@ -422,7 +871,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Cyclone",
+            "ids": [
+              1289916
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1289916
+            ],
+            "naowhIDs": [
+              1289916
+            ],
+            "signature": "0e083ed534f31b8c",
+            "timing": "event only"
+          }
         },
         {
           "name": "Faerie Fire",
@@ -435,7 +902,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Faerie Fire",
+            "ids": [
+              1288561
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1288561
+            ],
+            "naowhIDs": [
+              1288561
+            ],
+            "signature": "f993b940a12cd476",
+            "timing": "event only"
+          }
         },
         {
           "name": "Bloom",
@@ -450,7 +935,22 @@
           "personalAura": [
             1288559
           ],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Bloom",
+            "ids": [
+              1288559
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1288559
+            ],
+            "naowhIDs": [],
+            "signature": "1c85b9912d77fd0e",
+            "timing": "event only"
+          }
         },
         {
           "name": "Enfeeble",
@@ -465,7 +965,22 @@
           "personalAura": [
             1288558
           ],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Enfeeble",
+            "ids": [
+              1288558
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1288558
+            ],
+            "naowhIDs": [],
+            "signature": "1c796957285ceef9",
+            "timing": "event only"
+          }
         },
         {
           "name": "Wither",
@@ -480,7 +995,22 @@
           "personalAura": [
             1288560
           ],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Wither",
+            "ids": [
+              1288560
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1288560
+            ],
+            "naowhIDs": [],
+            "signature": "d91074183288dc15",
+            "timing": "event only"
+          }
         }
       ]
     },
@@ -501,7 +1031,26 @@
           "first": null,
           "learn": true,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Multi-Shot",
+            "ids": [
+              1288961,
+              1289053
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1288961
+            ],
+            "naowhIDs": [
+              1288961
+            ],
+            "signature": "7bf83a4b8eb58c5f",
+            "timing": "estimated repeat"
+          }
         },
         {
           "name": "Freezing Arrow",
@@ -515,7 +1064,23 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Freezing Arrow",
+            "ids": [
+              1288850,
+              1294353
+            ],
+            "sources": [
+              "Naowh journal"
+            ],
+            "fojjiIDs": [],
+            "naowhIDs": [
+              1288850
+            ],
+            "signature": "c59d3eb0fee2115c",
+            "timing": "event only"
+          }
         },
         {
           "name": "Howling Wind",
@@ -528,7 +1093,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Howling Wind",
+            "ids": [
+              1285990
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1285990
+            ],
+            "naowhIDs": [
+              1285990
+            ],
+            "signature": "4ae1781f3a2ba329",
+            "timing": "event only"
+          }
         },
         {
           "name": "Pierce Armor",
@@ -541,7 +1124,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Pierce Armor",
+            "ids": [
+              1288908
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1288908
+            ],
+            "naowhIDs": [
+              1288908
+            ],
+            "signature": "e31596e5da1edef3",
+            "timing": "event only"
+          }
         },
         {
           "name": "Serrated Barb",
@@ -554,7 +1155,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Serrated Barb",
+            "ids": [
+              1287976
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1287976
+            ],
+            "naowhIDs": [
+              1287976
+            ],
+            "signature": "419cc06db4badddf",
+            "timing": "event only"
+          }
         }
       ]
     },
@@ -576,7 +1195,25 @@
           "personalAura": [
             1258747
           ],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Mycosis",
+            "ids": [
+              1258747
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1258747
+            ],
+            "naowhIDs": [
+              1258747
+            ],
+            "signature": "103aadaba9f4ca98",
+            "timing": "event only"
+          }
         },
         {
           "name": "Putrefaction",
@@ -589,7 +1226,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Putrefaction",
+            "ids": [
+              1258974
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1258974
+            ],
+            "naowhIDs": [
+              1258974
+            ],
+            "signature": "86bf9f96d3a4bc0d",
+            "timing": "event only"
+          }
         },
         {
           "name": "Rotting Breath",
@@ -602,7 +1257,25 @@
           "first": null,
           "learn": true,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Rotting Breath",
+            "ids": [
+              1258572
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1258572
+            ],
+            "naowhIDs": [
+              1258572
+            ],
+            "signature": "ae485da8f3011fe7",
+            "timing": "estimated repeat"
+          }
         },
         {
           "name": "Putrid Strike",
@@ -615,7 +1288,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Putrid Strike",
+            "ids": [
+              1258277
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1258277
+            ],
+            "naowhIDs": [],
+            "signature": "e4b3ed190f7c9fed",
+            "timing": "event only"
+          }
         }
       ]
     },
@@ -637,7 +1325,25 @@
           "personalAura": [
             1290729
           ],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Fel Kindling",
+            "ids": [
+              1290729
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1290729
+            ],
+            "naowhIDs": [
+              1290729
+            ],
+            "signature": "8db56708d8d23eb4",
+            "timing": "event only"
+          }
         },
         {
           "name": "Metamorphosis",
@@ -650,7 +1356,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Metamorphosis",
+            "ids": [
+              1291019
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1291019
+            ],
+            "naowhIDs": [
+              1291019
+            ],
+            "signature": "a6df23689b9af21e",
+            "timing": "event only"
+          }
         },
         {
           "name": "Boulder Toss",
@@ -663,7 +1387,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Boulder Toss",
+            "ids": [
+              1291080
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1291080
+            ],
+            "naowhIDs": [
+              1291080
+            ],
+            "signature": "57a2198598191310",
+            "timing": "event only"
+          }
         },
         {
           "name": "Avalanche Wave",
@@ -677,7 +1419,26 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Avalanche Wave",
+            "ids": [
+              1291107,
+              1291138
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1291107
+            ],
+            "naowhIDs": [
+              1291107
+            ],
+            "signature": "0f71fdb15ad0beae",
+            "timing": "event only"
+          }
         },
         {
           "name": "Prismatic Aegis",
@@ -691,7 +1452,26 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Prismatic Aegis",
+            "ids": [
+              1291148,
+              1291152
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1291148
+            ],
+            "naowhIDs": [
+              1291148
+            ],
+            "signature": "f4350d788eebb34a",
+            "timing": "event only"
+          }
         },
         {
           "name": "Curse of the Mountain",
@@ -706,7 +1486,22 @@
           "personalAura": [
             1313152
           ],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Curse of the Mountain",
+            "ids": [
+              1313152
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1313152
+            ],
+            "naowhIDs": [],
+            "signature": "8ad5418f9d1f00f4",
+            "timing": "event only"
+          }
         },
         {
           "name": "Arcane Bloom",
@@ -719,7 +1514,18 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Arcane Bloom",
+            "ids": [
+              1313321
+            ],
+            "sources": [],
+            "fojjiIDs": [],
+            "naowhIDs": [],
+            "signature": "777d3358a893e302",
+            "timing": "event only"
+          }
         }
       ]
     },
@@ -739,7 +1545,25 @@
           "first": null,
           "learn": true,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Charged Shot",
+            "ids": [
+              1272771
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1272771
+            ],
+            "naowhIDs": [
+              1272771
+            ],
+            "signature": "bd4211e3408742c5",
+            "timing": "estimated repeat"
+          }
         },
         {
           "name": "Storm Leap",
@@ -753,7 +1577,23 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Storm Leap",
+            "ids": [
+              1272959,
+              1272962
+            ],
+            "sources": [
+              "Naowh journal"
+            ],
+            "fojjiIDs": [],
+            "naowhIDs": [
+              1272959
+            ],
+            "signature": "9d3e64aaa8f1a935",
+            "timing": "event only"
+          }
         },
         {
           "name": "Ruination",
@@ -768,7 +1608,22 @@
           "personalAura": [
             1272973
           ],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Ruination",
+            "ids": [
+              1272973
+            ],
+            "sources": [
+              "Naowh journal"
+            ],
+            "fojjiIDs": [],
+            "naowhIDs": [
+              1272973
+            ],
+            "signature": "a3b9b4683cf30c87",
+            "timing": "event only"
+          }
         },
         {
           "name": "Elune's Grace",
@@ -781,7 +1636,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Elune's Grace",
+            "ids": [
+              1272794
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1272794
+            ],
+            "naowhIDs": [],
+            "signature": "bf89927c147d4440",
+            "timing": "event only"
+          }
         },
         {
           "name": "Ricochet",
@@ -794,7 +1664,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Ricochet",
+            "ids": [
+              1272758
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1272758
+            ],
+            "naowhIDs": [
+              1272758
+            ],
+            "signature": "3472c2b1e8374aa1",
+            "timing": "event only"
+          }
         },
         {
           "name": "Rupture",
@@ -807,7 +1695,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Rupture",
+            "ids": [
+              1272982
+            ],
+            "sources": [
+              "Naowh journal"
+            ],
+            "fojjiIDs": [],
+            "naowhIDs": [
+              1272982
+            ],
+            "signature": "f6a74e5758f51782",
+            "timing": "event only"
+          }
         }
       ]
     },
@@ -827,7 +1730,18 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Hurricane",
+            "ids": [
+              1289130
+            ],
+            "sources": [],
+            "fojjiIDs": [],
+            "naowhIDs": [],
+            "signature": "9f31679ea78f5ce3",
+            "timing": "event only"
+          }
         },
         {
           "name": "Tranquility",
@@ -840,7 +1754,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Tranquility",
+            "ids": [
+              1280634
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1280634
+            ],
+            "naowhIDs": [],
+            "signature": "e10d5a78da8d270c",
+            "timing": "event only"
+          }
         },
         {
           "name": "Mass Insect Swarm",
@@ -853,7 +1782,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Mass Insect Swarm",
+            "ids": [
+              1289133
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1289133
+            ],
+            "naowhIDs": [],
+            "signature": "a66c20677980af93",
+            "timing": "event only"
+          }
         },
         {
           "name": "Moonfire",
@@ -866,7 +1810,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Moonfire",
+            "ids": [
+              1280468
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1280468
+            ],
+            "naowhIDs": [],
+            "signature": "6d46ee725b5f76ec",
+            "timing": "event only"
+          }
         },
         {
           "name": "Rejuvenation",
@@ -879,7 +1838,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Rejuvenation",
+            "ids": [
+              1280564
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1280564
+            ],
+            "naowhIDs": [],
+            "signature": "9b392e984f49892d",
+            "timing": "event only"
+          }
         }
       ]
     },
@@ -899,7 +1873,22 @@
           "first": null,
           "learn": true,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Breath of Decay",
+            "ids": [
+              1315237
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1315237
+            ],
+            "naowhIDs": [],
+            "signature": "b280a927a55d1b0a",
+            "timing": "estimated repeat"
+          }
         },
         {
           "name": "Emerald Lightning",
@@ -912,7 +1901,18 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Emerald Lightning",
+            "ids": [
+              1270262
+            ],
+            "sources": [],
+            "fojjiIDs": [],
+            "naowhIDs": [],
+            "signature": "ac8cd0c4e9eb015f",
+            "timing": "event only"
+          }
         },
         {
           "name": "Crushing Brambles",
@@ -925,7 +1925,18 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Crushing Brambles",
+            "ids": [
+              1271000
+            ],
+            "sources": [],
+            "fojjiIDs": [],
+            "naowhIDs": [],
+            "signature": "d2d6d5222e6a352e",
+            "timing": "event only"
+          }
         },
         {
           "name": "Crushing Embrace",
@@ -938,7 +1949,18 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Crushing Embrace",
+            "ids": [
+              1334278
+            ],
+            "sources": [],
+            "fojjiIDs": [],
+            "naowhIDs": [],
+            "signature": "ccbe4b2953170589",
+            "timing": "event only"
+          }
         },
         {
           "name": "Unstable Dream",
@@ -952,7 +1974,26 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Unstable Dream",
+            "ids": [
+              1270643,
+              1270810
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1270643
+            ],
+            "naowhIDs": [
+              1270643
+            ],
+            "signature": "76a2fd02c75af94e",
+            "timing": "event only"
+          }
         },
         {
           "name": "Dreamless Waking",
@@ -965,7 +2006,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Dreamless Waking",
+            "ids": [
+              1270648
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1270648
+            ],
+            "naowhIDs": [
+              1270648
+            ],
+            "signature": "6689d7ea88f28ead",
+            "timing": "event only"
+          }
         }
       ]
     },
@@ -985,7 +2044,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Convoke the Spirits",
+            "ids": [
+              1269047
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1269047
+            ],
+            "naowhIDs": [
+              1269047
+            ],
+            "signature": "4d5917864120184c",
+            "timing": "event only"
+          }
         },
         {
           "name": "Wild Form",
@@ -998,7 +2075,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Wild Form",
+            "ids": [
+              1269150
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1269150
+            ],
+            "naowhIDs": [
+              1269150
+            ],
+            "signature": "fce5817ecc8090a9",
+            "timing": "event only"
+          }
         },
         {
           "name": "Dreadful Screech",
@@ -1011,7 +2106,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Dreadful Screech",
+            "ids": [
+              1269585
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1269585
+            ],
+            "naowhIDs": [
+              1269585
+            ],
+            "signature": "830888df29ff3ed4",
+            "timing": "event only"
+          }
         },
         {
           "name": "Dire Laceration",
@@ -1024,7 +2137,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Dire Laceration",
+            "ids": [
+              1269603
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              1269603
+            ],
+            "naowhIDs": [
+              1269603
+            ],
+            "signature": "80839378f20286f9",
+            "timing": "event only"
+          }
         },
         {
           "name": "Savage Slam",
@@ -1037,7 +2168,18 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Savage Slam",
+            "ids": [
+              1269877
+            ],
+            "sources": [],
+            "fojjiIDs": [],
+            "naowhIDs": [],
+            "signature": "8d5ce1961ed60d90",
+            "timing": "event only"
+          }
         },
         {
           "name": "Silken Tomb",
@@ -1050,7 +2192,18 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Silken Tomb",
+            "ids": [
+              1269632
+            ],
+            "sources": [],
+            "fojjiIDs": [],
+            "naowhIDs": [],
+            "signature": "0d30769a3b019be4",
+            "timing": "event only"
+          }
         },
         {
           "name": "Assimilation",
@@ -1063,7 +2216,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Assimilation",
+            "ids": [
+              1269532
+            ],
+            "sources": [
+              "Naowh journal"
+            ],
+            "fojjiIDs": [],
+            "naowhIDs": [
+              1269532
+            ],
+            "signature": "7a954c5e358356da",
+            "timing": "event only"
+          }
         },
         {
           "name": "Chain Lightning",
@@ -1076,7 +2244,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Chain Lightning",
+            "ids": [
+              1269904
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1269904
+            ],
+            "naowhIDs": [],
+            "signature": "7db1b40de06f9e99",
+            "timing": "event only"
+          }
         },
         {
           "name": "Malignancy",
@@ -1091,7 +2274,22 @@
           "personalAura": [
             1269624
           ],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Malignancy",
+            "ids": [
+              1269624
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1269624
+            ],
+            "naowhIDs": [],
+            "signature": "8ab0f9d69b70043b",
+            "timing": "event only"
+          }
         },
         {
           "name": "Kingly Conviction",
@@ -1104,7 +2302,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Kingly Conviction",
+            "ids": [
+              1294510
+            ],
+            "sources": [
+              "Naowh journal"
+            ],
+            "fojjiIDs": [],
+            "naowhIDs": [
+              1294510
+            ],
+            "signature": "fa61d7ea6efa4574",
+            "timing": "event only"
+          }
         },
         {
           "name": "Royal Defiance",
@@ -1117,7 +2330,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Royal Defiance",
+            "ids": [
+              1298874
+            ],
+            "sources": [
+              "Naowh journal"
+            ],
+            "fojjiIDs": [],
+            "naowhIDs": [
+              1298874
+            ],
+            "signature": "e04b3f2d1d195f28",
+            "timing": "event only"
+          }
         }
       ]
     },
@@ -1139,7 +2367,22 @@
           "first": null,
           "learn": true,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Rime Slam",
+            "ids": [
+              1302623
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1302623
+            ],
+            "naowhIDs": [],
+            "signature": "899ea38ce35ee250",
+            "timing": "estimated repeat"
+          }
         },
         {
           "name": "Stalagmite Upheaval",
@@ -1152,7 +2395,18 @@
           "first": null,
           "learn": true,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Stalagmite Upheaval",
+            "ids": [
+              1305105
+            ],
+            "sources": [],
+            "fojjiIDs": [],
+            "naowhIDs": [],
+            "signature": "14d2139c8ba4b0dd",
+            "timing": "estimated repeat"
+          }
         },
         {
           "name": "Snowlder Toss",
@@ -1165,7 +2419,18 @@
           "first": null,
           "learn": true,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Snowlder Toss",
+            "ids": [
+              1302846
+            ],
+            "sources": [],
+            "fojjiIDs": [],
+            "naowhIDs": [],
+            "signature": "d73d3c6121b4a45b",
+            "timing": "estimated repeat"
+          }
         },
         {
           "name": "Blizzard",
@@ -1178,7 +2443,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Blizzard",
+            "ids": [
+              1311628
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1311628
+            ],
+            "naowhIDs": [],
+            "signature": "bd68634420870998",
+            "timing": "event only"
+          }
         },
         {
           "name": "Snowdrift",
@@ -1191,7 +2471,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Snowdrift",
+            "ids": [
+              1305338
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1305338
+            ],
+            "naowhIDs": [],
+            "signature": "35106ca17bf5914b",
+            "timing": "event only"
+          }
         }
       ]
     },
@@ -1211,7 +2506,22 @@
           "first": null,
           "learn": true,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Chain Lightning",
+            "ids": [
+              1302131
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1302131
+            ],
+            "naowhIDs": [],
+            "signature": "e2d638a9196f8cda",
+            "timing": "estimated repeat"
+          }
         },
         {
           "name": "Flame Nova",
@@ -1224,7 +2534,18 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Flame Nova",
+            "ids": [
+              1298920
+            ],
+            "sources": [],
+            "fojjiIDs": [],
+            "naowhIDs": [],
+            "signature": "cf9f797d731dee00",
+            "timing": "event only"
+          }
         },
         {
           "name": "Crushing Waters",
@@ -1237,7 +2558,18 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Crushing Waters",
+            "ids": [
+              1301177
+            ],
+            "sources": [],
+            "fojjiIDs": [],
+            "naowhIDs": [],
+            "signature": "245156ecf70c535a",
+            "timing": "event only"
+          }
         }
       ]
     },
@@ -1257,7 +2589,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Geode Pulse",
+            "ids": [
+              1305867
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1305867
+            ],
+            "naowhIDs": [],
+            "signature": "30d1ea0e8e2bdba3",
+            "timing": "event only"
+          }
         },
         {
           "name": "Crystal Breaker",
@@ -1270,7 +2617,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Crystal Breaker",
+            "ids": [
+              1322304
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1322304
+            ],
+            "naowhIDs": [],
+            "signature": "3382fed29763588b",
+            "timing": "event only"
+          }
         },
         {
           "name": "Unstable Amethyst",
@@ -1283,7 +2645,18 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Unstable Amethyst",
+            "ids": [
+              1306262
+            ],
+            "sources": [],
+            "fojjiIDs": [],
+            "naowhIDs": [],
+            "signature": "8f9f5cb03870df7d",
+            "timing": "event only"
+          }
         }
       ]
     },
@@ -1305,7 +2678,18 @@
           "personalAura": [
             1293537
           ],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Power Overwhelming",
+            "ids": [
+              1293537
+            ],
+            "sources": [],
+            "fojjiIDs": [],
+            "naowhIDs": [],
+            "signature": "b2e844c1979d6f84",
+            "timing": "event only"
+          }
         },
         {
           "name": "Merciless Flood",
@@ -1318,7 +2702,22 @@
           "first": null,
           "learn": true,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Merciless Flood",
+            "ids": [
+              1293569
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1293569
+            ],
+            "naowhIDs": [],
+            "signature": "abf26ca8f35fd989",
+            "timing": "estimated repeat"
+          }
         },
         {
           "name": "Hydraulic Press",
@@ -1331,7 +2730,22 @@
           "first": null,
           "learn": true,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Hydraulic Press",
+            "ids": [
+              1293599
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1293599
+            ],
+            "naowhIDs": [],
+            "signature": "473b3cd862667b87",
+            "timing": "estimated repeat"
+          }
         },
         {
           "name": "Enrage",
@@ -1342,7 +2756,16 @@
           "first": 240,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Enrage",
+            "ids": [],
+            "sources": [],
+            "fojjiIDs": [],
+            "naowhIDs": [],
+            "signature": "8e322780b563fc1a",
+            "timing": "estimated pull"
+          }
         }
       ]
     },
@@ -1364,7 +2787,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Fixate",
+            "ids": [
+              1308207
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              1308207
+            ],
+            "naowhIDs": [],
+            "signature": "433ba5da81485541",
+            "timing": "event only"
+          }
         },
         {
           "name": "Ruinous Blight",
@@ -1379,7 +2817,18 @@
           "personalAura": [
             1292328
           ],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Ruinous Blight",
+            "ids": [
+              1292328
+            ],
+            "sources": [],
+            "fojjiIDs": [],
+            "naowhIDs": [],
+            "signature": "1a0825460d648f4c",
+            "timing": "event only"
+          }
         },
         {
           "name": "Dreadful Pierce",
@@ -1392,7 +2841,18 @@
           "first": null,
           "learn": true,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Dreadful Pierce",
+            "ids": [
+              1292327
+            ],
+            "sources": [],
+            "fojjiIDs": [],
+            "naowhIDs": [],
+            "signature": "4ab80b91cb7d274b",
+            "timing": "estimated repeat"
+          }
         }
       ]
     },
@@ -1412,7 +2872,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Flame Breath",
+            "ids": [
+              18435
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              18435
+            ],
+            "naowhIDs": [
+              18435
+            ],
+            "signature": "e44739a438acca8f",
+            "timing": "event only"
+          }
         },
         {
           "name": "Wing Buffet",
@@ -1425,7 +2903,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Wing Buffet",
+            "ids": [
+              18500
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              18500
+            ],
+            "naowhIDs": [
+              18500
+            ],
+            "signature": "3b97da94873fe049",
+            "timing": "event only"
+          }
         },
         {
           "name": "Knock Away",
@@ -1438,7 +2934,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Knock Away",
+            "ids": [
+              19633
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              19633
+            ],
+            "naowhIDs": [
+              19633
+            ],
+            "signature": "0a4fff7f48a045ea",
+            "timing": "event only"
+          }
         },
         {
           "name": "Fireball",
@@ -1451,7 +2965,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Fireball",
+            "ids": [
+              18392
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              18392
+            ],
+            "naowhIDs": [
+              18392
+            ],
+            "signature": "b6beee64a973de7b",
+            "timing": "event only"
+          }
         },
         {
           "name": "Deep Breath",
@@ -1464,7 +2996,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Deep Breath",
+            "ids": [
+              17086
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              17086
+            ],
+            "naowhIDs": [
+              17086
+            ],
+            "signature": "04dbf5d950c19fa6",
+            "timing": "event only"
+          }
         },
         {
           "name": "Bellowing Roar",
@@ -1477,7 +3027,22 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Bellowing Roar",
+            "ids": [
+              22686
+            ],
+            "sources": [
+              "Fojji journal"
+            ],
+            "fojjiIDs": [
+              22686
+            ],
+            "naowhIDs": [],
+            "signature": "9273527c6263e762",
+            "timing": "event only"
+          }
         },
         {
           "name": "Heated Ground",
@@ -1490,7 +3055,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Heated Ground",
+            "ids": [
+              22191
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              22191
+            ],
+            "naowhIDs": [
+              22191
+            ],
+            "signature": "fbc9ccacef11500c",
+            "timing": "event only"
+          }
         },
         {
           "name": "Tail Sweep",
@@ -1503,7 +3086,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Tail Sweep",
+            "ids": [
+              15847
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              15847
+            ],
+            "naowhIDs": [
+              15847
+            ],
+            "signature": "a247df7e17aba177",
+            "timing": "event only"
+          }
         },
         {
           "name": "Cleave",
@@ -1516,7 +3117,25 @@
           "first": null,
           "learn": false,
           "personalAura": [],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Cleave",
+            "ids": [
+              19983
+            ],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal"
+            ],
+            "fojjiIDs": [
+              19983
+            ],
+            "naowhIDs": [
+              19983
+            ],
+            "signature": "54ba0bafd435c180",
+            "timing": "event only"
+          }
         },
         {
           "name": "Engulfing Flames",
@@ -1531,7 +3150,22 @@
           "personalAura": [
             20019
           ],
-          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "confidence": {
+            "name": "Engulfing Flames",
+            "ids": [
+              20019
+            ],
+            "sources": [
+              "Naowh journal"
+            ],
+            "fojjiIDs": [],
+            "naowhIDs": [
+              20019
+            ],
+            "signature": "b55bc1e3e1a7be4f",
+            "timing": "event only"
+          }
         }
       ]
     }
