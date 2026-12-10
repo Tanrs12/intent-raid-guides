@@ -1,0 +1,14 @@
+{
+  "version": "0.3.0",
+  "date": "2026-12-10",
+  "title": "One addon, one settings window",
+  "changes": [
+    "Merged independent raid timers and BigWigs cue companion.",
+    "Added /irtools settings window and draggable minimap button.",
+    "Added role filters, style controls, bar/icon previews, individual mechanic toggles and fight history.",
+    "Preserved 103 mechanic records, existing settings and local fight recordings."
+  ],
+  "install": "Close WoW. Remove the old INTentRaidCues folder (not its SavedVariables). Extract INTentRaidTimers from the ZIP into AddOns, replacing existing files. Restart and click the minimap button or type /irtools.",
+  "status": "Lua 5.1 simulated tests passed. In-game rendering and encounter behavior still require testing.",
+  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools.zip"
+}
