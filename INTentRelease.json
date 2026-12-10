@@ -1,14 +1,12 @@
 {
-  "version": "0.3.8",
+  "version": "0.3.9",
   "date": "2026-12-10",
-  "title": "Role filters that apply everywhere",
+  "title": "One centered circular countdown",
   "changes": [
-    "Fixed random bar/icon and circular/text tests bypassing the selected role. Role changes refresh active previews.",
-    "Mechanics list now filters to your role, with Show all roles for editing; selected role highlighted with active mechanic count.",
-    "Refined seven role audiences, preserving shared mechanics and class-dependent raid utility.",
-    "Live timer state is retained across role changes so relevant active timers can reappear."
+    "Limited circular countdowns to one at a time, centered on the existing HUD anchor.",
+    "The earliest eligible countdown wins; the next eligible ring appears when it is due. Other configured timer bars and alerts remain unchanged."
   ],
   "install": "Close WoW. Remove the old INTentRaidCues folder (not its SavedVariables). Extract INTentRaidTimers from the ZIP into AddOns, replacing existing files. Restart and click the minimap button or type /irtools.",
-  "status": "Lua 5.1 simulated role, preview, live filter and UI tests passed. Actual in-game and encounter verification remains outstanding.",
+  "status": "Lua 5.1 simulated simultaneous countdown, handoff, paused and expired timer, and cleanup tests passed. In-game visual verification remains outstanding.",
   "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools.zip"
 }
