@@ -1,13 +1,13 @@
 {
-  "version": "0.3.5",
+  "version": "0.3.6",
   "date": "2026-12-10",
-  "title": "Ellesmere HUD editor integration",
+  "title": "HUD Editor in the header",
   "changes": [
-    "Registered separate INTent Raid Bars and INTent Alert Icons in Ellesmere Unlock Mode.",
-    "Added a standalone grid mover with drag, snapping, reset, save and cancel.",
-    "Migrated existing positions without resetting preferences; bars and icons can now be positioned independently."
+    "Moved HUD Editor to the top-right header, with a bright blue primary button visible on every tab.",
+    "Added Reload UI beside HUD Editor and Close.",
+    "Kept Standalone mover and preview controls under Appearance."
   ],
   "install": "Close WoW. Remove the old INTentRaidCues folder (not its SavedVariables). Extract INTentRaidTimers from the ZIP into AddOns, replacing existing files. Restart and click the minimap button or type /irtools.",
-  "status": "Lua 5.1 simulated registration, migration, position and preview tests passed. Actual Ellesmere UI integration and in-game dragging still require verification.",
+  "status": "Lua 5.1 simulated header and button tests passed. In-game visual verification remains outstanding.",
   "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools.zip"
 }
