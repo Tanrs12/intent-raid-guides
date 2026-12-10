@@ -1,7 +1,7 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "reviewed": "2026-12-10",
-  "notes": "First-pull estimates only when documented; repeated predictions are one-shot and reanchored to readable cast starts. Do not equate damage ticks with cast timestamps.",
+  "notes": "Readable native timeline events take precedence over estimates. Cast starts/channel starts and unmatched successes; personal harmful aura alerts only on verified ID matches. Unknown spells and trigger events recorded, not guessed.",
   "sources": [
     "https://classicwowforever.com/boss-guides/bandalar/",
     "https://www.raidlens.gg/forever/bosses",
@@ -26,7 +26,9 @@
           "role": "all",
           "repeat": 60,
           "first": 20,
-          "learn": true
+          "learn": true,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Entangling Roots",
@@ -37,7 +39,11 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": true
+          "learn": true,
+          "personalAura": [
+            1250381
+          ],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Heaven's Wrath",
@@ -49,7 +55,9 @@
           "role": "all",
           "repeat": 61,
           "first": null,
-          "learn": true
+          "learn": true,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Wild Slash",
@@ -60,7 +68,9 @@
           "role": "tank",
           "repeat": 21,
           "first": null,
-          "learn": true
+          "learn": true,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         }
       ]
     },
@@ -78,7 +88,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Gruesome Wail",
@@ -89,7 +101,9 @@
           "role": "heal",
           "repeat": 18,
           "first": null,
-          "learn": true
+          "learn": true,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Mournful Blow",
@@ -100,7 +114,9 @@
           "role": "tank",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         }
       ]
     },
@@ -119,7 +135,9 @@
           "role": "all",
           "repeat": 18,
           "first": null,
-          "learn": true
+          "learn": true,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Reeking Miasma",
@@ -130,7 +148,11 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [
+            1298627
+          ],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Vicious Bite",
@@ -141,7 +163,22 @@
           "role": "tank",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+        },
+        {
+          "name": "Boiling Scream",
+          "ids": [
+            1263086
+          ],
+          "action": "Heal raid damage",
+          "role": "heal",
+          "repeat": null,
+          "first": null,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         }
       ]
     },
@@ -159,7 +196,9 @@
           "role": "all",
           "repeat": 12,
           "first": null,
-          "learn": true
+          "learn": true,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Shrouding Bolt",
@@ -170,7 +209,9 @@
           "role": "tank",
           "repeat": 39,
           "first": null,
-          "learn": true
+          "learn": true,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Soul Tether",
@@ -181,7 +222,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Soul Rip",
@@ -192,7 +235,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Tortured Mind",
@@ -203,7 +248,24 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [
+            1289435
+          ],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+        },
+        {
+          "name": "Haunt",
+          "ids": [
+            1269872
+          ],
+          "action": "Heal raid damage",
+          "role": "heal",
+          "repeat": null,
+          "first": null,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         }
       ]
     },
@@ -223,7 +285,11 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [
+            1271351
+          ],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Lunar Fire",
@@ -234,7 +300,11 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [
+            1270650
+          ],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Starfall",
@@ -245,7 +315,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Lunar Cascade",
@@ -257,7 +329,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Umbral Mark",
@@ -268,7 +342,11 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [
+            1271352
+          ],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Umbral Fire",
@@ -279,7 +357,11 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [
+            1270651
+          ],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Singularity",
@@ -290,7 +372,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         }
       ]
     },
@@ -310,7 +394,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Lucent Beam",
@@ -321,7 +407,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Cyclone",
@@ -332,7 +420,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Faerie Fire",
@@ -343,7 +433,9 @@
           "role": "tank",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Bloom",
@@ -354,7 +446,11 @@
           "role": "heal",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [
+            1288559
+          ],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Enfeeble",
@@ -365,7 +461,11 @@
           "role": "heal",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [
+            1288558
+          ],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Wither",
@@ -376,7 +476,11 @@
           "role": "heal",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [
+            1288560
+          ],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         }
       ]
     },
@@ -395,7 +499,9 @@
           "role": "all",
           "repeat": 21,
           "first": null,
-          "learn": true
+          "learn": true,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Freezing Arrow",
@@ -407,7 +513,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Howling Wind",
@@ -418,7 +526,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Pierce Armor",
@@ -429,7 +539,9 @@
           "role": "tank",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Serrated Barb",
@@ -440,7 +552,9 @@
           "role": "heal",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         }
       ]
     },
@@ -458,7 +572,11 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [
+            1258747
+          ],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Putrefaction",
@@ -469,7 +587,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Rotting Breath",
@@ -480,7 +600,9 @@
           "role": "tank",
           "repeat": 18,
           "first": null,
-          "learn": true
+          "learn": true,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Putrid Strike",
@@ -491,7 +613,9 @@
           "role": "tank",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         }
       ]
     },
@@ -509,7 +633,11 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [
+            1290729
+          ],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Metamorphosis",
@@ -520,7 +648,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Boulder Toss",
@@ -531,7 +661,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Avalanche Wave",
@@ -543,7 +675,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Prismatic Aegis",
@@ -555,7 +689,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Curse of the Mountain",
@@ -566,7 +702,11 @@
           "role": "heal",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [
+            1313152
+          ],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Arcane Bloom",
@@ -577,7 +717,9 @@
           "role": "heal",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         }
       ]
     },
@@ -595,7 +737,9 @@
           "role": "tank",
           "repeat": 18,
           "first": null,
-          "learn": true
+          "learn": true,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Storm Leap",
@@ -607,7 +751,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Ruination",
@@ -618,7 +764,11 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [
+            1272973
+          ],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Elune's Grace",
@@ -629,7 +779,35 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+        },
+        {
+          "name": "Ricochet",
+          "ids": [
+            1272758
+          ],
+          "action": "Spread; heal hit players",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+        },
+        {
+          "name": "Rupture",
+          "ids": [
+            1272982
+          ],
+          "action": "Heal players with bleed",
+          "role": "heal",
+          "repeat": null,
+          "first": null,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         }
       ]
     },
@@ -647,7 +825,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Tranquility",
@@ -658,7 +838,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Mass Insect Swarm",
@@ -669,7 +851,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Moonfire",
@@ -680,7 +864,9 @@
           "role": "heal",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Rejuvenation",
@@ -691,7 +877,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         }
       ]
     },
@@ -709,7 +897,9 @@
           "role": "tank",
           "repeat": 18,
           "first": null,
-          "learn": true
+          "learn": true,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Emerald Lightning",
@@ -720,7 +910,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Crushing Brambles",
@@ -731,7 +923,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Crushing Embrace",
@@ -742,7 +936,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Unstable Dream",
@@ -754,7 +950,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Dreamless Waking",
@@ -765,7 +963,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         }
       ]
     },
@@ -783,7 +983,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Wild Form",
@@ -794,7 +996,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Dreadful Screech",
@@ -805,7 +1009,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Dire Laceration",
@@ -816,7 +1022,9 @@
           "role": "tank",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Savage Slam",
@@ -827,7 +1035,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Silken Tomb",
@@ -838,7 +1048,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Assimilation",
@@ -849,7 +1061,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Chain Lightning",
@@ -860,7 +1074,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Malignancy",
@@ -871,7 +1087,37 @@
           "role": "heal",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [
+            1269624
+          ],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+        },
+        {
+          "name": "Kingly Conviction",
+          "ids": [
+            1294510
+          ],
+          "action": "Stop attacking while immune",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+        },
+        {
+          "name": "Royal Defiance",
+          "ids": [
+            1298874
+          ],
+          "action": "Tank: prepare for higher damage",
+          "role": "tank",
+          "repeat": null,
+          "first": null,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         }
       ]
     },
@@ -891,7 +1137,9 @@
           "role": "tank",
           "repeat": 11,
           "first": null,
-          "learn": true
+          "learn": true,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Stalagmite Upheaval",
@@ -902,7 +1150,9 @@
           "role": "all",
           "repeat": 10,
           "first": null,
-          "learn": true
+          "learn": true,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Snowlder Toss",
@@ -913,7 +1163,9 @@
           "role": "all",
           "repeat": 25,
           "first": null,
-          "learn": true
+          "learn": true,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Blizzard",
@@ -924,7 +1176,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Snowdrift",
@@ -935,7 +1189,9 @@
           "role": "tank",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         }
       ]
     },
@@ -953,7 +1209,9 @@
           "role": "all",
           "repeat": 15,
           "first": null,
-          "learn": true
+          "learn": true,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Flame Nova",
@@ -964,7 +1222,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Crushing Waters",
@@ -975,7 +1235,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         }
       ]
     },
@@ -993,7 +1255,9 @@
           "role": "heal",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Crystal Breaker",
@@ -1004,7 +1268,9 @@
           "role": "tank",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Unstable Amethyst",
@@ -1015,7 +1281,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         }
       ]
     },
@@ -1033,7 +1301,11 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [
+            1293537
+          ],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Merciless Flood",
@@ -1044,7 +1316,9 @@
           "role": "heal",
           "repeat": 28,
           "first": null,
-          "learn": true
+          "learn": true,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Hydraulic Press",
@@ -1055,7 +1329,9 @@
           "role": "tank",
           "repeat": 18,
           "first": null,
-          "learn": true
+          "learn": true,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Enrage",
@@ -1064,7 +1340,9 @@
           "role": "all",
           "repeat": null,
           "first": 240,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         }
       ]
     },
@@ -1084,7 +1362,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Ruinous Blight",
@@ -1095,7 +1375,11 @@
           "role": "heal",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [
+            1292328
+          ],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Dreadful Pierce",
@@ -1106,7 +1390,9 @@
           "role": "tank",
           "repeat": 16,
           "first": null,
-          "learn": true
+          "learn": true,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         }
       ]
     },
@@ -1124,7 +1410,9 @@
           "role": "tank",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Wing Buffet",
@@ -1135,7 +1423,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Knock Away",
@@ -1146,7 +1436,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Fireball",
@@ -1157,7 +1449,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Deep Breath",
@@ -1168,7 +1462,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Bellowing Roar",
@@ -1179,7 +1475,9 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         },
         {
           "name": "Heated Ground",
@@ -1190,9 +1488,166 @@
           "role": "all",
           "repeat": null,
           "first": null,
-          "learn": false
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+        },
+        {
+          "name": "Tail Sweep",
+          "ids": [
+            15847
+          ],
+          "action": "Stay at flanks; avoid tail",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+        },
+        {
+          "name": "Cleave",
+          "ids": [
+            19983
+          ],
+          "action": "Stand at flanks; avoid frontal",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
+        },
+        {
+          "name": "Engulfing Flames",
+          "ids": [
+            20019
+          ],
+          "action": "If marked: move away from others",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false,
+          "personalAura": [
+            20019
+          ],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs"
         }
       ]
+    }
+  ],
+  "journalAudit": [
+    {
+      "boss": "Sylvestris Dusksong",
+      "id": 1272758,
+      "name": "Ricochet",
+      "decision": "watch",
+      "reason": "Action documented by spell record or encounter guide"
+    },
+    {
+      "boss": "Sylvestris Dusksong",
+      "id": 1272982,
+      "name": "Rupture",
+      "decision": "watch",
+      "reason": "Action documented by spell record or encounter guide"
+    },
+    {
+      "boss": "Priestess of the Eclipse",
+      "id": 1271632,
+      "name": "Astral Bulwark",
+      "decision": "observe",
+      "reason": "Record only: exact tactic or trigger not sufficiently established"
+    },
+    {
+      "boss": "The Restoration of Ala'ro",
+      "id": 1307882,
+      "name": "Debilitate",
+      "decision": "observe",
+      "reason": "Record only: exact tactic or trigger not sufficiently established"
+    },
+    {
+      "boss": "The Restoration of Ala'ro",
+      "id": 1293889,
+      "name": "Crystallize",
+      "decision": "observe",
+      "reason": "Record only: exact tactic or trigger not sufficiently established"
+    },
+    {
+      "boss": "The Restoration of Ala'ro",
+      "id": 1286043,
+      "name": "Prismatic Affliction",
+      "decision": "observe",
+      "reason": "Record only: exact tactic or trigger not sufficiently established"
+    },
+    {
+      "boss": "Tracker Stillwind",
+      "id": 1288972,
+      "name": "Enrage",
+      "decision": "observe",
+      "reason": "Record only: exact tactic or trigger not sufficiently established"
+    },
+    {
+      "boss": "Gharalis the Abyssal",
+      "id": 1263086,
+      "name": "Boiling Scream",
+      "decision": "watch",
+      "reason": "Action documented by spell record or encounter guide"
+    },
+    {
+      "boss": "Kathris the Haunted",
+      "id": 1269872,
+      "name": "Haunt",
+      "decision": "watch",
+      "reason": "Action documented by spell record or encounter guide"
+    },
+    {
+      "boss": "Nythus the Dreambound",
+      "id": 1319611,
+      "name": "Emerald Stasis",
+      "decision": "observe",
+      "reason": "Record only: exact tactic or trigger not sufficiently established"
+    },
+    {
+      "boss": "The Wild King",
+      "id": 1294510,
+      "name": "Kingly Conviction",
+      "decision": "watch",
+      "reason": "Action documented by spell record or encounter guide"
+    },
+    {
+      "boss": "The Wild King",
+      "id": 1298874,
+      "name": "Royal Defiance",
+      "decision": "watch",
+      "reason": "Action documented by spell record or encounter guide"
+    },
+    {
+      "boss": "Onyxia",
+      "id": 15847,
+      "name": "Tail Sweep",
+      "decision": "watch",
+      "reason": "Action documented by spell record or encounter guide"
+    },
+    {
+      "boss": "Onyxia",
+      "id": 19983,
+      "name": "Cleave",
+      "decision": "watch",
+      "reason": "Action documented by spell record or encounter guide"
+    },
+    {
+      "boss": "Onyxia",
+      "id": 20019,
+      "name": "Engulfing Flames",
+      "decision": "watch",
+      "reason": "Action documented by spell record or encounter guide"
+    },
+    {
+      "boss": "Onyxia",
+      "id": 20279,
+      "name": "Summon Player",
+      "decision": "observe",
+      "reason": "Record only: exact tactic or trigger not sufficiently established"
     }
   ]
 }
