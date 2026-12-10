@@ -1,13 +1,13 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "date": "2026-12-10",
-  "title": "Personal movement debuff circles",
+  "title": "Personal movement warnings only when debuffed",
   "changes": [
-    "Added personal movement debuff circles using readable aura expiration, independent of boss timer state.",
-    "Personal debuffs take priority for the single circle; refresh and dispel update immediately.",
-    "Labels identify actual debuff remaining, not assumed time until impact. No countdown when expiration is hidden."
+    "Targeted boss casts now use neutral raid bar cues, not personal movement instructions.",
+    "Confirmed player aura triggers personal text, icon, optional speech and real expiration circle; removal clears them.",
+    "Readable identity without duration gives a short personal notice but no invented timer. Unknown personal triggers remain neutral."
   ],
   "install": "Close WoW. Remove the old INTentRaidCues folder (not its SavedVariables). Extract INTentRaidTimers from the ZIP into AddOns, replacing existing files. Restart and click the minimap button or type /irtools.",
-  "status": "Lua 5.1 simulated aura lifecycle, priority and hidden timing tests passed. Actual live aura readability remains unverified.",
+  "status": "Lua 5.1 simulated target filtering, aura lifecycle and TTS tests passed. Live aura readability and targeting still require raid verification.",
   "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools.zip"
 }
