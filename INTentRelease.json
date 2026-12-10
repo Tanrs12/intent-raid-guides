@@ -1,13 +1,14 @@
 {
-  "version": "0.3.6",
+  "version": "0.3.7",
   "date": "2026-12-10",
-  "title": "HUD Editor in the header",
+  "title": "Circular countdowns and central alerts",
   "changes": [
-    "Moved HUD Editor to the top-right header, with a bright blue primary button visible on every tab.",
-    "Added Reload UI beside HUD Editor and Close.",
-    "Kept Standalone mover and preview controls under Appearance."
+    "Added circular countdowns for important upcoming mechanics using existing timers; estimated timings retain the ~ marker.",
+    "Added central action text on observed mechanics, with optional per-mechanic spoken alerts.",
+    "Added independent circular and text HUD movers, test controls, and per-spell Displays settings with configurable advance warning.",
+    "Kept normal bars and icons, confidence tracking, role filters and existing positions."
   ],
   "install": "Close WoW. Remove the old INTentRaidCues folder (not its SavedVariables). Extract INTentRaidTimers from the ZIP into AddOns, replacing existing files. Restart and click the minimap button or type /irtools.",
-  "status": "Lua 5.1 simulated header and button tests passed. In-game visual verification remains outstanding.",
+  "status": "Lua 5.1 simulated display and trigger tests passed. In-game rendering, native cooldown appearance, audio and live encounters still require verification.",
   "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools.zip"
 }
