@@ -1,0 +1,1198 @@
+{
+  "version": "0.1.0",
+  "reviewed": "2026-12-10",
+  "notes": "First-pull estimates only when documented; repeated predictions are one-shot and reanchored to readable cast starts. Do not equate damage ticks with cast timestamps.",
+  "sources": [
+    "https://classicwowforever.com/boss-guides/bandalar/",
+    "https://www.raidlens.gg/forever/bosses",
+    "https://tanrs12.github.io/intent-raid-guides/",
+    "https://www.youtube.com/watch?v=h7NFumzqjhs",
+    "Installed NaowhForever_RaidTools Data/Raids.lua: cast ID cross-check, not timing source"
+  ],
+  "bosses": [
+    {
+      "id": 3337,
+      "name": "Bandalar",
+      "aliases": [
+        "Bandalar, Summit Guardian"
+      ],
+      "spells": [
+        {
+          "name": "Force of Nature",
+          "ids": [
+            1250316
+          ],
+          "action": "Off-tank: bring treants to boss for cleave",
+          "role": "all",
+          "repeat": 60,
+          "first": 20,
+          "learn": true
+        },
+        {
+          "name": "Entangling Roots",
+          "ids": [
+            1250381
+          ],
+          "action": "Dispel up to 5 roots; tank first",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": true
+        },
+        {
+          "name": "Heaven's Wrath",
+          "ids": [
+            1250387,
+            1250396
+          ],
+          "action": "Marked players: spread >10 yd from others",
+          "role": "all",
+          "repeat": 61,
+          "first": null,
+          "learn": true
+        },
+        {
+          "name": "Wild Slash",
+          "ids": [
+            1250494
+          ],
+          "action": "Tank: use a defensive",
+          "role": "tank",
+          "repeat": 21,
+          "first": null,
+          "learn": true
+        }
+      ]
+    },
+    {
+      "id": 3338,
+      "name": "Old Gloomlurker",
+      "aliases": [],
+      "spells": [
+        {
+          "name": "Beseech the Mists",
+          "ids": [
+            1315307
+          ],
+          "action": "Off-tank: hold adds away from boss",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Gruesome Wail",
+          "ids": [
+            1271848
+          ],
+          "action": "Heal raid damage",
+          "role": "heal",
+          "repeat": 18,
+          "first": null,
+          "learn": true
+        },
+        {
+          "name": "Mournful Blow",
+          "ids": [
+            1306438
+          ],
+          "action": "Tank: prepare for heavy damage",
+          "role": "tank",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        }
+      ]
+    },
+    {
+      "id": 3345,
+      "name": "Gharalis the Abyssal",
+      "aliases": [],
+      "spells": [
+        {
+          "name": "Rotting Spit",
+          "ids": [
+            1263726,
+            1263733
+          ],
+          "action": "Move out of acid pools",
+          "role": "all",
+          "repeat": 18,
+          "first": null,
+          "learn": true
+        },
+        {
+          "name": "Reeking Miasma",
+          "ids": [
+            1298627
+          ],
+          "action": "If marked: enter water to clear debuff",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Vicious Bite",
+          "ids": [
+            1263129
+          ],
+          "action": "Tank: use a defensive",
+          "role": "tank",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        }
+      ]
+    },
+    {
+      "id": 3346,
+      "name": "Kathris the Haunted",
+      "aliases": [],
+      "spells": [
+        {
+          "name": "Shriek",
+          "ids": [
+            1269546
+          ],
+          "action": "Interrupt Shriek",
+          "role": "all",
+          "repeat": 12,
+          "first": null,
+          "learn": true
+        },
+        {
+          "name": "Shrouding Bolt",
+          "ids": [
+            1269404
+          ],
+          "action": "Tanks: swap after each bolt",
+          "role": "tank",
+          "repeat": 39,
+          "first": null,
+          "learn": true
+        },
+        {
+          "name": "Soul Tether",
+          "ids": [
+            1270498
+          ],
+          "action": "Melee: stay at max range; kill ghosts",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Soul Rip",
+          "ids": [
+            1269555
+          ],
+          "action": "Drop ghosts together away from boss",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Tortured Mind",
+          "ids": [
+            1289435
+          ],
+          "action": "Decurse up to 7 players",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        }
+      ]
+    },
+    {
+      "id": 3341,
+      "name": "Priestess of the Eclipse",
+      "aliases": [
+        "Anara Chillwind"
+      ],
+      "spells": [
+        {
+          "name": "Lunar Mark",
+          "ids": [
+            1271351
+          ],
+          "action": "6 marked players: move out, then dispel",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Lunar Fire",
+          "ids": [
+            1270650
+          ],
+          "action": "Swap tanks; debuffed tank moves out before dispel",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Starfall",
+          "ids": [
+            1286114
+          ],
+          "action": "Raid: rotate counterclockwise out of stars",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Lunar Cascade",
+          "ids": [
+            1288388,
+            1294848
+          ],
+          "action": "Stay inside arena through knockbacks",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Umbral Mark",
+          "ids": [
+            1271352
+          ],
+          "action": "3 marked players: separate, then dispel",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Umbral Fire",
+          "ids": [
+            1270651
+          ],
+          "action": "Swap tanks; debuffed tank moves out before dispel",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Singularity",
+          "ids": [
+            1293991
+          ],
+          "action": "Run away from centre",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        }
+      ]
+    },
+    {
+      "id": 3342,
+      "name": "The Restoration of Ala'ro",
+      "aliases": [
+        "Elder Minderel"
+      ],
+      "spells": [
+        {
+          "name": "Lunar Rage",
+          "ids": [
+            1306794
+          ],
+          "action": "Switch huntress; melee move out",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Lucent Beam",
+          "ids": [
+            1288490
+          ],
+          "action": "Move out of beam",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Cyclone",
+          "ids": [
+            1289916
+          ],
+          "action": "Dodge cyclone",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Faerie Fire",
+          "ids": [
+            1288561
+          ],
+          "action": "Tank: watch armour debuff",
+          "role": "tank",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Bloom",
+          "ids": [
+            1288559
+          ],
+          "action": "Cleanse poison from up to 5 players",
+          "role": "heal",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Enfeeble",
+          "ids": [
+            1288558
+          ],
+          "action": "Decurse affected players",
+          "role": "heal",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Wither",
+          "ids": [
+            1288560
+          ],
+          "action": "Remove disease",
+          "role": "heal",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        }
+      ]
+    },
+    {
+      "id": 3343,
+      "name": "Tracker Stillwind",
+      "aliases": [],
+      "spells": [
+        {
+          "name": "Multi-Shot",
+          "ids": [
+            1288961,
+            1289053
+          ],
+          "action": "Sidestep frontal cone",
+          "role": "all",
+          "repeat": 21,
+          "first": null,
+          "learn": true
+        },
+        {
+          "name": "Freezing Arrow",
+          "ids": [
+            1288850,
+            1294353
+          ],
+          "action": "Avoid frost traps",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Howling Wind",
+          "ids": [
+            1285990
+          ],
+          "action": "Run against wind; stay inside arena",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Pierce Armor",
+          "ids": [
+            1288908
+          ],
+          "action": "Tank: watch armour debuff",
+          "role": "tank",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Serrated Barb",
+          "ids": [
+            1287976
+          ],
+          "action": "Heal players with bleed",
+          "role": "heal",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        }
+      ]
+    },
+    {
+      "id": 3344,
+      "name": "Ancient of Decay",
+      "aliases": [],
+      "spells": [
+        {
+          "name": "Mycosis",
+          "ids": [
+            1258747
+          ],
+          "action": "Marked players: move out before dispel",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Putrefaction",
+          "ids": [
+            1258974
+          ],
+          "action": "Raid: rotate into clean ground together",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Rotting Breath",
+          "ids": [
+            1258572
+          ],
+          "action": "Tank: use a defensive",
+          "role": "tank",
+          "repeat": 18,
+          "first": null,
+          "learn": true
+        },
+        {
+          "name": "Putrid Strike",
+          "ids": [
+            1258277
+          ],
+          "action": "Tank: use a defensive",
+          "role": "tank",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        }
+      ]
+    },
+    {
+      "id": 3339,
+      "name": "Time-Lost Battalion",
+      "aliases": [],
+      "spells": [
+        {
+          "name": "Fel Kindling",
+          "ids": [
+            1290729
+          ],
+          "action": "Spread; dispel up to 6 Magic debuffs",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Metamorphosis",
+          "ids": [
+            1291019
+          ],
+          "action": "Spread away from nearby players",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Boulder Toss",
+          "ids": [
+            1291080
+          ],
+          "action": "Dodge frontal",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Avalanche Wave",
+          "ids": [
+            1291107,
+            1291138
+          ],
+          "action": "Prepare for knockup; heal raid",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Prismatic Aegis",
+          "ids": [
+            1291148,
+            1291152
+          ],
+          "action": "Break shield; dodge orbs",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Curse of the Mountain",
+          "ids": [
+            1313152
+          ],
+          "action": "Decurse within 5 sec",
+          "role": "heal",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Arcane Bloom",
+          "ids": [
+            1313321
+          ],
+          "action": "Check aura before Magic dispel",
+          "role": "heal",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        }
+      ]
+    },
+    {
+      "id": 3340,
+      "name": "Sylvestris Dusksong",
+      "aliases": [],
+      "spells": [
+        {
+          "name": "Charged Shot",
+          "ids": [
+            1272771
+          ],
+          "action": "Tank: use a defensive",
+          "role": "tank",
+          "repeat": 18,
+          "first": null,
+          "learn": true
+        },
+        {
+          "name": "Storm Leap",
+          "ids": [
+            1272959,
+            1272962
+          ],
+          "action": "Move away from griffin landing spot",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Ruination",
+          "ids": [
+            1272973
+          ],
+          "action": "Decurse up to 8 players within 10 sec",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Elune's Grace",
+          "ids": [
+            1272794
+          ],
+          "action": "Switch DPS to griffin",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        }
+      ]
+    },
+    {
+      "id": 3347,
+      "name": "Council of Thorns",
+      "aliases": [],
+      "spells": [
+        {
+          "name": "Hurricane",
+          "ids": [
+            1289130
+          ],
+          "action": "Move out of Hurricane",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Tranquility",
+          "ids": [
+            1280634
+          ],
+          "action": "Interrupt Tranquility",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Mass Insect Swarm",
+          "ids": [
+            1289133
+          ],
+          "action": "Cleanse poison from up to 10 players",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Moonfire",
+          "ids": [
+            1280468
+          ],
+          "action": "Dispel Moonfire",
+          "role": "heal",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Rejuvenation",
+          "ids": [
+            1280564
+          ],
+          "action": "Purge Rejuvenation from council",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        }
+      ]
+    },
+    {
+      "id": 3348,
+      "name": "Nythus the Dreambound",
+      "aliases": [],
+      "spells": [
+        {
+          "name": "Breath of Decay",
+          "ids": [
+            1315237
+          ],
+          "action": "Tanks: swap at 2 Breath stacks",
+          "role": "tank",
+          "repeat": 18,
+          "first": null,
+          "learn": true
+        },
+        {
+          "name": "Emerald Lightning",
+          "ids": [
+            1270262
+          ],
+          "action": "Spread in small groups; avoid linking groups",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Crushing Brambles",
+          "ids": [
+            1271000
+          ],
+          "action": "Kill brambles to free trapped players",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Crushing Embrace",
+          "ids": [
+            1334278
+          ],
+          "action": "Stun bramble before lethal cast finishes",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Unstable Dream",
+          "ids": [
+            1270643,
+            1270810
+          ],
+          "action": "Heal heavily during dream",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Dreamless Waking",
+          "ids": [
+            1270648
+          ],
+          "action": "Burst boss during 10 sec vulnerability",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        }
+      ]
+    },
+    {
+      "id": 3349,
+      "name": "The Wild King",
+      "aliases": [],
+      "spells": [
+        {
+          "name": "Convoke the Spirits",
+          "ids": [
+            1269047
+          ],
+          "action": "Kite and kill spirits; avoid contact",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Wild Form",
+          "ids": [
+            1269150
+          ],
+          "action": "Tank: stand apart from raid",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Dreadful Screech",
+          "ids": [
+            1269585
+          ],
+          "action": "Break fear; use Tremor Totem",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Dire Laceration",
+          "ids": [
+            1269603
+          ],
+          "action": "Tanks: swap on bleed",
+          "role": "tank",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Savage Slam",
+          "ids": [
+            1269877
+          ],
+          "action": "Move away from boss for slam",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Silken Tomb",
+          "ids": [
+            1269632
+          ],
+          "action": "Stack together; kill webs to free players",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Assimilation",
+          "ids": [
+            1269532
+          ],
+          "action": "Step out of green pools",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Chain Lightning",
+          "ids": [
+            1269904
+          ],
+          "action": "Tank: stay isolated; shamans rotate Grounding",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Malignancy",
+          "ids": [
+            1269624
+          ],
+          "action": "Cleanse poison",
+          "role": "heal",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        }
+      ]
+    },
+    {
+      "id": 3491,
+      "name": "Chillhowl",
+      "aliases": [
+        "Deepscar Matriarch"
+      ],
+      "spells": [
+        {
+          "name": "Rime Slam",
+          "ids": [
+            1302623
+          ],
+          "action": "Tank: use defensive for slam",
+          "role": "tank",
+          "repeat": 11,
+          "first": null,
+          "learn": true
+        },
+        {
+          "name": "Stalagmite Upheaval",
+          "ids": [
+            1305105
+          ],
+          "action": "Spread 5 yd; dodge ice spikes",
+          "role": "all",
+          "repeat": 10,
+          "first": null,
+          "learn": true
+        },
+        {
+          "name": "Snowlder Toss",
+          "ids": [
+            1302846
+          ],
+          "action": "Move away from snowball landing",
+          "role": "all",
+          "repeat": 25,
+          "first": null,
+          "learn": true
+        },
+        {
+          "name": "Blizzard",
+          "ids": [
+            1311628
+          ],
+          "action": "Run away from boss against the pull",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Snowdrift",
+          "ids": [
+            1305338
+          ],
+          "action": "Tank: move boss out of ice",
+          "role": "tank",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        }
+      ]
+    },
+    {
+      "id": 3486,
+      "name": "Elder Tangleclaw",
+      "aliases": [],
+      "spells": [
+        {
+          "name": "Chain Lightning",
+          "ids": [
+            1302131
+          ],
+          "action": "Spread 5 yd from others",
+          "role": "all",
+          "repeat": 15,
+          "first": null,
+          "learn": true
+        },
+        {
+          "name": "Flame Nova",
+          "ids": [
+            1298920
+          ],
+          "action": "Kill Fire Totem first",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Crushing Waters",
+          "ids": [
+            1301177
+          ],
+          "action": "Break bubble to free player; kill Water Totem",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        }
+      ]
+    },
+    {
+      "id": 3484,
+      "name": "Amethrax",
+      "aliases": [],
+      "spells": [
+        {
+          "name": "Geode Pulse",
+          "ids": [
+            1305867
+          ],
+          "action": "Heal raid to full between pulses",
+          "role": "heal",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Crystal Breaker",
+          "ids": [
+            1322304
+          ],
+          "action": "Swap tanks after each hit; face boss into wall",
+          "role": "tank",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Unstable Amethyst",
+          "ids": [
+            1306262
+          ],
+          "action": "Move away from large crystal",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        }
+      ]
+    },
+    {
+      "id": 0,
+      "name": "Well of Sorrow",
+      "aliases": [],
+      "spells": [
+        {
+          "name": "Power Overwhelming",
+          "ids": [
+            1293537
+          ],
+          "action": "Spread 8 yd; clear stacks in green pool when needed",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Merciless Flood",
+          "ids": [
+            1293569
+          ],
+          "action": "Top up raid before cast",
+          "role": "heal",
+          "repeat": 28,
+          "first": null,
+          "learn": true
+        },
+        {
+          "name": "Hydraulic Press",
+          "ids": [
+            1293599
+          ],
+          "action": "Tank: use a defensive",
+          "role": "tank",
+          "repeat": 18,
+          "first": null,
+          "learn": true
+        },
+        {
+          "name": "Enrage",
+          "ids": [],
+          "action": "Kill boss before 4 min",
+          "role": "all",
+          "repeat": null,
+          "first": 240,
+          "learn": false
+        }
+      ]
+    },
+    {
+      "id": 0,
+      "name": "Khalith the Dreadspinner",
+      "aliases": [
+        "Khalith"
+      ],
+      "spells": [
+        {
+          "name": "Fixate",
+          "ids": [
+            1308207
+          ],
+          "action": "Slow Khalith; kite her near Arrax if fixated",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Ruinous Blight",
+          "ids": [
+            1292328
+          ],
+          "action": "Cleanse poison; heal raid",
+          "role": "heal",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Dreadful Pierce",
+          "ids": [
+            1292327
+          ],
+          "action": "Tank: use defensive before hit",
+          "role": "tank",
+          "repeat": 16,
+          "first": null,
+          "learn": true
+        }
+      ]
+    },
+    {
+      "id": 1084,
+      "name": "Onyxia",
+      "aliases": [],
+      "spells": [
+        {
+          "name": "Flame Breath",
+          "ids": [
+            18435
+          ],
+          "action": "Tank: face boss away; use defensive",
+          "role": "tank",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Wing Buffet",
+          "ids": [
+            18500
+          ],
+          "action": "Avoid frontal; tank stays at wall",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Knock Away",
+          "ids": [
+            19633
+          ],
+          "action": "DPS: let tank regain threat",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Fireball",
+          "ids": [
+            18392
+          ],
+          "action": "Spread 8 yd; dodge fire",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Deep Breath",
+          "ids": [
+            17086
+          ],
+          "action": "Run sideways out of flight path",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Bellowing Roar",
+          "ids": [
+            22686
+          ],
+          "action": "Protect tank from fear: Fear Ward/Tremor",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        },
+        {
+          "name": "Heated Ground",
+          "ids": [
+            22191
+          ],
+          "action": "Move off floor cracks",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false
+        }
+      ]
+    }
+  ]
+}
