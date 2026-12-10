@@ -1,5 +1,5 @@
 {
-  "version": "0.3.4",
+  "version": "0.3.5",
   "reviewed": "2026-12-10",
   "notes": "Readable native timeline events take precedence over estimates. Cast starts/channel starts and unmatched successes; personal harmful aura alerts only on verified ID matches. Unknown spells and trigger events recorded, not guessed. Combined timer and subtitle package; per-mechanic filters, settings window and minimap launcher.",
   "sources": [
