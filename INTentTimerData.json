@@ -1,5 +1,5 @@
 {
-  "version": "0.3.7",
+  "version": "0.3.8",
   "reviewed": "2026-12-10",
   "notes": "Readable native timeline events take precedence over estimates. Cast starts/channel starts and unmatched successes; personal harmful aura alerts only on verified ID matches. Unknown spells and trigger events recorded, not guessed. Combined timer and subtitle package; per-mechanic filters, settings window and minimap launcher.",
   "sources": [
@@ -46,7 +46,8 @@
             ],
             "signature": "e409d4d18f243e0b",
             "timing": "estimated pull"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Entangling Roots",
@@ -79,7 +80,8 @@
             ],
             "signature": "017214945dd31300",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Heaven's Wrath",
@@ -112,7 +114,8 @@
             ],
             "signature": "7c1f2961ba7d69d9",
             "timing": "estimated repeat"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Wild Slash",
@@ -143,7 +146,8 @@
             ],
             "signature": "9e051aaafdf4a7aa",
             "timing": "estimated repeat"
-          }
+          },
+          "audience": "tank"
         }
       ]
     },
@@ -181,7 +185,8 @@
             ],
             "signature": "94ea5023590855ca",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Gruesome Wail",
@@ -212,7 +217,8 @@
             ],
             "signature": "be4123d8c20e00dc",
             "timing": "estimated repeat"
-          }
+          },
+          "audience": "heal"
         },
         {
           "name": "Mournful Blow",
@@ -243,7 +249,8 @@
             ],
             "signature": "f24b4ca5183f5928",
             "timing": "event only"
-          }
+          },
+          "audience": "tank"
         }
       ]
     },
@@ -283,7 +290,8 @@
             ],
             "signature": "0f065a58c3d93a9c",
             "timing": "estimated repeat"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Reeking Miasma",
@@ -316,7 +324,8 @@
             ],
             "signature": "d9438932472fc113",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Vicious Bite",
@@ -347,7 +356,8 @@
             ],
             "signature": "48752543f17a4468",
             "timing": "event only"
-          }
+          },
+          "audience": "tank"
         },
         {
           "name": "Boiling Scream",
@@ -378,7 +388,8 @@
             ],
             "signature": "749cbeed30b3df11",
             "timing": "event only"
-          }
+          },
+          "audience": "heal"
         }
       ]
     },
@@ -416,7 +427,8 @@
             ],
             "signature": "ade203015141cf34",
             "timing": "estimated repeat"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Shrouding Bolt",
@@ -447,7 +459,8 @@
             ],
             "signature": "13dfc82d79e8af07",
             "timing": "estimated repeat"
-          }
+          },
+          "audience": "tank"
         },
         {
           "name": "Soul Tether",
@@ -478,7 +491,8 @@
             ],
             "signature": "d5207834bc662a65",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Soul Rip",
@@ -506,7 +520,8 @@
             "naowhIDs": [],
             "signature": "883f799c8430e0d8",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Tortured Mind",
@@ -536,7 +551,8 @@
             "naowhIDs": [],
             "signature": "32b6d63d8952b40d",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Haunt",
@@ -564,7 +580,8 @@
             ],
             "signature": "c71dc9c0188276cd",
             "timing": "event only"
-          }
+          },
+          "audience": "heal"
         }
       ]
     },
@@ -606,7 +623,8 @@
             ],
             "signature": "988eb812044b6348",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Lunar Fire",
@@ -639,7 +657,8 @@
             ],
             "signature": "ad80b1f160584fd1",
             "timing": "event only"
-          }
+          },
+          "audience": "tank,heal"
         },
         {
           "name": "Starfall",
@@ -670,7 +689,8 @@
             ],
             "signature": "a4398afa06258e3e",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Lunar Cascade",
@@ -703,7 +723,8 @@
             ],
             "signature": "c3647c3d48bd2031",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Umbral Mark",
@@ -736,7 +757,8 @@
             ],
             "signature": "ddca48b4577be574",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Umbral Fire",
@@ -769,7 +791,8 @@
             ],
             "signature": "2abe926c5385754f",
             "timing": "event only"
-          }
+          },
+          "audience": "tank,heal"
         },
         {
           "name": "Singularity",
@@ -793,7 +816,8 @@
             "naowhIDs": [],
             "signature": "0add7e439a53f347",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         }
       ]
     },
@@ -830,7 +854,8 @@
             ],
             "signature": "a983d6992318f6e9",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Lucent Beam",
@@ -858,7 +883,8 @@
             ],
             "signature": "b1cea7e9864ad5b5",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Cyclone",
@@ -889,7 +915,8 @@
             ],
             "signature": "0e083ed534f31b8c",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Faerie Fire",
@@ -920,7 +947,8 @@
             ],
             "signature": "f993b940a12cd476",
             "timing": "event only"
-          }
+          },
+          "audience": "tank"
         },
         {
           "name": "Bloom",
@@ -950,7 +978,8 @@
             "naowhIDs": [],
             "signature": "1c85b9912d77fd0e",
             "timing": "event only"
-          }
+          },
+          "audience": "heal"
         },
         {
           "name": "Enfeeble",
@@ -980,7 +1009,8 @@
             "naowhIDs": [],
             "signature": "1c796957285ceef9",
             "timing": "event only"
-          }
+          },
+          "audience": "heal"
         },
         {
           "name": "Wither",
@@ -1010,7 +1040,8 @@
             "naowhIDs": [],
             "signature": "d91074183288dc15",
             "timing": "event only"
-          }
+          },
+          "audience": "heal"
         }
       ]
     },
@@ -1050,7 +1081,8 @@
             ],
             "signature": "7bf83a4b8eb58c5f",
             "timing": "estimated repeat"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Freezing Arrow",
@@ -1080,7 +1112,8 @@
             ],
             "signature": "c59d3eb0fee2115c",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Howling Wind",
@@ -1111,7 +1144,8 @@
             ],
             "signature": "4ae1781f3a2ba329",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Pierce Armor",
@@ -1142,7 +1176,8 @@
             ],
             "signature": "e31596e5da1edef3",
             "timing": "event only"
-          }
+          },
+          "audience": "tank"
         },
         {
           "name": "Serrated Barb",
@@ -1173,7 +1208,8 @@
             ],
             "signature": "419cc06db4badddf",
             "timing": "event only"
-          }
+          },
+          "audience": "heal"
         }
       ]
     },
@@ -1213,7 +1249,8 @@
             ],
             "signature": "103aadaba9f4ca98",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Putrefaction",
@@ -1244,7 +1281,8 @@
             ],
             "signature": "86bf9f96d3a4bc0d",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Rotting Breath",
@@ -1275,7 +1313,8 @@
             ],
             "signature": "ae485da8f3011fe7",
             "timing": "estimated repeat"
-          }
+          },
+          "audience": "tank"
         },
         {
           "name": "Putrid Strike",
@@ -1303,7 +1342,8 @@
             "naowhIDs": [],
             "signature": "e4b3ed190f7c9fed",
             "timing": "event only"
-          }
+          },
+          "audience": "tank"
         }
       ]
     },
@@ -1343,7 +1383,8 @@
             ],
             "signature": "8db56708d8d23eb4",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Metamorphosis",
@@ -1374,7 +1415,8 @@
             ],
             "signature": "a6df23689b9af21e",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Boulder Toss",
@@ -1405,7 +1447,8 @@
             ],
             "signature": "57a2198598191310",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Avalanche Wave",
@@ -1438,7 +1481,8 @@
             ],
             "signature": "0f71fdb15ad0beae",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Prismatic Aegis",
@@ -1471,7 +1515,8 @@
             ],
             "signature": "f4350d788eebb34a",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Curse of the Mountain",
@@ -1501,7 +1546,8 @@
             "naowhIDs": [],
             "signature": "8ad5418f9d1f00f4",
             "timing": "event only"
-          }
+          },
+          "audience": "heal"
         },
         {
           "name": "Arcane Bloom",
@@ -1525,7 +1571,8 @@
             "naowhIDs": [],
             "signature": "777d3358a893e302",
             "timing": "event only"
-          }
+          },
+          "audience": "heal"
         }
       ]
     },
@@ -1563,7 +1610,8 @@
             ],
             "signature": "bd4211e3408742c5",
             "timing": "estimated repeat"
-          }
+          },
+          "audience": "tank"
         },
         {
           "name": "Storm Leap",
@@ -1593,7 +1641,8 @@
             ],
             "signature": "9d3e64aaa8f1a935",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Ruination",
@@ -1623,7 +1672,8 @@
             ],
             "signature": "a3b9b4683cf30c87",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Elune's Grace",
@@ -1651,7 +1701,8 @@
             "naowhIDs": [],
             "signature": "bf89927c147d4440",
             "timing": "event only"
-          }
+          },
+          "audience": "tank,dps"
         },
         {
           "name": "Ricochet",
@@ -1682,7 +1733,8 @@
             ],
             "signature": "3472c2b1e8374aa1",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Rupture",
@@ -1710,7 +1762,8 @@
             ],
             "signature": "f6a74e5758f51782",
             "timing": "event only"
-          }
+          },
+          "audience": "heal"
         }
       ]
     },
@@ -1741,7 +1794,8 @@
             "naowhIDs": [],
             "signature": "9f31679ea78f5ce3",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Tranquility",
@@ -1769,7 +1823,8 @@
             "naowhIDs": [],
             "signature": "e10d5a78da8d270c",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Mass Insect Swarm",
@@ -1797,7 +1852,8 @@
             "naowhIDs": [],
             "signature": "a66c20677980af93",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Moonfire",
@@ -1825,7 +1881,8 @@
             "naowhIDs": [],
             "signature": "6d46ee725b5f76ec",
             "timing": "event only"
-          }
+          },
+          "audience": "heal"
         },
         {
           "name": "Rejuvenation",
@@ -1853,7 +1910,8 @@
             "naowhIDs": [],
             "signature": "9b392e984f49892d",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         }
       ]
     },
@@ -1888,7 +1946,8 @@
             "naowhIDs": [],
             "signature": "b280a927a55d1b0a",
             "timing": "estimated repeat"
-          }
+          },
+          "audience": "tank"
         },
         {
           "name": "Emerald Lightning",
@@ -1912,7 +1971,8 @@
             "naowhIDs": [],
             "signature": "ac8cd0c4e9eb015f",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Crushing Brambles",
@@ -1936,7 +1996,8 @@
             "naowhIDs": [],
             "signature": "d2d6d5222e6a352e",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Crushing Embrace",
@@ -1960,7 +2021,8 @@
             "naowhIDs": [],
             "signature": "ccbe4b2953170589",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Unstable Dream",
@@ -1993,7 +2055,8 @@
             ],
             "signature": "76a2fd02c75af94e",
             "timing": "event only"
-          }
+          },
+          "audience": "heal"
         },
         {
           "name": "Dreamless Waking",
@@ -2024,7 +2087,8 @@
             ],
             "signature": "6689d7ea88f28ead",
             "timing": "event only"
-          }
+          },
+          "audience": "tank,dps"
         }
       ]
     },
@@ -2062,7 +2126,8 @@
             ],
             "signature": "4d5917864120184c",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Wild Form",
@@ -2093,7 +2158,8 @@
             ],
             "signature": "fce5817ecc8090a9",
             "timing": "event only"
-          }
+          },
+          "audience": "tank,heal"
         },
         {
           "name": "Dreadful Screech",
@@ -2124,7 +2190,8 @@
             ],
             "signature": "830888df29ff3ed4",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Dire Laceration",
@@ -2155,7 +2222,8 @@
             ],
             "signature": "80839378f20286f9",
             "timing": "event only"
-          }
+          },
+          "audience": "tank"
         },
         {
           "name": "Savage Slam",
@@ -2179,7 +2247,8 @@
             "naowhIDs": [],
             "signature": "8d5ce1961ed60d90",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Silken Tomb",
@@ -2203,7 +2272,8 @@
             "naowhIDs": [],
             "signature": "0d30769a3b019be4",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Assimilation",
@@ -2231,7 +2301,8 @@
             ],
             "signature": "7a954c5e358356da",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Chain Lightning",
@@ -2259,7 +2330,8 @@
             "naowhIDs": [],
             "signature": "7db1b40de06f9e99",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Malignancy",
@@ -2289,7 +2361,8 @@
             "naowhIDs": [],
             "signature": "8ab0f9d69b70043b",
             "timing": "event only"
-          }
+          },
+          "audience": "heal"
         },
         {
           "name": "Kingly Conviction",
@@ -2317,7 +2390,8 @@
             ],
             "signature": "fa61d7ea6efa4574",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Royal Defiance",
@@ -2345,7 +2419,8 @@
             ],
             "signature": "e04b3f2d1d195f28",
             "timing": "event only"
-          }
+          },
+          "audience": "tank"
         }
       ]
     },
@@ -2382,7 +2457,8 @@
             "naowhIDs": [],
             "signature": "899ea38ce35ee250",
             "timing": "estimated repeat"
-          }
+          },
+          "audience": "tank"
         },
         {
           "name": "Stalagmite Upheaval",
@@ -2406,7 +2482,8 @@
             "naowhIDs": [],
             "signature": "14d2139c8ba4b0dd",
             "timing": "estimated repeat"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Snowlder Toss",
@@ -2430,7 +2507,8 @@
             "naowhIDs": [],
             "signature": "d73d3c6121b4a45b",
             "timing": "estimated repeat"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Blizzard",
@@ -2458,7 +2536,8 @@
             "naowhIDs": [],
             "signature": "bd68634420870998",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Snowdrift",
@@ -2486,7 +2565,8 @@
             "naowhIDs": [],
             "signature": "35106ca17bf5914b",
             "timing": "event only"
-          }
+          },
+          "audience": "tank"
         }
       ]
     },
@@ -2521,7 +2601,8 @@
             "naowhIDs": [],
             "signature": "e2d638a9196f8cda",
             "timing": "estimated repeat"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Flame Nova",
@@ -2545,7 +2626,8 @@
             "naowhIDs": [],
             "signature": "cf9f797d731dee00",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Crushing Waters",
@@ -2569,7 +2651,8 @@
             "naowhIDs": [],
             "signature": "245156ecf70c535a",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         }
       ]
     },
@@ -2604,7 +2687,8 @@
             "naowhIDs": [],
             "signature": "30d1ea0e8e2bdba3",
             "timing": "event only"
-          }
+          },
+          "audience": "heal"
         },
         {
           "name": "Crystal Breaker",
@@ -2632,7 +2716,8 @@
             "naowhIDs": [],
             "signature": "3382fed29763588b",
             "timing": "event only"
-          }
+          },
+          "audience": "tank"
         },
         {
           "name": "Unstable Amethyst",
@@ -2656,7 +2741,8 @@
             "naowhIDs": [],
             "signature": "8f9f5cb03870df7d",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         }
       ]
     },
@@ -2689,7 +2775,8 @@
             "naowhIDs": [],
             "signature": "b2e844c1979d6f84",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Merciless Flood",
@@ -2717,7 +2804,8 @@
             "naowhIDs": [],
             "signature": "abf26ca8f35fd989",
             "timing": "estimated repeat"
-          }
+          },
+          "audience": "heal"
         },
         {
           "name": "Hydraulic Press",
@@ -2745,7 +2833,8 @@
             "naowhIDs": [],
             "signature": "473b3cd862667b87",
             "timing": "estimated repeat"
-          }
+          },
+          "audience": "tank"
         },
         {
           "name": "Enrage",
@@ -2765,7 +2854,8 @@
             "naowhIDs": [],
             "signature": "8e322780b563fc1a",
             "timing": "estimated pull"
-          }
+          },
+          "audience": "all"
         }
       ]
     },
@@ -2802,7 +2892,8 @@
             "naowhIDs": [],
             "signature": "433ba5da81485541",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Ruinous Blight",
@@ -2828,7 +2919,8 @@
             "naowhIDs": [],
             "signature": "1a0825460d648f4c",
             "timing": "event only"
-          }
+          },
+          "audience": "heal"
         },
         {
           "name": "Dreadful Pierce",
@@ -2852,7 +2944,8 @@
             "naowhIDs": [],
             "signature": "4ab80b91cb7d274b",
             "timing": "estimated repeat"
-          }
+          },
+          "audience": "tank"
         }
       ]
     },
@@ -2890,7 +2983,8 @@
             ],
             "signature": "e44739a438acca8f",
             "timing": "event only"
-          }
+          },
+          "audience": "tank"
         },
         {
           "name": "Wing Buffet",
@@ -2921,7 +3015,8 @@
             ],
             "signature": "3b97da94873fe049",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Knock Away",
@@ -2952,7 +3047,8 @@
             ],
             "signature": "0a4fff7f48a045ea",
             "timing": "event only"
-          }
+          },
+          "audience": "tank,dps"
         },
         {
           "name": "Fireball",
@@ -2983,7 +3079,8 @@
             ],
             "signature": "b6beee64a973de7b",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Deep Breath",
@@ -3014,7 +3111,8 @@
             ],
             "signature": "04dbf5d950c19fa6",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Bellowing Roar",
@@ -3042,7 +3140,8 @@
             "naowhIDs": [],
             "signature": "9273527c6263e762",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Heated Ground",
@@ -3073,7 +3172,8 @@
             ],
             "signature": "fbc9ccacef11500c",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Tail Sweep",
@@ -3104,7 +3204,8 @@
             ],
             "signature": "a247df7e17aba177",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Cleave",
@@ -3135,7 +3236,8 @@
             ],
             "signature": "54ba0bafd435c180",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         },
         {
           "name": "Engulfing Flames",
@@ -3165,7 +3267,8 @@
             ],
             "signature": "b55bc1e3e1a7be4f",
             "timing": "event only"
-          }
+          },
+          "audience": "all"
         }
       ]
     }

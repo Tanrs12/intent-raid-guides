@@ -1,14 +1,14 @@
 {
-  "version": "0.3.7",
+  "version": "0.3.8",
   "date": "2026-12-10",
-  "title": "Circular countdowns and central alerts",
+  "title": "Role filters that apply everywhere",
   "changes": [
-    "Added circular countdowns for important upcoming mechanics using existing timers; estimated timings retain the ~ marker.",
-    "Added central action text on observed mechanics, with optional per-mechanic spoken alerts.",
-    "Added independent circular and text HUD movers, test controls, and per-spell Displays settings with configurable advance warning.",
-    "Kept normal bars and icons, confidence tracking, role filters and existing positions."
+    "Fixed random bar/icon and circular/text tests bypassing the selected role. Role changes refresh active previews.",
+    "Mechanics list now filters to your role, with Show all roles for editing; selected role highlighted with active mechanic count.",
+    "Refined seven role audiences, preserving shared mechanics and class-dependent raid utility.",
+    "Live timer state is retained across role changes so relevant active timers can reappear."
   ],
   "install": "Close WoW. Remove the old INTentRaidCues folder (not its SavedVariables). Extract INTentRaidTimers from the ZIP into AddOns, replacing existing files. Restart and click the minimap button or type /irtools.",
-  "status": "Lua 5.1 simulated display and trigger tests passed. In-game rendering, native cooldown appearance, audio and live encounters still require verification.",
+  "status": "Lua 5.1 simulated role, preview, live filter and UI tests passed. Actual in-game and encounter verification remains outstanding.",
   "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools.zip"
 }
