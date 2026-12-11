@@ -1,6 +1,6 @@
 {
-  "version": "0.4.2",
-  "reviewed": "2026-12-10",
+  "version": "0.4.3",
+  "reviewed": "2026-12-11",
   "notes": "Readable native timeline events take precedence over estimates. Cast starts/channel starts and unmatched successes; personal harmful aura alerts only on verified ID matches. Unknown spells and trigger events recorded, not guessed. Combined timer and subtitle package; per-mechanic filters, settings window and minimap launcher.",
   "sources": [
     "https://classicwowforever.com/boss-guides/bandalar/",
@@ -24,9 +24,9 @@
           ],
           "action": "Off-tank: bring treants to boss for cleave",
           "role": "all",
-          "repeat": 60,
-          "first": 20,
-          "learn": true,
+          "repeat": 60.7,
+          "first": 20.6,
+          "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
@@ -34,9 +34,11 @@
             "ids": [
               1250316
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1250316
@@ -44,10 +46,15 @@
             "naowhIDs": [
               1250316
             ],
+            "bigwigsOptionIDs": [
+              1250316
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "e409d4d18f243e0b",
             "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Entangling Roots",
@@ -56,9 +63,9 @@
           ],
           "action": "Dispel up to 5 roots; tank first",
           "role": "all",
-          "repeat": null,
-          "first": null,
-          "learn": true,
+          "repeat": 60.7,
+          "first": 45.9,
+          "learn": false,
           "personalAura": [
             1250381
           ],
@@ -68,9 +75,14 @@
             "ids": [
               1250381
             ],
+            "personalAura": [
+              1250381
+            ],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
               1250381
@@ -78,10 +90,17 @@
             "naowhIDs": [
               1250381
             ],
+            "bigwigsOptionIDs": [
+              1250381
+            ],
+            "bigwigsAuraIDs": [
+              1250381
+            ],
             "signature": "017214945dd31300",
-            "timing": "event only"
+            "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Heaven's Wrath",
@@ -91,10 +110,12 @@
           ],
           "action": "Marked players: spread >10 yd from others",
           "role": "all",
-          "repeat": 61,
-          "first": null,
-          "learn": true,
-          "personalAura": [],
+          "repeat": 60.7,
+          "first": 49.5,
+          "learn": false,
+          "personalAura": [
+            1250387
+          ],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
             "name": "Heaven's Wrath",
@@ -102,9 +123,14 @@
               1250387,
               1250396
             ],
+            "personalAura": [
+              1250387
+            ],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
               1250387
@@ -112,10 +138,17 @@
             "naowhIDs": [
               1250387
             ],
-            "signature": "7c1f2961ba7d69d9",
-            "timing": "estimated repeat"
+            "bigwigsOptionIDs": [
+              1250387
+            ],
+            "bigwigsAuraIDs": [
+              1250387
+            ],
+            "signature": "277cd996e84fce7a",
+            "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Wild Slash",
@@ -124,9 +157,9 @@
           ],
           "action": "Tank: use a defensive",
           "role": "tank",
-          "repeat": 21,
-          "first": null,
-          "learn": true,
+          "repeat": null,
+          "first": 10.9,
+          "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
@@ -134,9 +167,11 @@
             "ids": [
               1250494
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1250494
@@ -144,10 +179,15 @@
             "naowhIDs": [
               1250494
             ],
+            "bigwigsOptionIDs": [
+              1250494
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "9e051aaafdf4a7aa",
-            "timing": "estimated repeat"
+            "timing": "estimated pull"
           },
-          "audience": "tank"
+          "audience": "tank",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         }
       ]
     },
@@ -164,7 +204,7 @@
           "action": "Off-tank: hold adds away from boss",
           "role": "all",
           "repeat": null,
-          "first": null,
+          "first": 30.3,
           "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
@@ -173,9 +213,11 @@
             "ids": [
               1315307
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1315307
@@ -183,10 +225,15 @@
             "naowhIDs": [
               1315307
             ],
+            "bigwigsOptionIDs": [
+              1315307
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "94ea5023590855ca",
-            "timing": "event only"
+            "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Gruesome Wail",
@@ -195,9 +242,9 @@
           ],
           "action": "Heal raid damage",
           "role": "heal",
-          "repeat": 18,
-          "first": null,
-          "learn": true,
+          "repeat": 15.4,
+          "first": 15.4,
+          "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
@@ -205,9 +252,11 @@
             "ids": [
               1271848
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1271848
@@ -215,10 +264,15 @@
             "naowhIDs": [
               1271848
             ],
+            "bigwigsOptionIDs": [
+              1271848
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "be4123d8c20e00dc",
-            "timing": "estimated repeat"
+            "timing": "estimated pull"
           },
-          "audience": "heal"
+          "audience": "heal",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Mournful Blow",
@@ -228,7 +282,7 @@
           "action": "Tank: prepare for heavy damage",
           "role": "tank",
           "repeat": null,
-          "first": null,
+          "first": 35.2,
           "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
@@ -237,9 +291,11 @@
             "ids": [
               1306438
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1306438
@@ -247,10 +303,15 @@
             "naowhIDs": [
               1306438
             ],
+            "bigwigsOptionIDs": [
+              1306438
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "f24b4ca5183f5928",
-            "timing": "event only"
+            "timing": "estimated pull"
           },
-          "audience": "tank"
+          "audience": "tank",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         }
       ]
     },
@@ -267,10 +328,12 @@
           ],
           "action": "Move out of acid pools",
           "role": "all",
-          "repeat": 18,
-          "first": null,
-          "learn": true,
-          "personalAura": [],
+          "repeat": null,
+          "first": 8.0,
+          "learn": false,
+          "personalAura": [
+            1263738
+          ],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
             "name": "Rotting Spit",
@@ -278,9 +341,14 @@
               1263726,
               1263733
             ],
+            "personalAura": [
+              1263738
+            ],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
               1263726
@@ -288,10 +356,17 @@
             "naowhIDs": [
               1263726
             ],
-            "signature": "0f065a58c3d93a9c",
-            "timing": "estimated repeat"
+            "bigwigsOptionIDs": [
+              1263726
+            ],
+            "bigwigsAuraIDs": [
+              1263738
+            ],
+            "signature": "5e620387d435d75f",
+            "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Reeking Miasma",
@@ -312,14 +387,22 @@
             "ids": [
               1298627
             ],
+            "personalAura": [
+              1298627
+            ],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
               1298627
             ],
             "naowhIDs": [
+              1298627
+            ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [
               1298627
             ],
             "signature": "d9438932472fc113",
@@ -344,6 +427,7 @@
             "ids": [
               1263129
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
               "Naowh journal"
@@ -354,6 +438,8 @@
             "naowhIDs": [
               1263129
             ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "48752543f17a4468",
             "timing": "event only"
           },
@@ -367,7 +453,7 @@
           "action": "Heal raid damage",
           "role": "heal",
           "repeat": null,
-          "first": null,
+          "first": 11.6,
           "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
@@ -376,9 +462,11 @@
             "ids": [
               1263086
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1263086
@@ -386,10 +474,15 @@
             "naowhIDs": [
               1263086
             ],
+            "bigwigsOptionIDs": [
+              1263086
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "749cbeed30b3df11",
-            "timing": "event only"
+            "timing": "estimated pull"
           },
-          "audience": "heal"
+          "audience": "heal",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         }
       ]
     },
@@ -405,9 +498,9 @@
           ],
           "action": "Interrupt Shriek",
           "role": "all",
-          "repeat": 12,
-          "first": null,
-          "learn": true,
+          "repeat": null,
+          "first": 5.7,
+          "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
@@ -415,9 +508,11 @@
             "ids": [
               1269546
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1269546
@@ -425,10 +520,15 @@
             "naowhIDs": [
               1269546
             ],
+            "bigwigsOptionIDs": [
+              1269546
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "ade203015141cf34",
-            "timing": "estimated repeat"
+            "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Shrouding Bolt",
@@ -437,9 +537,9 @@
           ],
           "action": "Tanks: swap after each bolt",
           "role": "tank",
-          "repeat": 39,
-          "first": null,
-          "learn": true,
+          "repeat": null,
+          "first": 4.5,
+          "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
@@ -447,9 +547,11 @@
             "ids": [
               1269404
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1269404
@@ -457,10 +559,15 @@
             "naowhIDs": [
               1269404
             ],
+            "bigwigsOptionIDs": [
+              1269404
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "13dfc82d79e8af07",
-            "timing": "estimated repeat"
+            "timing": "estimated pull"
           },
-          "audience": "tank"
+          "audience": "tank",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Soul Tether",
@@ -479,9 +586,11 @@
             "ids": [
               1270498
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1270498
@@ -489,6 +598,10 @@
             "naowhIDs": [
               1270498
             ],
+            "bigwigsOptionIDs": [
+              1270498
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "d5207834bc662a65",
             "timing": "event only"
           },
@@ -504,21 +617,37 @@
           "repeat": null,
           "first": null,
           "learn": false,
-          "personalAura": [],
+          "personalAura": [
+            1269555,
+            1286298,
+            1286299
+          ],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
             "name": "Soul Rip",
             "ids": [
               1269555
             ],
+            "personalAura": [
+              1269555,
+              1286298,
+              1286299
+            ],
             "sources": [
-              "Fojji journal"
+              "Fojji journal",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
               1269555
             ],
             "naowhIDs": [],
-            "signature": "883f799c8430e0d8",
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [
+              1269555,
+              1286298,
+              1286299
+            ],
+            "signature": "78f7f82f8050b248",
             "timing": "event only"
           },
           "audience": "all"
@@ -542,13 +671,21 @@
             "ids": [
               1289435
             ],
+            "personalAura": [
+              1289435
+            ],
             "sources": [
-              "Fojji journal"
+              "Fojji journal",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
               1289435
             ],
             "naowhIDs": [],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [
+              1289435
+            ],
             "signature": "32b6d63d8952b40d",
             "timing": "event only"
           },
@@ -562,7 +699,7 @@
           "action": "Heal raid damage",
           "role": "heal",
           "repeat": null,
-          "first": null,
+          "first": 20.2,
           "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
@@ -571,17 +708,24 @@
             "ids": [
               1269872
             ],
+            "personalAura": [],
             "sources": [
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [],
             "naowhIDs": [
               1269872
             ],
+            "bigwigsOptionIDs": [
+              1269872
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "c71dc9c0188276cd",
-            "timing": "event only"
+            "timing": "estimated pull"
           },
-          "audience": "heal"
+          "audience": "heal",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         }
       ]
     },
@@ -600,7 +744,7 @@
           "action": "6 marked players: move out, then dispel",
           "role": "all",
           "repeat": null,
-          "first": null,
+          "first": 5.9,
           "learn": false,
           "personalAura": [
             1271351
@@ -611,9 +755,14 @@
             "ids": [
               1271351
             ],
+            "personalAura": [
+              1271351
+            ],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
               1271351
@@ -621,10 +770,17 @@
             "naowhIDs": [
               1271351
             ],
+            "bigwigsOptionIDs": [
+              1271351
+            ],
+            "bigwigsAuraIDs": [
+              1271351
+            ],
             "signature": "988eb812044b6348",
-            "timing": "event only"
+            "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Lunar Fire",
@@ -634,7 +790,7 @@
           "action": "Swap tanks; debuffed tank moves out before dispel",
           "role": "all",
           "repeat": null,
-          "first": null,
+          "first": 10.8,
           "learn": false,
           "personalAura": [
             1270650
@@ -645,9 +801,14 @@
             "ids": [
               1270650
             ],
+            "personalAura": [
+              1270650
+            ],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
               1270650
@@ -655,10 +816,17 @@
             "naowhIDs": [
               1270650
             ],
+            "bigwigsOptionIDs": [
+              1270650
+            ],
+            "bigwigsAuraIDs": [
+              1270650
+            ],
             "signature": "ad80b1f160584fd1",
-            "timing": "event only"
+            "timing": "estimated pull"
           },
-          "audience": "tank,heal"
+          "audience": "tank,heal",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Starfall",
@@ -668,7 +836,7 @@
           "action": "Raid: rotate counterclockwise out of stars",
           "role": "all",
           "repeat": null,
-          "first": null,
+          "first": 15.6,
           "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
@@ -677,9 +845,11 @@
             "ids": [
               1286114
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1286114
@@ -687,10 +857,15 @@
             "naowhIDs": [
               1286114
             ],
+            "bigwigsOptionIDs": [
+              1286114
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "a4398afa06258e3e",
-            "timing": "event only"
+            "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Lunar Cascade",
@@ -711,9 +886,11 @@
               1288388,
               1294848
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1288388
@@ -721,6 +898,10 @@
             "naowhIDs": [
               1288388
             ],
+            "bigwigsOptionIDs": [
+              1288388
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "c3647c3d48bd2031",
             "timing": "event only"
           },
@@ -745,14 +926,25 @@
             "ids": [
               1271352
             ],
+            "personalAura": [
+              1271352
+            ],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
               1271352
             ],
             "naowhIDs": [
+              1271352
+            ],
+            "bigwigsOptionIDs": [
+              1271352
+            ],
+            "bigwigsAuraIDs": [
               1271352
             ],
             "signature": "ddca48b4577be574",
@@ -779,14 +971,25 @@
             "ids": [
               1270651
             ],
+            "personalAura": [
+              1270651
+            ],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
               1270651
             ],
             "naowhIDs": [
+              1270651
+            ],
+            "bigwigsOptionIDs": [
+              1270651
+            ],
+            "bigwigsAuraIDs": [
               1270651
             ],
             "signature": "2abe926c5385754f",
@@ -797,27 +1000,83 @@
         {
           "name": "Singularity",
           "ids": [
-            1293991
+            1293989
           ],
           "action": "Run away from centre",
           "role": "all",
           "repeat": null,
           "first": null,
           "learn": false,
-          "personalAura": [],
+          "personalAura": [
+            1293991
+          ],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
             "name": "Singularity",
             "ids": [
+              1293989
+            ],
+            "personalAura": [
               1293991
             ],
-            "sources": [],
-            "fojjiIDs": [],
+            "sources": [
+              "Fojji journal",
+              "BigWigs option",
+              "BigWigs aura"
+            ],
+            "fojjiIDs": [
+              1293989
+            ],
             "naowhIDs": [],
-            "signature": "0add7e439a53f347",
+            "bigwigsOptionIDs": [
+              1293989
+            ],
+            "bigwigsAuraIDs": [
+              1293991
+            ],
+            "signature": "38e72f584aadd974",
             "timing": "event only"
           },
           "audience": "all"
+        },
+        {
+          "name": "Astral Bulwark",
+          "ids": [
+            1271632
+          ],
+          "action": "Prepare for Lunar Cascade",
+          "role": "all",
+          "repeat": null,
+          "first": 60.6,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated",
+          "confidence": {
+            "name": "Astral Bulwark",
+            "ids": [
+              1271632
+            ],
+            "personalAura": [],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option"
+            ],
+            "fojjiIDs": [
+              1271632
+            ],
+            "naowhIDs": [
+              1271632
+            ],
+            "bigwigsOptionIDs": [
+              1271632
+            ],
+            "bigwigsAuraIDs": [],
+            "signature": "683a99b33753c613",
+            "timing": "estimated pull"
+          }
         }
       ]
     },
@@ -845,13 +1104,19 @@
             "ids": [
               1306794
             ],
+            "personalAura": [],
             "sources": [
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [],
             "naowhIDs": [
               1306794
             ],
+            "bigwigsOptionIDs": [
+              1306794
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "a983d6992318f6e9",
             "timing": "event only"
           },
@@ -865,26 +1130,40 @@
           "action": "Move out of beam",
           "role": "all",
           "repeat": null,
-          "first": null,
+          "first": 15.5,
           "learn": false,
-          "personalAura": [],
+          "personalAura": [
+            1300821
+          ],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
             "name": "Lucent Beam",
             "ids": [
               1288490
             ],
+            "personalAura": [
+              1300821
+            ],
             "sources": [
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option",
+              "BigWigs aura"
             ],
             "fojjiIDs": [],
             "naowhIDs": [
               1288490
             ],
-            "signature": "b1cea7e9864ad5b5",
-            "timing": "event only"
+            "bigwigsOptionIDs": [
+              1288490
+            ],
+            "bigwigsAuraIDs": [
+              1300821
+            ],
+            "signature": "a2a942940a05042c",
+            "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Cyclone",
@@ -896,24 +1175,38 @@
           "repeat": null,
           "first": null,
           "learn": false,
-          "personalAura": [],
+          "personalAura": [
+            1289941
+          ],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
             "name": "Cyclone",
             "ids": [
               1289916
             ],
+            "personalAura": [
+              1289941
+            ],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
-              1289916
+              1289916,
+              1289941
             ],
             "naowhIDs": [
               1289916
             ],
-            "signature": "0e083ed534f31b8c",
+            "bigwigsOptionIDs": [
+              1289916
+            ],
+            "bigwigsAuraIDs": [
+              1289941
+            ],
+            "signature": "760ccc95b0a19daa",
             "timing": "event only"
           },
           "audience": "all"
@@ -935,6 +1228,7 @@
             "ids": [
               1288561
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
               "Naowh journal"
@@ -945,6 +1239,8 @@
             "naowhIDs": [
               1288561
             ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "f993b940a12cd476",
             "timing": "event only"
           },
@@ -969,13 +1265,21 @@
             "ids": [
               1288559
             ],
+            "personalAura": [
+              1288559
+            ],
             "sources": [
-              "Fojji journal"
+              "Fojji journal",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
               1288559
             ],
             "naowhIDs": [],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [
+              1288559
+            ],
             "signature": "1c85b9912d77fd0e",
             "timing": "event only"
           },
@@ -1000,13 +1304,21 @@
             "ids": [
               1288558
             ],
+            "personalAura": [
+              1288558
+            ],
             "sources": [
-              "Fojji journal"
+              "Fojji journal",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
               1288558
             ],
             "naowhIDs": [],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [
+              1288558
+            ],
             "signature": "1c796957285ceef9",
             "timing": "event only"
           },
@@ -1031,17 +1343,137 @@
             "ids": [
               1288560
             ],
+            "personalAura": [
+              1288560
+            ],
             "sources": [
-              "Fojji journal"
+              "Fojji journal",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
               1288560
             ],
             "naowhIDs": [],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [
+              1288560
+            ],
             "signature": "d91074183288dc15",
             "timing": "event only"
           },
           "audience": "heal"
+        },
+        {
+          "name": "Debilitate",
+          "ids": [
+            1307882
+          ],
+          "action": "Prepare for Debilitate",
+          "role": "all",
+          "repeat": null,
+          "first": 35.0,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated",
+          "confidence": {
+            "name": "Debilitate",
+            "ids": [
+              1307882
+            ],
+            "personalAura": [],
+            "sources": [
+              "Naowh journal",
+              "BigWigs option"
+            ],
+            "fojjiIDs": [],
+            "naowhIDs": [
+              1307882
+            ],
+            "bigwigsOptionIDs": [
+              1307882
+            ],
+            "bigwigsAuraIDs": [],
+            "signature": "d952067ed272557a",
+            "timing": "estimated pull"
+          }
+        },
+        {
+          "name": "Prismatic Affliction",
+          "ids": [
+            1286043
+          ],
+          "action": "Prepare to dispel affected players",
+          "role": "heal",
+          "repeat": null,
+          "first": null,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "audience": "heal",
+          "confidence": {
+            "name": "Prismatic Affliction",
+            "ids": [
+              1286043
+            ],
+            "personalAura": [],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option"
+            ],
+            "fojjiIDs": [
+              1286043
+            ],
+            "naowhIDs": [
+              1286043
+            ],
+            "bigwigsOptionIDs": [
+              1286043
+            ],
+            "bigwigsAuraIDs": [],
+            "signature": "155d464cf2da0bb5",
+            "timing": "event only"
+          }
+        },
+        {
+          "name": "Crystallize",
+          "ids": [
+            1293889
+          ],
+          "action": "Prepare for Crystallize",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "audience": "all",
+          "confidence": {
+            "name": "Crystallize",
+            "ids": [
+              1293889
+            ],
+            "personalAura": [],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option"
+            ],
+            "fojjiIDs": [
+              1293889
+            ],
+            "naowhIDs": [
+              1293889
+            ],
+            "bigwigsOptionIDs": [
+              1293889
+            ],
+            "bigwigsAuraIDs": [],
+            "signature": "3db43e11e3371f00",
+            "timing": "event only"
+          }
         }
       ]
     },
@@ -1058,9 +1490,9 @@
           ],
           "action": "Sidestep frontal cone",
           "role": "all",
-          "repeat": 21,
-          "first": null,
-          "learn": true,
+          "repeat": null,
+          "first": 10.9,
+          "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
@@ -1069,9 +1501,11 @@
               1288961,
               1289053
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1288961
@@ -1079,38 +1513,57 @@
             "naowhIDs": [
               1288961
             ],
+            "bigwigsOptionIDs": [
+              1288961
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "7bf83a4b8eb58c5f",
-            "timing": "estimated repeat"
+            "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Freezing Arrow",
           "ids": [
-            1288850,
-            1294353
+            1288850
           ],
           "action": "Avoid frost traps",
           "role": "all",
           "repeat": null,
           "first": null,
           "learn": false,
-          "personalAura": [],
+          "personalAura": [
+            1294353,
+            1294444
+          ],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
             "name": "Freezing Arrow",
             "ids": [
-              1288850,
-              1294353
+              1288850
+            ],
+            "personalAura": [
+              1294353,
+              1294444
             ],
             "sources": [
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option",
+              "BigWigs aura"
             ],
             "fojjiIDs": [],
             "naowhIDs": [
               1288850
             ],
-            "signature": "c59d3eb0fee2115c",
+            "bigwigsOptionIDs": [
+              1288850
+            ],
+            "bigwigsAuraIDs": [
+              1294353,
+              1294444
+            ],
+            "signature": "83ffdc1b15038e37",
             "timing": "event only"
           },
           "audience": "all"
@@ -1132,9 +1585,11 @@
             "ids": [
               1285990
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1285990
@@ -1142,6 +1597,10 @@
             "naowhIDs": [
               1285990
             ],
+            "bigwigsOptionIDs": [
+              1285990
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "4ae1781f3a2ba329",
             "timing": "event only"
           },
@@ -1164,9 +1623,11 @@
             "ids": [
               1288908
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1288908
@@ -1174,6 +1635,10 @@
             "naowhIDs": [
               1288908
             ],
+            "bigwigsOptionIDs": [
+              1288908
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "e31596e5da1edef3",
             "timing": "event only"
           },
@@ -1187,7 +1652,7 @@
           "action": "Heal players with bleed",
           "role": "heal",
           "repeat": null,
-          "first": null,
+          "first": 5.7,
           "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
@@ -1196,9 +1661,11 @@
             "ids": [
               1287976
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1287976
@@ -1206,10 +1673,15 @@
             "naowhIDs": [
               1287976
             ],
+            "bigwigsOptionIDs": [
+              1287976
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "419cc06db4badddf",
-            "timing": "event only"
+            "timing": "estimated pull"
           },
-          "audience": "heal"
+          "audience": "heal",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         }
       ]
     },
@@ -1229,7 +1701,7 @@
           "first": null,
           "learn": false,
           "personalAura": [
-            1258747
+            1258971
           ],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
@@ -1237,9 +1709,14 @@
             "ids": [
               1258747
             ],
+            "personalAura": [
+              1258971
+            ],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
               1258747
@@ -1247,7 +1724,13 @@
             "naowhIDs": [
               1258747
             ],
-            "signature": "103aadaba9f4ca98",
+            "bigwigsOptionIDs": [
+              1258747
+            ],
+            "bigwigsAuraIDs": [
+              1258971
+            ],
+            "signature": "2a3d11bfb007fd19",
             "timing": "event only"
           },
           "audience": "all"
@@ -1260,7 +1743,7 @@
           "action": "Raid: rotate into clean ground together",
           "role": "all",
           "repeat": null,
-          "first": null,
+          "first": 23.5,
           "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
@@ -1269,9 +1752,11 @@
             "ids": [
               1258974
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1258974
@@ -1279,10 +1764,15 @@
             "naowhIDs": [
               1258974
             ],
+            "bigwigsOptionIDs": [
+              1258974
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "86bf9f96d3a4bc0d",
-            "timing": "event only"
+            "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Rotting Breath",
@@ -1291,9 +1781,9 @@
           ],
           "action": "Tank: use a defensive",
           "role": "tank",
-          "repeat": 18,
-          "first": null,
-          "learn": true,
+          "repeat": null,
+          "first": 15.3,
+          "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
@@ -1301,9 +1791,11 @@
             "ids": [
               1258572
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1258572
@@ -1311,10 +1803,15 @@
             "naowhIDs": [
               1258572
             ],
+            "bigwigsOptionIDs": [
+              1258572
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "ae485da8f3011fe7",
-            "timing": "estimated repeat"
+            "timing": "estimated pull"
           },
-          "audience": "tank"
+          "audience": "tank",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Putrid Strike",
@@ -1333,6 +1830,7 @@
             "ids": [
               1258277
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal"
             ],
@@ -1340,6 +1838,8 @@
               1258277
             ],
             "naowhIDs": [],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "e4b3ed190f7c9fed",
             "timing": "event only"
           },
@@ -1360,7 +1860,7 @@
           "action": "Spread; dispel up to 6 Magic debuffs",
           "role": "all",
           "repeat": null,
-          "first": null,
+          "first": 10.6,
           "learn": false,
           "personalAura": [
             1290729
@@ -1371,9 +1871,14 @@
             "ids": [
               1290729
             ],
+            "personalAura": [
+              1290729
+            ],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
               1290729
@@ -1381,10 +1886,17 @@
             "naowhIDs": [
               1290729
             ],
+            "bigwigsOptionIDs": [
+              1290729
+            ],
+            "bigwigsAuraIDs": [
+              1290729
+            ],
             "signature": "8db56708d8d23eb4",
-            "timing": "event only"
+            "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Metamorphosis",
@@ -1394,7 +1906,7 @@
           "action": "Spread away from nearby players",
           "role": "all",
           "repeat": null,
-          "first": null,
+          "first": 30.1,
           "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
@@ -1403,9 +1915,11 @@
             "ids": [
               1291019
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1291019
@@ -1413,10 +1927,15 @@
             "naowhIDs": [
               1291019
             ],
+            "bigwigsOptionIDs": [
+              1291019
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "a6df23689b9af21e",
-            "timing": "event only"
+            "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Boulder Toss",
@@ -1435,9 +1954,11 @@
             "ids": [
               1291080
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1291080
@@ -1445,6 +1966,10 @@
             "naowhIDs": [
               1291080
             ],
+            "bigwigsOptionIDs": [
+              1291080
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "57a2198598191310",
             "timing": "event only"
           },
@@ -1469,9 +1994,11 @@
               1291107,
               1291138
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1291107
@@ -1479,6 +2006,10 @@
             "naowhIDs": [
               1291107
             ],
+            "bigwigsOptionIDs": [
+              1291107
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "0f71fdb15ad0beae",
             "timing": "event only"
           },
@@ -1503,9 +2034,11 @@
               1291148,
               1291152
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1291148
@@ -1513,6 +2046,10 @@
             "naowhIDs": [
               1291148
             ],
+            "bigwigsOptionIDs": [
+              1291148
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "f4350d788eebb34a",
             "timing": "event only"
           },
@@ -1537,13 +2074,21 @@
             "ids": [
               1313152
             ],
+            "personalAura": [
+              1313152
+            ],
             "sources": [
-              "Fojji journal"
+              "Fojji journal",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
               1313152
             ],
             "naowhIDs": [],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [
+              1313152
+            ],
             "signature": "8ad5418f9d1f00f4",
             "timing": "event only"
           },
@@ -1559,17 +2104,28 @@
           "repeat": null,
           "first": null,
           "learn": false,
-          "personalAura": [],
+          "personalAura": [
+            1313330
+          ],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
             "name": "Arcane Bloom",
             "ids": [
               1313321
             ],
-            "sources": [],
+            "personalAura": [
+              1313330
+            ],
+            "sources": [
+              "BigWigs aura"
+            ],
             "fojjiIDs": [],
             "naowhIDs": [],
-            "signature": "777d3358a893e302",
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [
+              1313330
+            ],
+            "signature": "f7c7676ea8ff0c22",
             "timing": "event only"
           },
           "audience": "heal"
@@ -1588,9 +2144,9 @@
           ],
           "action": "Tank: use a defensive",
           "role": "tank",
-          "repeat": 18,
-          "first": null,
-          "learn": true,
+          "repeat": null,
+          "first": 10.8,
+          "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
@@ -1598,9 +2154,11 @@
             "ids": [
               1272771
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1272771
@@ -1608,10 +2166,15 @@
             "naowhIDs": [
               1272771
             ],
+            "bigwigsOptionIDs": [
+              1272771
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "bd4211e3408742c5",
-            "timing": "estimated repeat"
+            "timing": "estimated pull"
           },
-          "audience": "tank"
+          "audience": "tank",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Storm Leap",
@@ -1624,7 +2187,9 @@
           "repeat": null,
           "first": null,
           "learn": false,
-          "personalAura": [],
+          "personalAura": [
+            1272962
+          ],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
             "name": "Storm Leap",
@@ -1632,14 +2197,22 @@
               1272959,
               1272962
             ],
+            "personalAura": [
+              1272962
+            ],
             "sources": [
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs aura"
             ],
             "fojjiIDs": [],
             "naowhIDs": [
               1272959
             ],
-            "signature": "9d3e64aaa8f1a935",
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [
+              1272962
+            ],
+            "signature": "d22793092a108366",
             "timing": "event only"
           },
           "audience": "all"
@@ -1663,11 +2236,19 @@
             "ids": [
               1272973
             ],
+            "personalAura": [
+              1272973
+            ],
             "sources": [
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs aura"
             ],
             "fojjiIDs": [],
             "naowhIDs": [
+              1272973
+            ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [
               1272973
             ],
             "signature": "a3b9b4683cf30c87",
@@ -1692,6 +2273,7 @@
             "ids": [
               1272794
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal"
             ],
@@ -1699,6 +2281,8 @@
               1272794
             ],
             "naowhIDs": [],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "bf89927c147d4440",
             "timing": "event only"
           },
@@ -1712,7 +2296,7 @@
           "action": "Spread; heal hit players",
           "role": "all",
           "repeat": null,
-          "first": null,
+          "first": 8.2,
           "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
@@ -1721,9 +2305,11 @@
             "ids": [
               1272758
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1272758
@@ -1731,10 +2317,15 @@
             "naowhIDs": [
               1272758
             ],
+            "bigwigsOptionIDs": [
+              1272758
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "3472c2b1e8374aa1",
-            "timing": "event only"
+            "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Rupture",
@@ -1746,21 +2337,31 @@
           "repeat": null,
           "first": null,
           "learn": false,
-          "personalAura": [],
+          "personalAura": [
+            1272982
+          ],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
             "name": "Rupture",
             "ids": [
               1272982
             ],
+            "personalAura": [
+              1272982
+            ],
             "sources": [
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs aura"
             ],
             "fojjiIDs": [],
             "naowhIDs": [
               1272982
             ],
-            "signature": "f6a74e5758f51782",
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [
+              1272982
+            ],
+            "signature": "b63a6e456cc62716",
             "timing": "event only"
           },
           "audience": "heal"
@@ -1775,27 +2376,48 @@
         {
           "name": "Hurricane",
           "ids": [
-            1289130
+            1289129
           ],
           "action": "Move out of Hurricane",
           "role": "all",
           "repeat": null,
-          "first": null,
+          "first": 30.0,
           "learn": false,
-          "personalAura": [],
+          "personalAura": [
+            1289130
+          ],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
             "name": "Hurricane",
             "ids": [
+              1289129
+            ],
+            "personalAura": [
               1289130
             ],
-            "sources": [],
-            "fojjiIDs": [],
-            "naowhIDs": [],
-            "signature": "9f31679ea78f5ce3",
-            "timing": "event only"
+            "sources": [
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option",
+              "BigWigs aura"
+            ],
+            "fojjiIDs": [
+              1289129
+            ],
+            "naowhIDs": [
+              1289129
+            ],
+            "bigwigsOptionIDs": [
+              1289129
+            ],
+            "bigwigsAuraIDs": [
+              1289130
+            ],
+            "signature": "9b234713a819f1f7",
+            "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Tranquility",
@@ -1805,7 +2427,7 @@
           "action": "Interrupt Tranquility",
           "role": "all",
           "repeat": null,
-          "first": null,
+          "first": 20.3,
           "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
@@ -1814,17 +2436,27 @@
             "ids": [
               1280634
             ],
+            "personalAura": [],
             "sources": [
-              "Fojji journal"
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1280634
             ],
-            "naowhIDs": [],
+            "naowhIDs": [
+              1280634
+            ],
+            "bigwigsOptionIDs": [
+              1280634
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "e10d5a78da8d270c",
-            "timing": "event only"
+            "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Mass Insect Swarm",
@@ -1843,13 +2475,19 @@
             "ids": [
               1289133
             ],
+            "personalAura": [],
             "sources": [
-              "Fojji journal"
+              "Fojji journal",
+              "Naowh journal"
             ],
             "fojjiIDs": [
               1289133
             ],
-            "naowhIDs": [],
+            "naowhIDs": [
+              1289133
+            ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "a66c20677980af93",
             "timing": "event only"
           },
@@ -1872,6 +2510,7 @@
             "ids": [
               1280468
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal"
             ],
@@ -1879,6 +2518,8 @@
               1280468
             ],
             "naowhIDs": [],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "6d46ee725b5f76ec",
             "timing": "event only"
           },
@@ -1901,6 +2542,7 @@
             "ids": [
               1280564
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal"
             ],
@@ -1908,10 +2550,164 @@
               1280564
             ],
             "naowhIDs": [],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "9b392e984f49892d",
             "timing": "event only"
           },
           "audience": "all"
+        },
+        {
+          "name": "Force of Nature",
+          "ids": [
+            1281765
+          ],
+          "action": "Pick up and kill adds",
+          "role": "all",
+          "repeat": null,
+          "first": 22.0,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated",
+          "confidence": {
+            "name": "Force of Nature",
+            "ids": [
+              1281765
+            ],
+            "personalAura": [],
+            "sources": [
+              "Fojji journal",
+              "BigWigs option"
+            ],
+            "fojjiIDs": [
+              1281765
+            ],
+            "naowhIDs": [],
+            "bigwigsOptionIDs": [
+              1281765
+            ],
+            "bigwigsAuraIDs": [],
+            "signature": "311228111ae5e378",
+            "timing": "estimated pull"
+          }
+        },
+        {
+          "name": "Empowering Roar",
+          "ids": [
+            1289145
+          ],
+          "action": "Prepare for Empowering Roar",
+          "role": "all",
+          "repeat": null,
+          "first": 60.5,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated",
+          "confidence": {
+            "name": "Empowering Roar",
+            "ids": [
+              1289145
+            ],
+            "personalAura": [],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option"
+            ],
+            "fojjiIDs": [
+              1289145
+            ],
+            "naowhIDs": [
+              1289145
+            ],
+            "bigwigsOptionIDs": [
+              1289145
+            ],
+            "bigwigsAuraIDs": [],
+            "signature": "2a1a2190e73c625f",
+            "timing": "estimated pull"
+          }
+        },
+        {
+          "name": "Dire Cat Form",
+          "ids": [
+            1289136
+          ],
+          "action": "Cat form; prepare for melee attacks",
+          "role": "all",
+          "repeat": null,
+          "first": 5.0,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated",
+          "confidence": {
+            "name": "Dire Cat Form",
+            "ids": [
+              1289136
+            ],
+            "personalAura": [],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option"
+            ],
+            "fojjiIDs": [
+              1289136
+            ],
+            "naowhIDs": [
+              1289136
+            ],
+            "bigwigsOptionIDs": [
+              1289136
+            ],
+            "bigwigsAuraIDs": [],
+            "signature": "bb9018118059e9ad",
+            "timing": "estimated pull"
+          }
+        },
+        {
+          "name": "Dire Bear Form",
+          "ids": [
+            1289137
+          ],
+          "action": "Bear form; prepare for tank damage",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "audience": "all",
+          "confidence": {
+            "name": "Dire Bear Form",
+            "ids": [
+              1289137
+            ],
+            "personalAura": [],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option"
+            ],
+            "fojjiIDs": [
+              1289137
+            ],
+            "naowhIDs": [
+              1289137
+            ],
+            "bigwigsOptionIDs": [
+              1289137
+            ],
+            "bigwigsAuraIDs": [],
+            "signature": "d010a5f0a3e39862",
+            "timing": "event only"
+          }
         }
       ]
     },
@@ -1927,52 +2723,77 @@
           ],
           "action": "Tanks: swap at 2 Breath stacks",
           "role": "tank",
-          "repeat": 18,
-          "first": null,
-          "learn": true,
-          "personalAura": [],
+          "repeat": null,
+          "first": 12.5,
+          "learn": false,
+          "personalAura": [
+            1315237
+          ],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
             "name": "Breath of Decay",
             "ids": [
               1315237
             ],
+            "personalAura": [
+              1315237
+            ],
             "sources": [
-              "Fojji journal"
+              "Fojji journal",
+              "BigWigs option",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
               1315237
             ],
             "naowhIDs": [],
-            "signature": "b280a927a55d1b0a",
-            "timing": "estimated repeat"
+            "bigwigsOptionIDs": [
+              1315237
+            ],
+            "bigwigsAuraIDs": [
+              1315237
+            ],
+            "signature": "054f287af6e7c4a9",
+            "timing": "estimated pull"
           },
-          "audience": "tank"
+          "audience": "tank",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Emerald Lightning",
           "ids": [
-            1270262
+            1296416
           ],
           "action": "Spread in small groups; avoid linking groups",
           "role": "all",
           "repeat": null,
-          "first": null,
+          "first": 8.3,
           "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
             "name": "Emerald Lightning",
             "ids": [
-              1270262
+              1296416
             ],
-            "sources": [],
-            "fojjiIDs": [],
+            "personalAura": [],
+            "sources": [
+              "Fojji journal",
+              "BigWigs option"
+            ],
+            "fojjiIDs": [
+              1296416
+            ],
             "naowhIDs": [],
-            "signature": "ac8cd0c4e9eb015f",
-            "timing": "event only"
+            "bigwigsOptionIDs": [
+              1296416
+            ],
+            "bigwigsAuraIDs": [],
+            "signature": "c90476e70dfd0630",
+            "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Crushing Brambles",
@@ -1982,7 +2803,7 @@
           "action": "Kill brambles to free trapped players",
           "role": "all",
           "repeat": null,
-          "first": null,
+          "first": 30.1,
           "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
@@ -1991,13 +2812,21 @@
             "ids": [
               1271000
             ],
-            "sources": [],
+            "personalAura": [],
+            "sources": [
+              "BigWigs option"
+            ],
             "fojjiIDs": [],
             "naowhIDs": [],
+            "bigwigsOptionIDs": [
+              1271000
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "d2d6d5222e6a352e",
-            "timing": "event only"
+            "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Crushing Embrace",
@@ -2016,9 +2845,12 @@
             "ids": [
               1334278
             ],
+            "personalAura": [],
             "sources": [],
             "fojjiIDs": [],
             "naowhIDs": [],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "ccbe4b2953170589",
             "timing": "event only"
           },
@@ -2027,25 +2859,30 @@
         {
           "name": "Unstable Dream",
           "ids": [
-            1270643,
-            1270810
+            1270643
           ],
           "action": "Heal heavily during dream",
           "role": "all",
           "repeat": null,
-          "first": null,
+          "first": 47.1,
           "learn": false,
-          "personalAura": [],
+          "personalAura": [
+            1270810
+          ],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
             "name": "Unstable Dream",
             "ids": [
-              1270643,
+              1270643
+            ],
+            "personalAura": [
               1270810
             ],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
               1270643
@@ -2053,10 +2890,17 @@
             "naowhIDs": [
               1270643
             ],
-            "signature": "76a2fd02c75af94e",
-            "timing": "event only"
+            "bigwigsOptionIDs": [
+              1270643
+            ],
+            "bigwigsAuraIDs": [
+              1270810
+            ],
+            "signature": "53ff7b8b51fe4508",
+            "timing": "estimated pull"
           },
-          "audience": "heal"
+          "audience": "heal",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Dreamless Waking",
@@ -2075,9 +2919,11 @@
             "ids": [
               1270648
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1270648
@@ -2085,6 +2931,10 @@
             "naowhIDs": [
               1270648
             ],
+            "bigwigsOptionIDs": [
+              1270648
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "6689d7ea88f28ead",
             "timing": "event only"
           },
@@ -2114,9 +2964,11 @@
             "ids": [
               1269047
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1269047
@@ -2124,6 +2976,10 @@
             "naowhIDs": [
               1269047
             ],
+            "bigwigsOptionIDs": [
+              1269047
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "4d5917864120184c",
             "timing": "event only"
           },
@@ -2146,9 +3002,11 @@
             "ids": [
               1269150
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1269150
@@ -2156,6 +3014,10 @@
             "naowhIDs": [
               1269150
             ],
+            "bigwigsOptionIDs": [
+              1269150
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "fce5817ecc8090a9",
             "timing": "event only"
           },
@@ -2178,9 +3040,11 @@
             "ids": [
               1269585
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
-              "Naowh journal"
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1269585
@@ -2188,6 +3052,10 @@
             "naowhIDs": [
               1269585
             ],
+            "bigwigsOptionIDs": [
+              1269585
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "830888df29ff3ed4",
             "timing": "event only"
           },
@@ -2210,6 +3078,7 @@
             "ids": [
               1269603
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
               "Naowh journal"
@@ -2220,6 +3089,8 @@
             "naowhIDs": [
               1269603
             ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "80839378f20286f9",
             "timing": "event only"
           },
@@ -2228,24 +3099,41 @@
         {
           "name": "Savage Slam",
           "ids": [
-            1269877
+            1269868
           ],
           "action": "Move away from boss for slam",
           "role": "all",
           "repeat": null,
           "first": null,
           "learn": false,
-          "personalAura": [],
+          "personalAura": [
+            1269877
+          ],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
             "name": "Savage Slam",
             "ids": [
+              1269868
+            ],
+            "personalAura": [
               1269877
             ],
-            "sources": [],
-            "fojjiIDs": [],
+            "sources": [
+              "Fojji journal",
+              "BigWigs option",
+              "BigWigs aura"
+            ],
+            "fojjiIDs": [
+              1269868
+            ],
             "naowhIDs": [],
-            "signature": "8d5ce1961ed60d90",
+            "bigwigsOptionIDs": [
+              1269868
+            ],
+            "bigwigsAuraIDs": [
+              1269877
+            ],
+            "signature": "87fb5b8c2d0775c5",
             "timing": "event only"
           },
           "audience": "all"
@@ -2267,9 +3155,12 @@
             "ids": [
               1269632
             ],
+            "personalAura": [],
             "sources": [],
             "fojjiIDs": [],
             "naowhIDs": [],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "0d30769a3b019be4",
             "timing": "event only"
           },
@@ -2292,6 +3183,7 @@
             "ids": [
               1269532
             ],
+            "personalAura": [],
             "sources": [
               "Naowh journal"
             ],
@@ -2299,6 +3191,8 @@
             "naowhIDs": [
               1269532
             ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "7a954c5e358356da",
             "timing": "event only"
           },
@@ -2321,6 +3215,7 @@
             "ids": [
               1269904
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal"
             ],
@@ -2328,6 +3223,8 @@
               1269904
             ],
             "naowhIDs": [],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "7db1b40de06f9e99",
             "timing": "event only"
           },
@@ -2352,13 +3249,21 @@
             "ids": [
               1269624
             ],
+            "personalAura": [
+              1269624
+            ],
             "sources": [
-              "Fojji journal"
+              "Fojji journal",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
               1269624
             ],
             "naowhIDs": [],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [
+              1269624
+            ],
             "signature": "8ab0f9d69b70043b",
             "timing": "event only"
           },
@@ -2381,6 +3286,7 @@
             "ids": [
               1294510
             ],
+            "personalAura": [],
             "sources": [
               "Naowh journal"
             ],
@@ -2388,6 +3294,8 @@
             "naowhIDs": [
               1294510
             ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "fa61d7ea6efa4574",
             "timing": "event only"
           },
@@ -2410,6 +3318,7 @@
             "ids": [
               1298874
             ],
+            "personalAura": [],
             "sources": [
               "Naowh journal"
             ],
@@ -2417,10 +3326,47 @@
             "naowhIDs": [
               1298874
             ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "e04b3f2d1d195f28",
             "timing": "event only"
           },
           "audience": "tank"
+        },
+        {
+          "name": "Dreamfall",
+          "ids": [
+            1269045
+          ],
+          "action": "Prepare for Dreamfall",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "audience": "all",
+          "confidence": {
+            "name": "Dreamfall",
+            "ids": [
+              1269045
+            ],
+            "personalAura": [],
+            "sources": [
+              "Fojji journal",
+              "BigWigs option"
+            ],
+            "fojjiIDs": [
+              1269045
+            ],
+            "naowhIDs": [],
+            "bigwigsOptionIDs": [
+              1269045
+            ],
+            "bigwigsAuraIDs": [],
+            "signature": "2519575aa7c13786",
+            "timing": "event only"
+          }
         }
       ]
     },
@@ -2438,9 +3384,9 @@
           ],
           "action": "Tank: use defensive for slam",
           "role": "tank",
-          "repeat": 11,
-          "first": null,
-          "learn": true,
+          "repeat": 9.4,
+          "first": 8.0,
+          "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
@@ -2448,17 +3394,27 @@
             "ids": [
               1302623
             ],
+            "personalAura": [],
             "sources": [
-              "Fojji journal"
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1302623
             ],
-            "naowhIDs": [],
+            "naowhIDs": [
+              1302623
+            ],
+            "bigwigsOptionIDs": [
+              1302623
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "899ea38ce35ee250",
-            "timing": "estimated repeat"
+            "timing": "estimated pull"
           },
-          "audience": "tank"
+          "audience": "tank",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Stalagmite Upheaval",
@@ -2467,9 +3423,9 @@
           ],
           "action": "Spread 5 yd; dodge ice spikes",
           "role": "all",
-          "repeat": 10,
+          "repeat": null,
           "first": null,
-          "learn": true,
+          "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
@@ -2477,38 +3433,52 @@
             "ids": [
               1305105
             ],
+            "personalAura": [],
             "sources": [],
             "fojjiIDs": [],
             "naowhIDs": [],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "14d2139c8ba4b0dd",
-            "timing": "estimated repeat"
+            "timing": "event only"
           },
           "audience": "all"
         },
         {
           "name": "Snowlder Toss",
           "ids": [
-            1302846
+            1302770
           ],
           "action": "Move away from snowball landing",
           "role": "all",
-          "repeat": 25,
-          "first": null,
-          "learn": true,
+          "repeat": 20.6,
+          "first": 15.1,
+          "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
             "name": "Snowlder Toss",
             "ids": [
-              1302846
+              1302770
             ],
-            "sources": [],
+            "personalAura": [],
+            "sources": [
+              "Naowh journal",
+              "BigWigs option"
+            ],
             "fojjiIDs": [],
-            "naowhIDs": [],
-            "signature": "d73d3c6121b4a45b",
-            "timing": "estimated repeat"
+            "naowhIDs": [
+              1302770
+            ],
+            "bigwigsOptionIDs": [
+              1302770
+            ],
+            "bigwigsAuraIDs": [],
+            "signature": "831220ad57865069",
+            "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Blizzard",
@@ -2527,13 +3497,19 @@
             "ids": [
               1311628
             ],
+            "personalAura": [],
             "sources": [
-              "Fojji journal"
+              "Fojji journal",
+              "Naowh journal"
             ],
             "fojjiIDs": [
               1311628
             ],
-            "naowhIDs": [],
+            "naowhIDs": [
+              1311628
+            ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "bd68634420870998",
             "timing": "event only"
           },
@@ -2556,17 +3532,100 @@
             "ids": [
               1305338
             ],
+            "personalAura": [],
             "sources": [
-              "Fojji journal"
+              "Fojji journal",
+              "Naowh journal"
             ],
             "fojjiIDs": [
               1305338
             ],
-            "naowhIDs": [],
+            "naowhIDs": [
+              1305338
+            ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "35106ca17bf5914b",
             "timing": "event only"
           },
           "audience": "tank"
+        },
+        {
+          "name": "Frigid Squall",
+          "ids": [
+            1302882
+          ],
+          "action": "Prepare for pull-in",
+          "role": "all",
+          "repeat": null,
+          "first": 31.5,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated",
+          "confidence": {
+            "name": "Frigid Squall",
+            "ids": [
+              1302882
+            ],
+            "personalAura": [],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option"
+            ],
+            "fojjiIDs": [
+              1302882
+            ],
+            "naowhIDs": [
+              1302882
+            ],
+            "bigwigsOptionIDs": [
+              1302882
+            ],
+            "bigwigsAuraIDs": [],
+            "signature": "bd99bad4d454bfb8",
+            "timing": "estimated pull"
+          }
+        },
+        {
+          "name": "Furious Smash",
+          "ids": [
+            1304936
+          ],
+          "action": "Prepare for smash",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "audience": "all",
+          "confidence": {
+            "name": "Furious Smash",
+            "ids": [
+              1304936
+            ],
+            "personalAura": [],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option"
+            ],
+            "fojjiIDs": [
+              1304936
+            ],
+            "naowhIDs": [
+              1304936
+            ],
+            "bigwigsOptionIDs": [
+              1304936
+            ],
+            "bigwigsAuraIDs": [],
+            "signature": "f75b8f5441edcff7",
+            "timing": "event only"
+          }
         }
       ]
     },
@@ -2582,9 +3641,9 @@
           ],
           "action": "Spread 5 yd from others",
           "role": "all",
-          "repeat": 15,
-          "first": null,
-          "learn": true,
+          "repeat": 12.1,
+          "first": 4.8,
+          "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
@@ -2592,17 +3651,27 @@
             "ids": [
               1302131
             ],
+            "personalAura": [],
             "sources": [
-              "Fojji journal"
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1302131
             ],
-            "naowhIDs": [],
+            "naowhIDs": [
+              1302131
+            ],
+            "bigwigsOptionIDs": [
+              1302131
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "e2d638a9196f8cda",
-            "timing": "estimated repeat"
+            "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Flame Nova",
@@ -2621,9 +3690,16 @@
             "ids": [
               1298920
             ],
-            "sources": [],
+            "personalAura": [],
+            "sources": [
+              "Naowh journal"
+            ],
             "fojjiIDs": [],
-            "naowhIDs": [],
+            "naowhIDs": [
+              1298920
+            ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "cf9f797d731dee00",
             "timing": "event only"
           },
@@ -2646,13 +3722,59 @@
             "ids": [
               1301177
             ],
-            "sources": [],
+            "personalAura": [],
+            "sources": [
+              "Naowh journal"
+            ],
             "fojjiIDs": [],
-            "naowhIDs": [],
+            "naowhIDs": [
+              1301177
+            ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "245156ecf70c535a",
             "timing": "event only"
           },
           "audience": "all"
+        },
+        {
+          "name": "Summon Totem",
+          "ids": [
+            1298801
+          ],
+          "action": "Switch to priority totems",
+          "role": "all",
+          "repeat": null,
+          "first": 13.4,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated",
+          "confidence": {
+            "name": "Summon Totem",
+            "ids": [
+              1298801
+            ],
+            "personalAura": [],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option"
+            ],
+            "fojjiIDs": [
+              1298801
+            ],
+            "naowhIDs": [
+              1298801
+            ],
+            "bigwigsOptionIDs": [
+              1298801
+            ],
+            "bigwigsAuraIDs": [],
+            "signature": "c8f927c1eb52b4e7",
+            "timing": "estimated pull"
+          }
         }
       ]
     },
@@ -2669,7 +3791,7 @@
           "action": "Heal raid to full between pulses",
           "role": "heal",
           "repeat": null,
-          "first": null,
+          "first": 5.7,
           "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
@@ -2678,17 +3800,27 @@
             "ids": [
               1305867
             ],
+            "personalAura": [],
             "sources": [
-              "Fojji journal"
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1305867
             ],
-            "naowhIDs": [],
+            "naowhIDs": [
+              1305867
+            ],
+            "bigwigsOptionIDs": [
+              1305867
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "30d1ea0e8e2bdba3",
-            "timing": "event only"
+            "timing": "estimated pull"
           },
-          "audience": "heal"
+          "audience": "heal",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Crystal Breaker",
@@ -2707,13 +3839,22 @@
             "ids": [
               1322304
             ],
+            "personalAura": [],
             "sources": [
-              "Fojji journal"
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1322304
             ],
-            "naowhIDs": [],
+            "naowhIDs": [
+              1322304
+            ],
+            "bigwigsOptionIDs": [
+              1322304
+            ],
+            "bigwigsAuraIDs": [],
             "signature": "3382fed29763588b",
             "timing": "event only"
           },
@@ -2729,37 +3870,128 @@
           "repeat": null,
           "first": null,
           "learn": false,
-          "personalAura": [],
+          "personalAura": [
+            1306262
+          ],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
             "name": "Unstable Amethyst",
             "ids": [
               1306262
             ],
-            "sources": [],
+            "personalAura": [
+              1306262
+            ],
+            "sources": [
+              "Naowh journal",
+              "BigWigs aura"
+            ],
             "fojjiIDs": [],
-            "naowhIDs": [],
-            "signature": "8f9f5cb03870df7d",
+            "naowhIDs": [
+              1306262
+            ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [
+              1306262
+            ],
+            "signature": "1b8a5d3a1653147b",
             "timing": "event only"
           },
           "audience": "all"
+        },
+        {
+          "name": "Amethyst Attunement",
+          "ids": [
+            1304518
+          ],
+          "action": "Prepare for phase change",
+          "role": "all",
+          "repeat": null,
+          "first": 30.0,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated",
+          "confidence": {
+            "name": "Amethyst Attunement",
+            "ids": [
+              1304518
+            ],
+            "personalAura": [],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option"
+            ],
+            "fojjiIDs": [
+              1304518
+            ],
+            "naowhIDs": [
+              1304518
+            ],
+            "bigwigsOptionIDs": [
+              1304518
+            ],
+            "bigwigsAuraIDs": [],
+            "signature": "0cc1f1d46f1cec4d",
+            "timing": "estimated pull"
+          }
+        },
+        {
+          "name": "Amethyst Expulsion",
+          "ids": [
+            1305127
+          ],
+          "action": "Prepare for phase change",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "audience": "all",
+          "confidence": {
+            "name": "Amethyst Expulsion",
+            "ids": [
+              1305127
+            ],
+            "personalAura": [],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option"
+            ],
+            "fojjiIDs": [
+              1305127
+            ],
+            "naowhIDs": [
+              1305127
+            ],
+            "bigwigsOptionIDs": [
+              1305127
+            ],
+            "bigwigsAuraIDs": [],
+            "signature": "7471f9c7fab568b5",
+            "timing": "event only"
+          }
         }
       ]
     },
     {
-      "id": 0,
+      "id": 3483,
       "name": "Well of Sorrow",
       "aliases": [],
       "spells": [
         {
           "name": "Power Overwhelming",
           "ids": [
-            1293537
+            1311134
           ],
           "action": "Spread 8 yd; clear stacks in green pool when needed",
           "role": "all",
-          "repeat": null,
-          "first": null,
+          "repeat": 30.2,
+          "first": 10.0,
           "learn": false,
           "personalAura": [
             1293537
@@ -2768,15 +4000,34 @@
           "confidence": {
             "name": "Power Overwhelming",
             "ids": [
+              1311134
+            ],
+            "personalAura": [
               1293537
             ],
-            "sources": [],
-            "fojjiIDs": [],
-            "naowhIDs": [],
-            "signature": "b2e844c1979d6f84",
-            "timing": "event only"
+            "sources": [
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option",
+              "BigWigs aura"
+            ],
+            "fojjiIDs": [
+              1311134
+            ],
+            "naowhIDs": [
+              1311134
+            ],
+            "bigwigsOptionIDs": [
+              1311134
+            ],
+            "bigwigsAuraIDs": [
+              1293537
+            ],
+            "signature": "70c094feb227b50f",
+            "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Merciless Flood",
@@ -2785,9 +4036,9 @@
           ],
           "action": "Top up raid before cast",
           "role": "heal",
-          "repeat": 28,
-          "first": null,
-          "learn": true,
+          "repeat": 23.0,
+          "first": 20.3,
+          "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
@@ -2795,17 +4046,27 @@
             "ids": [
               1293569
             ],
+            "personalAura": [],
             "sources": [
-              "Fojji journal"
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option"
             ],
             "fojjiIDs": [
               1293569
             ],
-            "naowhIDs": [],
-            "signature": "abf26ca8f35fd989",
-            "timing": "estimated repeat"
+            "naowhIDs": [
+              1293569
+            ],
+            "bigwigsOptionIDs": [
+              1293569
+            ],
+            "bigwigsAuraIDs": [],
+            "signature": "2767ab603f077c7d",
+            "timing": "estimated pull"
           },
-          "audience": "heal"
+          "audience": "heal",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Hydraulic Press",
@@ -2814,9 +4075,9 @@
           ],
           "action": "Tank: use a defensive",
           "role": "tank",
-          "repeat": 18,
+          "repeat": null,
           "first": null,
-          "learn": true,
+          "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
@@ -2824,15 +4085,21 @@
             "ids": [
               1293599
             ],
+            "personalAura": [],
             "sources": [
-              "Fojji journal"
+              "Fojji journal",
+              "Naowh journal"
             ],
             "fojjiIDs": [
               1293599
             ],
-            "naowhIDs": [],
-            "signature": "473b3cd862667b87",
-            "timing": "estimated repeat"
+            "naowhIDs": [
+              1293599
+            ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
+            "signature": "ba506bb9b799b2a3",
+            "timing": "event only"
           },
           "audience": "tank"
         },
@@ -2849,18 +4116,61 @@
           "confidence": {
             "name": "Enrage",
             "ids": [],
+            "personalAura": [],
             "sources": [],
             "fojjiIDs": [],
             "naowhIDs": [],
-            "signature": "8e322780b563fc1a",
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
+            "signature": "54c061a5b63bd0c1",
             "timing": "estimated pull"
           },
-          "audience": "all"
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 Berserk"
+        },
+        {
+          "name": "Summon Tears",
+          "ids": [
+            1293400
+          ],
+          "action": "Pick up and kill adds",
+          "role": "all",
+          "repeat": null,
+          "first": 30.0,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "audience": "all",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated",
+          "confidence": {
+            "name": "Summon Tears",
+            "ids": [
+              1293400
+            ],
+            "personalAura": [],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option"
+            ],
+            "fojjiIDs": [
+              1293400
+            ],
+            "naowhIDs": [
+              1293400
+            ],
+            "bigwigsOptionIDs": [
+              1293400
+            ],
+            "bigwigsAuraIDs": [],
+            "signature": "537c57b6f8bbe20c",
+            "timing": "estimated pull"
+          }
         }
       ]
     },
     {
-      "id": 0,
+      "id": 3489,
       "name": "Khalith the Dreadspinner",
       "aliases": [
         "Khalith"
@@ -2876,21 +4186,37 @@
           "repeat": null,
           "first": null,
           "learn": false,
-          "personalAura": [],
+          "personalAura": [
+            1308207
+          ],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
             "name": "Fixate",
             "ids": [
               1308207
             ],
+            "personalAura": [
+              1308207
+            ],
             "sources": [
-              "Fojji journal"
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option",
+              "BigWigs aura"
             ],
             "fojjiIDs": [
               1308207
             ],
-            "naowhIDs": [],
-            "signature": "433ba5da81485541",
+            "naowhIDs": [
+              1308207
+            ],
+            "bigwigsOptionIDs": [
+              1308207
+            ],
+            "bigwigsAuraIDs": [
+              1308207
+            ],
+            "signature": "8c4d0d1bc4b17bba",
             "timing": "event only"
           },
           "audience": "all"
@@ -2903,7 +4229,7 @@
           "action": "Cleanse poison; heal raid",
           "role": "heal",
           "repeat": null,
-          "first": null,
+          "first": 20.5,
           "learn": false,
           "personalAura": [
             1292328
@@ -2914,13 +4240,29 @@
             "ids": [
               1292328
             ],
-            "sources": [],
+            "personalAura": [
+              1292328
+            ],
+            "sources": [
+              "Naowh journal",
+              "BigWigs option",
+              "BigWigs aura"
+            ],
             "fojjiIDs": [],
-            "naowhIDs": [],
-            "signature": "1a0825460d648f4c",
-            "timing": "event only"
+            "naowhIDs": [
+              1292328
+            ],
+            "bigwigsOptionIDs": [
+              1292328
+            ],
+            "bigwigsAuraIDs": [
+              1292328
+            ],
+            "signature": "cf1908526bf1548b",
+            "timing": "estimated pull"
           },
-          "audience": "heal"
+          "audience": "heal",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
         },
         {
           "name": "Dreadful Pierce",
@@ -2929,9 +4271,9 @@
           ],
           "action": "Tank: use defensive before hit",
           "role": "tank",
-          "repeat": 16,
-          "first": null,
-          "learn": true,
+          "repeat": null,
+          "first": 10.0,
+          "learn": false,
           "personalAura": [],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
@@ -2939,13 +4281,62 @@
             "ids": [
               1292327
             ],
-            "sources": [],
+            "personalAura": [],
+            "sources": [
+              "Naowh journal",
+              "BigWigs option"
+            ],
             "fojjiIDs": [],
-            "naowhIDs": [],
-            "signature": "4ab80b91cb7d274b",
-            "timing": "estimated repeat"
+            "naowhIDs": [
+              1292327
+            ],
+            "bigwigsOptionIDs": [
+              1292327
+            ],
+            "bigwigsAuraIDs": [],
+            "signature": "dd3dd57fe7c8887a",
+            "timing": "estimated pull"
           },
-          "audience": "tank"
+          "audience": "tank",
+          "firstSource": "BigWigs Forever v12.1.1 opening bar; estimated"
+        },
+        {
+          "name": "Coiled Gallows",
+          "ids": [
+            1308194
+          ],
+          "action": "Prepare for Coiled Gallows",
+          "role": "all",
+          "repeat": null,
+          "first": null,
+          "learn": false,
+          "personalAura": [],
+          "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
+          "audience": "all",
+          "confidence": {
+            "name": "Coiled Gallows",
+            "ids": [
+              1308194
+            ],
+            "personalAura": [],
+            "sources": [
+              "Fojji journal",
+              "Naowh journal",
+              "BigWigs option"
+            ],
+            "fojjiIDs": [
+              1308194
+            ],
+            "naowhIDs": [
+              1308194
+            ],
+            "bigwigsOptionIDs": [
+              1308194
+            ],
+            "bigwigsAuraIDs": [],
+            "signature": "e288892152baaa16",
+            "timing": "event only"
+          }
         }
       ]
     },
@@ -2971,6 +4362,7 @@
             "ids": [
               18435
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
               "Naowh journal"
@@ -2981,6 +4373,8 @@
             "naowhIDs": [
               18435
             ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "e44739a438acca8f",
             "timing": "event only"
           },
@@ -3003,6 +4397,7 @@
             "ids": [
               18500
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
               "Naowh journal"
@@ -3013,6 +4408,8 @@
             "naowhIDs": [
               18500
             ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "3b97da94873fe049",
             "timing": "event only"
           },
@@ -3035,6 +4432,7 @@
             "ids": [
               19633
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
               "Naowh journal"
@@ -3045,6 +4443,8 @@
             "naowhIDs": [
               19633
             ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "0a4fff7f48a045ea",
             "timing": "event only"
           },
@@ -3067,6 +4467,7 @@
             "ids": [
               18392
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
               "Naowh journal"
@@ -3077,6 +4478,8 @@
             "naowhIDs": [
               18392
             ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "b6beee64a973de7b",
             "timing": "event only"
           },
@@ -3099,6 +4502,7 @@
             "ids": [
               17086
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
               "Naowh journal"
@@ -3109,6 +4513,8 @@
             "naowhIDs": [
               17086
             ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "04dbf5d950c19fa6",
             "timing": "event only"
           },
@@ -3131,6 +4537,7 @@
             "ids": [
               22686
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal"
             ],
@@ -3138,6 +4545,8 @@
               22686
             ],
             "naowhIDs": [],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "9273527c6263e762",
             "timing": "event only"
           },
@@ -3160,6 +4569,7 @@
             "ids": [
               22191
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
               "Naowh journal"
@@ -3170,6 +4580,8 @@
             "naowhIDs": [
               22191
             ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "fbc9ccacef11500c",
             "timing": "event only"
           },
@@ -3192,6 +4604,7 @@
             "ids": [
               15847
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
               "Naowh journal"
@@ -3202,6 +4615,8 @@
             "naowhIDs": [
               15847
             ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "a247df7e17aba177",
             "timing": "event only"
           },
@@ -3224,6 +4639,7 @@
             "ids": [
               19983
             ],
+            "personalAura": [],
             "sources": [
               "Fojji journal",
               "Naowh journal"
@@ -3234,6 +4650,8 @@
             "naowhIDs": [
               19983
             ],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [],
             "signature": "54ba0bafd435c180",
             "timing": "event only"
           },
@@ -3242,7 +4660,7 @@
         {
           "name": "Engulfing Flames",
           "ids": [
-            20019
+            1297517
           ],
           "action": "If marked: move away from others",
           "role": "all",
@@ -3250,22 +4668,30 @@
           "first": null,
           "learn": false,
           "personalAura": [
-            20019
+            1297589
           ],
           "triggerPolicy": "readable boss cast or identified native timeline; personal aura only for whitelisted IDs",
           "confidence": {
             "name": "Engulfing Flames",
             "ids": [
-              20019
+              1297517
+            ],
+            "personalAura": [
+              1297589
             ],
             "sources": [
-              "Naowh journal"
+              "Fojji journal",
+              "BigWigs aura"
             ],
-            "fojjiIDs": [],
-            "naowhIDs": [
-              20019
+            "fojjiIDs": [
+              1297589
             ],
-            "signature": "b55bc1e3e1a7be4f",
+            "naowhIDs": [],
+            "bigwigsOptionIDs": [],
+            "bigwigsAuraIDs": [
+              1297589
+            ],
+            "signature": "270324f2d42d7b66",
             "timing": "event only"
           },
           "audience": "all"

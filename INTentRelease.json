@@ -1,13 +1,14 @@
 {
-  "version": "0.4.2",
-  "date": "2026-12-10",
-  "title": "Personal movement warnings only when debuffed",
+  "version": "0.4.3",
+  "date": "2026-12-11",
+  "title": "Morning upstream encounter and spell ID update",
   "changes": [
-    "Targeted boss casts now use neutral raid bar cues, not personal movement instructions.",
-    "Confirmed player aura triggers personal text, icon, optional speech and real expiration circle; removal clears them.",
-    "Readable identity without duration gives a short personal notice but no invented timer. Unknown personal triggers remain neutral."
+    "Compared BigWigs Forever 12.1.1, Naowh 1.9.7 and Fojji 4.1.5; added 16 mechanics and 32 newly mapped boss/spell ID pairs. Fixed Well of Sorrow (3483) and Khalith (3489) encounter IDs.",
+    "Added or refreshed 48 source-backed opening estimates. Removed unsupported generic repeating estimates; selected repeat values follow explicit upstream timings.",
+    "Corrected actual aura IDs for Mycosis and Engulfing Flames; confirmed Heaven's Wrath, Soul Rip and Fixate personal triggers from BigWigs AuraData.",
+    "Full phase-dependent sequencing and restricted cast identity remain unverified; additional source IDs retained as research candidates."
   ],
   "install": "Close WoW. Remove the old INTentRaidCues folder (not its SavedVariables). Extract INTentRaidTimers from the ZIP into AddOns, replacing existing files. Restart and click the minimap button or type /irtools.",
-  "status": "Lua 5.1 simulated target filtering, aura lifecycle and TTS tests passed. Live aura readability and targeting still require raid verification.",
+  "status": "Lua 5.1 simulated mappings, estimates, aura filtering and cleanup passed; no actual raid verification.",
   "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools.zip"
 }
