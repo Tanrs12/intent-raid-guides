@@ -25,3 +25,6 @@ DBM public timer callback wiki, Core callback registration/Announce/Timer source
 
 ## 14 December loader fix
 User reported BigWigs premature load warning. Confirmed Loader.lua scans OptionalDeps against denylist containing BigWigs_Forever. Removed that dependency from IRT only; no direct LoadAddOn calls in IRT. BigWigs loader dependency and callback registration retained. Preview 0.5.19; no timer changes. In-client verification pending.
+
+## 14 December Fojji integration
+Installed DBM Core 12.1.29 and Forever module confirmed; actual Timer.lua begin/pause/resume/stop/update signatures inspected. ForeverAuras 1.4.63 installed and three Fojji raid packs present. Reviewed exposed dispatcher and registered metadata API; independently authored optional timer-event adapter using runtime matching and readable-value checks. No paid pack code/data copied into IRT. Mocked lifecycle, scope, dedup, priority and regression tests pass. Live event delivery and suppression interaction remain unverified. Preview 0.5.20.

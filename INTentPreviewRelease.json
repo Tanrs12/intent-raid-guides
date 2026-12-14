@@ -1,12 +1,13 @@
 {
-  "version": "0.5.19",
+  "version": "0.5.20",
   "date": "2026-12-14",
-  "title": "BigWigs loading fix",
+  "title": "Optional Fojji timer source",
   "changes": [
-    "Removed BigWigs_Forever from IRT optional dependencies, preventing premature raid-module loading. BigWigs manages its own encounter module lifecycle.",
-    "Existing BigWigs callbacks, hybrid engine, DBM integration and all three modes retained. No timing or display settings changed."
+    "Optional ForeverAuras timer adapter in Option 2 supports Hyjal, Barrow Deeps and Onyxia event namespaces, with FojjiCore encounter and spell matching.",
+    "Readable starts, pause, rearm, stop, expiry and reset are supported. Fojji is a fallback behind BigWigs, DBM and exact native predictions.",
+    "No paid raid-pack code or data included; no new forced-load dependency or settings changes."
   ],
-  "status": "Installed loader denylist and manifest checked; existing native lifecycle/Sylvestris/Gharalis regressions passed. In-client reload and raid validation pending.",
-  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.19-preview.zip",
-  "sha256": "400c5f09e5eb2d48fd87cadae4dc2ba50519b020ccd75d9d5137e32a08c3b6f5"
+  "status": "Mocked Fojji event lifecycle, encounter/pack/spell gates, unreadable duration, dedup and source priority passed, alongside prior DBM, emote and encounter tests. Actual raid event delivery, metadata availability and suppression interaction unverified; live test needed.",
+  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.20-preview.zip",
+  "sha256": "9af2e5fed10cf34ba9567a3f39731cb963fc65f29dee452c0aca574e358342d7"
 }
