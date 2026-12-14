@@ -1,13 +1,13 @@
 {
-  "version": "0.5.16",
+  "version": "0.5.17",
   "date": "2026-12-14",
-  "title": "Native timeline duplicate protection",
+  "title": "Hybrid source arbitration",
   "changes": [
-    "Native timeline duplicate ADDED events no longer reset countdowns; distinct next events remain eligible.",
-    "Includes v0.5.15 encounter adapters for all 19 supported bosses, dispel callouts, and mode isolation from intervening previews.",
-    "Retains pull-relative backup timers and observed cast deduplication; no new speculative boss timings."
+    "Option 2 now arbitrates between identifiable native timeline timers, BigWigs predictions and bounded IRT estimates. Exact named native timers can win over equivalent upstream bars; estimates never override boss-mod timing.",
+    "Distinct later estimates can remain on standby while a native countdown is active. Source cancellation discards overlapping backups rather than resurrecting the same cast.",
+    "Existing independent and companion modes, role filters, recordings and dispel tracker retained. Source choice is recorded."
   ],
-  "status": "All Lua files compiled in simulation; native expiry, replacement, duplicate event and cleanup tested across 19 bosses, plus ten additional encounter adapters and Sylvestris/Gharalis regressions. Live raid verification pending.",
-  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.16-preview.zip",
-  "sha256": "2f514e70dc7cc4731457b6bb910b1bbbfcc3ed399ca401a9cfca95d43317a683"
+  "status": "Simulated 19-boss native lifecycle, ten additional encounter adapters, Sylvestris/Gharalis regressions, hybrid priority/standby and BigWigs callback cancellation and equivalent-bar coverage passed. Live validation pending. DBM adapter and complete additional trigger-source integration not included.",
+  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.17-preview.zip",
+  "sha256": "d4c0227cf753ebafa428885ed84e69d6c242bb6220ffb65e0b9c1a9da916f8f6"
 }
