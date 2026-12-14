@@ -1,13 +1,12 @@
 {
-  "version": "0.5.18",
+  "version": "0.5.19",
   "date": "2026-12-14",
-  "title": "Optional DBM and emote triggers",
+  "title": "BigWigs loading fix",
   "changes": [
-    "Optional DBM timer callback adapter in Option 2: begin/start, update, pause, resume, stop, expiry and stage handling; exact module and spell matching, variance handling, lifecycle recording.",
-    "19 DBM encounter module names checked against public source; eight have no timer declarations at review. BigWigs takes priority for duplicate predictions. DBM announcements recorded as diagnostics, not assumed casts.",
-    "Readable Onyxia Deep Breath emote added with phase, sender and duplicate guards; other unverified emotes not guessed."
+    "Removed BigWigs_Forever from IRT optional dependencies, preventing premature raid-module loading. BigWigs manages its own encounter module lifecycle.",
+    "Existing BigWigs callbacks, hybrid engine, DBM integration and all three modes retained. No timing or display settings changed."
   ],
-  "status": "Mocked DBM lifecycle, module mapping, variance and emote tests passed, as did prior 19-boss lifecycle, ten encounter adapters and hybrid standby regressions. DBM is not installed; no live validation. Fojji live pack integration remains blocked by absent encounter pack and unverified runtime API.",
-  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.18-preview.zip",
-  "sha256": "f13dfbd25403c803d05658efad3d0819676b9c61a75a8ee3c81b220147e22492"
+  "status": "Installed loader denylist and manifest checked; existing native lifecycle/Sylvestris/Gharalis regressions passed. In-client reload and raid validation pending.",
+  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.19-preview.zip",
+  "sha256": "400c5f09e5eb2d48fd87cadae4dc2ba50519b020ccd75d9d5137e32a08c3b6f5"
 }
