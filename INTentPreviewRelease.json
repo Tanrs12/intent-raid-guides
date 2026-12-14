@@ -1,13 +1,13 @@
 {
-  "version": "0.5.27",
+  "version": "0.5.28",
   "date": "2026-12-14",
-  "title": "Shared raid HUD and source cues",
+  "title": "Native conditional warnings",
   "changes": [
-    "Naowh and Fojji readable encounter reminders now use the same IRT HUD, including circles, text, icons, cast displays, prewarnings and readable target labels. Exact matching visible originals may be hidden reversibly; unknown, ambiguous, protected and restricted presentations are retained.",
-    "Explicit BigWigs cast bars no longer replace the next cooldown. Equivalent source reminders deduplicate; presentation duration is separate from ability cooldown. IRT voice deduplicates its own cues and avoids matched configured Naowh audio where detected. Third-party audio is retained where individual replacement is not safe.",
-    "18 exact encounter/spell instruction entries added to the runtime source-only registry. Audit of 83 historical candidate IDs: 3 already mapped, 18 existing or public aura instructions, 62 unresolved aliases/effects/possible new mechanics. Unknown entries are not assigned invented instructions."
+    "Chillhowl Snowlder Toss personal warning now uses a native conditional-opacity widget in the IRT text HUD. The targeting boolean is forwarded to the supported display API without being inspected or used for timing, priority, sound or logic.",
+    "Verified exact encounter, source region and readable 2.5-second display lifetime. Original warning is retained/restored on API rejection, invalid state, settings, reset or encounter end. One text slot is reserved independently of target truth; circle layout unchanged.",
+    "Corrected Snowlder Toss identity to 1302770. Independently authored bridge, no private pack code or assets included. Other restricted presentation types still require review."
   ],
-  "status": "Fojji visible circle, cast, target and source-only prewarning tests, Naowh visible reminder replacement, BigWigs cast lifecycle, scoped cue lookup and prior 19-encounter native / ten additional encounter / DBM and Fojji timer regressions passed in offline simulations. No live validation. Full external audio, unsupported warning shapes and complete candidate classification are not finished.",
-  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.27-preview.zip",
-  "sha256": "8cc24bc7a7f167fcb7f93c0ede971ca7426fecfee50b73a5fc17c0ba3946daea"
+  "status": "Native UI mock tests for both opaque boolean values, same routing, API failure, settings, mismatch, reset, expiry, wipe and foreign encounter passed; prior Fojji/Naowh HUD, BigWigs cast and 19 native/10 encounter regressions passed. Actual client compatibility is not yet raid-tested.",
+  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.28-preview.zip",
+  "sha256": "2c966bceffae60a1ad42b3c9ad43eefbfb0d33532af38c29e31b2c4fc09aaefc"
 }
