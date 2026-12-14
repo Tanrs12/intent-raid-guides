@@ -31,3 +31,6 @@ Installed DBM Core 12.1.29 and Forever module confirmed; actual Timer.lua begin/
 
 ## 14 December unified sources
 Naowh 2.1.4 RT.Listen trace examined: shown duration is not a cooldown. Only explicit backup deadline followed by matching shown confirmation is accepted, as approximate. Other trace events not treated as exact lifecycle. Hybrid restores opted-in independent suppression for all sources; DBM global boss timer option stops callback production, so it is only suppressed in independent mode with consent. No paid pack code or data copied. Mocked tests passed; live validation outstanding. Preview 0.5.21.
+
+## 14 December unified display preview
+Option 1/2 saved-settings experiment passed: 89 Fojji timer overrides (68 HYJ, 17 BD, 4 ONY), all restored in hybrid; DBM setting restored, BigWigs Forever enabled, aura load/scripts untouched. Hyjal v1.2.0 and Barrow Deeps v1.0.4 imported, 20/22 controller script fingerprints changed. Independently authored runtime source-only registry and reversible matched DBM/Fojji alpha suppression in v0.5.22. No source engine disabled, no third-party code or paid data included. Unknown mechanic instructions unverified. Mocked tests passed; actual frame compatibility, Naowh output suppression, Fojji non-timer displays and detailed controller trigger review still pending. Stable remains unchanged.

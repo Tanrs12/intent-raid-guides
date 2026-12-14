@@ -1,13 +1,13 @@
 {
-  "version": "0.5.21",
+  "version": "0.5.22",
   "date": "2026-12-14",
-  "title": "Unified hybrid sources",
+  "title": "Unified display preview",
   "changes": [
-    "Option 2 renamed IRT Hybrid: retains BigWigs, DBM, Fojji, native and IRT predictions; Naowh explicit confirmed backup deadlines added as approximate fallbacks.",
-    "Independent-mode suppression is restored automatically when switching to Hybrid or Companion, including DBM boss timer setting if changed with consent.",
-    "Source lifecycle remains separate; no paid pack code/data included. External displays can still duplicate IRT until safe display-only suppression is verified."
+    "Hybrid now accepts encounter-scoped, readable, source-only spell IDs into the existing IRT display stack. Known mechanics retain curated IRT instructions; source-only instructions are explicitly unverified.",
+    "Reversible DBM and Fojji original-bar alpha suppression only when a matching, equivalent IRT bar is rendered. Restores original on cancel, mismatch, encounter end or mode switch.",
+    "No third-party engine or settings disabled by this display layer. Unmatched/secret/protected displays are left intact; Naowh and non-bar display integration remain incomplete."
   ],
-  "status": "Naowh backup-confirmation, expiry, priority, mode isolation, DBM/Naowh/Fojji settings restoration, 19 native lifecycle and ten encounter regressions passed in mocks. Live source delivery and raid validation outstanding.",
-  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.21-preview.zip",
-  "sha256": "d957fc5e366ffd0bea0ac013de449069a7b1ebf646e284635b951683d71eb80b"
+  "status": "Source-only registry, DBM visible replacement/restoration, Fojji exact clone/deadline replacement/restoration and prior encounter regressions passed in simulated tests. Live frame compatibility and full display unification not yet verified.",
+  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.22-preview.zip",
+  "sha256": "d67bc45390c656cde032277a69c4097e96ddec83c6c68cb8e48ab3be5b10bf02"
 }
