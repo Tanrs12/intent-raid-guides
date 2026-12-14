@@ -1,13 +1,13 @@
 {
-  "version": "0.5.20",
+  "version": "0.5.21",
   "date": "2026-12-14",
-  "title": "Optional Fojji timer source",
+  "title": "Unified hybrid sources",
   "changes": [
-    "Optional ForeverAuras timer adapter in Option 2 supports Hyjal, Barrow Deeps and Onyxia event namespaces, with FojjiCore encounter and spell matching.",
-    "Readable starts, pause, rearm, stop, expiry and reset are supported. Fojji is a fallback behind BigWigs, DBM and exact native predictions.",
-    "No paid raid-pack code or data included; no new forced-load dependency or settings changes."
+    "Option 2 renamed IRT Hybrid: retains BigWigs, DBM, Fojji, native and IRT predictions; Naowh explicit confirmed backup deadlines added as approximate fallbacks.",
+    "Independent-mode suppression is restored automatically when switching to Hybrid or Companion, including DBM boss timer setting if changed with consent.",
+    "Source lifecycle remains separate; no paid pack code/data included. External displays can still duplicate IRT until safe display-only suppression is verified."
   ],
-  "status": "Mocked Fojji event lifecycle, encounter/pack/spell gates, unreadable duration, dedup and source priority passed, alongside prior DBM, emote and encounter tests. Actual raid event delivery, metadata availability and suppression interaction unverified; live test needed.",
-  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.20-preview.zip",
-  "sha256": "9af2e5fed10cf34ba9567a3f39731cb963fc65f29dee452c0aca574e358342d7"
+  "status": "Naowh backup-confirmation, expiry, priority, mode isolation, DBM/Naowh/Fojji settings restoration, 19 native lifecycle and ten encounter regressions passed in mocks. Live source delivery and raid validation outstanding.",
+  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.21-preview.zip",
+  "sha256": "d957fc5e366ffd0bea0ac013de449069a7b1ebf646e284635b951683d71eb80b"
 }

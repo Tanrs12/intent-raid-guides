@@ -28,3 +28,6 @@ User reported BigWigs premature load warning. Confirmed Loader.lua scans Optiona
 
 ## 14 December Fojji integration
 Installed DBM Core 12.1.29 and Forever module confirmed; actual Timer.lua begin/pause/resume/stop/update signatures inspected. ForeverAuras 1.4.63 installed and three Fojji raid packs present. Reviewed exposed dispatcher and registered metadata API; independently authored optional timer-event adapter using runtime matching and readable-value checks. No paid pack code/data copied into IRT. Mocked lifecycle, scope, dedup, priority and regression tests pass. Live event delivery and suppression interaction remain unverified. Preview 0.5.20.
+
+## 14 December unified sources
+Naowh 2.1.4 RT.Listen trace examined: shown duration is not a cooldown. Only explicit backup deadline followed by matching shown confirmation is accepted, as approximate. Other trace events not treated as exact lifecycle. Hybrid restores opted-in independent suppression for all sources; DBM global boss timer option stops callback production, so it is only suppressed in independent mode with consent. No paid pack code or data copied. Mocked tests passed; live validation outstanding. Preview 0.5.21.
