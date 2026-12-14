@@ -1,13 +1,13 @@
 {
-  "version": "0.5.17",
+  "version": "0.5.18",
   "date": "2026-12-14",
-  "title": "Hybrid source arbitration",
+  "title": "Optional DBM and emote triggers",
   "changes": [
-    "Option 2 now arbitrates between identifiable native timeline timers, BigWigs predictions and bounded IRT estimates. Exact named native timers can win over equivalent upstream bars; estimates never override boss-mod timing.",
-    "Distinct later estimates can remain on standby while a native countdown is active. Source cancellation discards overlapping backups rather than resurrecting the same cast.",
-    "Existing independent and companion modes, role filters, recordings and dispel tracker retained. Source choice is recorded."
+    "Optional DBM timer callback adapter in Option 2: begin/start, update, pause, resume, stop, expiry and stage handling; exact module and spell matching, variance handling, lifecycle recording.",
+    "19 DBM encounter module names checked against public source; eight have no timer declarations at review. BigWigs takes priority for duplicate predictions. DBM announcements recorded as diagnostics, not assumed casts.",
+    "Readable Onyxia Deep Breath emote added with phase, sender and duplicate guards; other unverified emotes not guessed."
   ],
-  "status": "Simulated 19-boss native lifecycle, ten additional encounter adapters, Sylvestris/Gharalis regressions, hybrid priority/standby and BigWigs callback cancellation and equivalent-bar coverage passed. Live validation pending. DBM adapter and complete additional trigger-source integration not included.",
-  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.17-preview.zip",
-  "sha256": "d4c0227cf753ebafa428885ed84e69d6c242bb6220ffb65e0b9c1a9da916f8f6"
+  "status": "Mocked DBM lifecycle, module mapping, variance and emote tests passed, as did prior 19-boss lifecycle, ten encounter adapters and hybrid standby regressions. DBM is not installed; no live validation. Fojji live pack integration remains blocked by absent encounter pack and unverified runtime API.",
+  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.18-preview.zip",
+  "sha256": "f13dfbd25403c803d05658efad3d0819676b9c61a75a8ee3c81b220147e22492"
 }
