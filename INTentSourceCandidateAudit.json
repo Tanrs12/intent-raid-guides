@@ -1,0 +1,723 @@
+{
+  "scope": "83 historical journal candidates; not a list of 83 distinct active mechanics. Counts are cached log sightings, not proof of readable in-client signals. Same-name aliases require additional evidence.",
+  "rows": [
+    {
+      "encounter": 3337,
+      "boss": "Bandalar",
+      "id": 1330887,
+      "status": "existing exact cue",
+      "cast_log_pulls": 0,
+      "existing_cue": [
+        "Thorns Aura",
+        "Heal reflected melee damage"
+      ]
+    },
+    {
+      "encounter": 3338,
+      "boss": "Old Gloomlurker",
+      "id": 1289927,
+      "status": "existing exact cue",
+      "cast_log_pulls": 78,
+      "existing_cue": [
+        "Renewing Fog",
+        "Off-tank: keep adds away from boss"
+      ]
+    },
+    {
+      "encounter": 3345,
+      "boss": "Gharalis the Abyssal",
+      "id": 1287664,
+      "status": "not verified",
+      "cast_log_pulls": 74,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3346,
+      "boss": "Kathris the Haunted",
+      "id": 1269554,
+      "status": "existing exact cue",
+      "cast_log_pulls": 0,
+      "existing_cue": [
+        "Haunt",
+        "Heal raid damage"
+      ]
+    },
+    {
+      "encounter": 3346,
+      "boss": "Kathris the Haunted",
+      "id": 1270187,
+      "status": "not verified",
+      "cast_log_pulls": 330,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3346,
+      "boss": "Kathris the Haunted",
+      "id": 1270427,
+      "status": "existing exact cue",
+      "cast_log_pulls": 283,
+      "existing_cue": [
+        "Malady",
+        "Heal raid damage"
+      ]
+    },
+    {
+      "encounter": 3346,
+      "boss": "Kathris the Haunted",
+      "id": 1286301,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3346,
+      "boss": "Kathris the Haunted",
+      "id": 1289433,
+      "status": "public aura cue",
+      "cast_log_pulls": 330,
+      "existing_cue": [
+        "Shadow Vent",
+        "Move out of Shadow Vent"
+      ]
+    },
+    {
+      "encounter": 3346,
+      "boss": "Kathris the Haunted",
+      "id": 1289434,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3346,
+      "boss": "Kathris the Haunted",
+      "id": 1294620,
+      "status": "existing exact cue",
+      "cast_log_pulls": 0,
+      "existing_cue": [
+        "Aura of Fear",
+        "Melee: stay at max hitbox range"
+      ]
+    },
+    {
+      "encounter": 3341,
+      "boss": "Priestess of the Eclipse",
+      "id": 1270830,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3341,
+      "boss": "Priestess of the Eclipse",
+      "id": 1271008,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3341,
+      "boss": "Priestess of the Eclipse",
+      "id": 1271047,
+      "status": "existing exact cue",
+      "cast_log_pulls": 0,
+      "existing_cue": [
+        "Umbral Venting",
+        "Heal raid damage"
+      ]
+    },
+    {
+      "encounter": 3341,
+      "boss": "Priestess of the Eclipse",
+      "id": 1271100,
+      "status": "existing exact cue",
+      "cast_log_pulls": 0,
+      "existing_cue": [
+        "Lunar Venting",
+        "Heal raid damage"
+      ]
+    },
+    {
+      "encounter": 3341,
+      "boss": "Priestess of the Eclipse",
+      "id": 1271414,
+      "status": "public aura cue",
+      "cast_log_pulls": 164,
+      "existing_cue": [
+        "Collapsing Star",
+        "Move out of the collapsing star"
+      ]
+    },
+    {
+      "encounter": 3341,
+      "boss": "Priestess of the Eclipse",
+      "id": 1294914,
+      "status": "not verified",
+      "cast_log_pulls": 79,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3341,
+      "boss": "Priestess of the Eclipse",
+      "id": 1294928,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3342,
+      "boss": "The Restoration of Ala'ro",
+      "id": 1288447,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3342,
+      "boss": "The Restoration of Ala'ro",
+      "id": 1288548,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3342,
+      "boss": "The Restoration of Ala'ro",
+      "id": 1289452,
+      "status": "not verified",
+      "cast_log_pulls": 13,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3342,
+      "boss": "The Restoration of Ala'ro",
+      "id": 1290040,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3342,
+      "boss": "The Restoration of Ala'ro",
+      "id": 1307848,
+      "status": "not verified",
+      "cast_log_pulls": 86,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3342,
+      "boss": "The Restoration of Ala'ro",
+      "id": 1331079,
+      "status": "existing exact cue",
+      "cast_log_pulls": 50,
+      "existing_cue": [
+        "Moonfire",
+        "Heal Moonfire targets"
+      ]
+    },
+    {
+      "encounter": 3343,
+      "boss": "Tracker Stillwind",
+      "id": 1288847,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3343,
+      "boss": "Tracker Stillwind",
+      "id": 1288972,
+      "status": "not verified",
+      "cast_log_pulls": 41,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3343,
+      "boss": "Tracker Stillwind",
+      "id": 1289375,
+      "status": "existing exact cue",
+      "cast_log_pulls": 152,
+      "existing_cue": [
+        "Biting Chill",
+        "Heal constant raid damage"
+      ]
+    },
+    {
+      "encounter": 3343,
+      "boss": "Tracker Stillwind",
+      "id": 1294269,
+      "status": "existing exact cue",
+      "cast_log_pulls": 0,
+      "existing_cue": [
+        "Burning Blade",
+        "Heal hit players"
+      ]
+    },
+    {
+      "encounter": 3343,
+      "boss": "Tracker Stillwind",
+      "id": 1294270,
+      "status": "already mapped",
+      "cast_log_pulls": 137,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3343,
+      "boss": "Tracker Stillwind",
+      "id": 1294273,
+      "status": "existing exact cue",
+      "cast_log_pulls": 0,
+      "existing_cue": [
+        "Chilling Blade",
+        "Heal active tank"
+      ]
+    },
+    {
+      "encounter": 3343,
+      "boss": "Tracker Stillwind",
+      "id": 1294274,
+      "status": "already mapped",
+      "cast_log_pulls": 146,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3344,
+      "boss": "Ancient of Decay",
+      "id": 1258753,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3339,
+      "boss": "Time-Lost Battalion",
+      "id": 1290793,
+      "status": "not verified",
+      "cast_log_pulls": 137,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3339,
+      "boss": "Time-Lost Battalion",
+      "id": 1291143,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3339,
+      "boss": "Time-Lost Battalion",
+      "id": 1291146,
+      "status": "not verified",
+      "cast_log_pulls": 126,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3339,
+      "boss": "Time-Lost Battalion",
+      "id": 1291147,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3339,
+      "boss": "Time-Lost Battalion",
+      "id": 1291383,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3339,
+      "boss": "Time-Lost Battalion",
+      "id": 1294208,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3339,
+      "boss": "Time-Lost Battalion",
+      "id": 1294592,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3339,
+      "boss": "Time-Lost Battalion",
+      "id": 1313148,
+      "status": "existing exact cue",
+      "cast_log_pulls": 136,
+      "existing_cue": [
+        "Fel Fire",
+        "Move out of fire"
+      ]
+    },
+    {
+      "encounter": 3339,
+      "boss": "Time-Lost Battalion",
+      "id": 1313153,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3340,
+      "boss": "Sylvestris Dusksong",
+      "id": 1272606,
+      "status": "already mapped",
+      "cast_log_pulls": 65,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3340,
+      "boss": "Sylvestris Dusksong",
+      "id": 1272941,
+      "status": "not verified",
+      "cast_log_pulls": 66,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "id": 1280471,
+      "status": "not verified",
+      "cast_log_pulls": 179,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "id": 1280669,
+      "status": "not verified",
+      "cast_log_pulls": 179,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "id": 1289126,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "id": 1289127,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "id": 1289128,
+      "status": "not verified",
+      "cast_log_pulls": 179,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "id": 1289131,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "id": 1289132,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "id": 1289135,
+      "status": "not verified",
+      "cast_log_pulls": 179,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "id": 1289139,
+      "status": "not verified",
+      "cast_log_pulls": 179,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "id": 1289140,
+      "status": "not verified",
+      "cast_log_pulls": 179,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "id": 1289141,
+      "status": "not verified",
+      "cast_log_pulls": 179,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "id": 1289142,
+      "status": "not verified",
+      "cast_log_pulls": 179,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "id": 1289143,
+      "status": "not verified",
+      "cast_log_pulls": 176,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "id": 1289144,
+      "status": "not verified",
+      "cast_log_pulls": 177,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "id": 1289238,
+      "status": "not verified",
+      "cast_log_pulls": 178,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "id": 1335345,
+      "status": "not verified",
+      "cast_log_pulls": 178,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3348,
+      "boss": "Nythus the Dreambound",
+      "id": 1270257,
+      "status": "not verified",
+      "cast_log_pulls": 28,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3348,
+      "boss": "Nythus the Dreambound",
+      "id": 1271091,
+      "status": "not verified",
+      "cast_log_pulls": 28,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3348,
+      "boss": "Nythus the Dreambound",
+      "id": 1319611,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3349,
+      "boss": "The Wild King",
+      "id": 1268774,
+      "status": "not verified",
+      "cast_log_pulls": 62,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3349,
+      "boss": "The Wild King",
+      "id": 1268815,
+      "status": "not verified",
+      "cast_log_pulls": 61,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3349,
+      "boss": "The Wild King",
+      "id": 1268826,
+      "status": "not verified",
+      "cast_log_pulls": 63,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3349,
+      "boss": "The Wild King",
+      "id": 1269048,
+      "status": "not verified",
+      "cast_log_pulls": 27,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3349,
+      "boss": "The Wild King",
+      "id": 1270178,
+      "status": "existing exact cue",
+      "cast_log_pulls": 64,
+      "existing_cue": [
+        "Cosmic Wrath",
+        "Tank: use a defensive"
+      ]
+    },
+    {
+      "encounter": 3349,
+      "boss": "The Wild King",
+      "id": 1327341,
+      "status": "not verified",
+      "cast_log_pulls": 62,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3349,
+      "boss": "The Wild King",
+      "id": 1327369,
+      "status": "existing exact cue",
+      "cast_log_pulls": 55,
+      "existing_cue": [
+        "Fixate",
+        "Fixated player: kite spirit past boss for cleave"
+      ]
+    },
+    {
+      "encounter": 3491,
+      "boss": "Chillhowl",
+      "id": 1302609,
+      "status": "existing exact cue",
+      "cast_log_pulls": 0,
+      "existing_cue": [
+        "Bitter Cold",
+        "Tanks: take turns tanking to split debuff stacks"
+      ]
+    },
+    {
+      "encounter": 3491,
+      "boss": "Chillhowl",
+      "id": 1302766,
+      "status": "not verified",
+      "cast_log_pulls": 14,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3491,
+      "boss": "Chillhowl",
+      "id": 1302987,
+      "status": "not verified",
+      "cast_log_pulls": 14,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3486,
+      "boss": "Elder Tangleclaw",
+      "id": 1298962,
+      "status": "not verified",
+      "cast_log_pulls": 22,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3486,
+      "boss": "Elder Tangleclaw",
+      "id": 1299004,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3486,
+      "boss": "Elder Tangleclaw",
+      "id": 1299020,
+      "status": "not verified",
+      "cast_log_pulls": 24,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3486,
+      "boss": "Elder Tangleclaw",
+      "id": 1302496,
+      "status": "not verified",
+      "cast_log_pulls": 21,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3484,
+      "boss": "Amethrax",
+      "id": 1303673,
+      "status": "existing exact cue",
+      "cast_log_pulls": 0,
+      "existing_cue": [
+        "Jagged Wounds",
+        "Use defensive if taking second hit"
+      ]
+    },
+    {
+      "encounter": 3483,
+      "boss": "Well of Sorrow",
+      "id": 1293604,
+      "status": "not verified",
+      "cast_log_pulls": 7,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3483,
+      "boss": "Well of Sorrow",
+      "id": 1311670,
+      "status": "not verified",
+      "cast_log_pulls": 20,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3483,
+      "boss": "Well of Sorrow",
+      "id": 1335469,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 3489,
+      "boss": "Khalith the Dreadspinner",
+      "id": 1311115,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 1084,
+      "boss": "Onyxia",
+      "id": 20019,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 1084,
+      "boss": "Onyxia",
+      "id": 20279,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    },
+    {
+      "encounter": 1084,
+      "boss": "Onyxia",
+      "id": 26662,
+      "status": "not verified",
+      "cast_log_pulls": 0,
+      "existing_cue": null
+    }
+  ]
+}

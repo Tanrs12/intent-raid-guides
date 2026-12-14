@@ -1,13 +1,13 @@
 {
-  "version": "0.5.24",
+  "version": "0.5.27",
   "date": "2026-12-14",
-  "title": "Khalith timer continuity",
+  "title": "Shared raid HUD and source cues",
   "changes": [
-    "Khalith Ruinous Blight fallback now starts at 20.55s, with bounded 24\u201328s repeat estimates. Independently checked against 30 cached pulls across 13 reports: median first 20.5785s, median repeat 25.54s, 117/119 repeat intervals inside window.",
-    "Readable death of the exact Khalith or Arrax NPC cancels its own IRT timer family and rejects late rearming, preserving the surviving boss. Dreadful Pierce visible to tank and healer roles.",
-    "BigWigs Forever v12.1.6 six-file comparison reviewed; remaining changes are emphasis defaults. FojjiCore 4.1.16 public metadata methods remain available. No blanket disabling or restricted identity inference."
+    "Naowh and Fojji readable encounter reminders now use the same IRT HUD, including circles, text, icons, cast displays, prewarnings and readable target labels. Exact matching visible originals may be hidden reversibly; unknown, ambiguous, protected and restricted presentations are retained.",
+    "Explicit BigWigs cast bars no longer replace the next cooldown. Equivalent source reminders deduplicate; presentation duration is separate from ability cooldown. IRT voice deduplicates its own cues and avoids matched configured Naowh audio where detected. Third-party audio is retained where individual replacement is not safe.",
+    "18 exact encounter/spell instruction entries added to the runtime source-only registry. Audit of 83 historical candidate IDs: 3 already mapped, 18 existing or public aura instructions, 62 unresolved aliases/effects/possible new mechanics. Unknown entries are not assigned invented instructions."
   ],
-  "status": "New timing/actor-death and prior 19-boss lifecycle, ten encounter adapters, Hybrid continuity and DBM/Fojji replacement simulations passed. Cached log comparison is not live validation. Full external HUD unification remains incomplete.",
-  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.24-preview.zip",
-  "sha256": "c526103d1f2448be8d331967e8a8c3aadbb801bfa3bf5b2ab9dbd3818e6e8cc7"
+  "status": "Fojji visible circle, cast, target and source-only prewarning tests, Naowh visible reminder replacement, BigWigs cast lifecycle, scoped cue lookup and prior 19-encounter native / ten additional encounter / DBM and Fojji timer regressions passed in offline simulations. No live validation. Full external audio, unsupported warning shapes and complete candidate classification are not finished.",
+  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.27-preview.zip",
+  "sha256": "8cc24bc7a7f167fcb7f93c0ede971ca7426fecfee50b73a5fc17c0ba3946daea"
 }
