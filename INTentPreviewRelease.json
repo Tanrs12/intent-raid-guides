@@ -1,13 +1,13 @@
 {
-  "version": "0.5.22",
+  "version": "0.5.23",
   "date": "2026-12-14",
-  "title": "Unified display preview",
+  "title": "Hybrid cast continuity",
   "changes": [
-    "Hybrid now accepts encounter-scoped, readable, source-only spell IDs into the existing IRT display stack. Known mechanics retain curated IRT instructions; source-only instructions are explicitly unverified.",
-    "Reversible DBM and Fojji original-bar alpha suppression only when a matching, equivalent IRT bar is rendered. Restores original on cancel, mismatch, encounter end or mode switch.",
-    "No third-party engine or settings disabled by this display layer. Unmatched/secret/protected displays are left intact; Naowh and non-bar display integration remain incomplete."
+    "Hybrid accepts readable casts from verified hostile encounter NPCs on target, focus and nameplates, retaining existing cast deduplication and refusing restricted identities.",
+    "Sylvestris phase openings and repeat windows now have bounded Hybrid fallbacks. Readable phase casts can seed a phase when upstream stage is unavailable; an upstream stage takes precedence.",
+    "Kathris early counted BigWigs Soul Tether messages are ignored in the first 25 seconds; actual readable casts remain accepted. Existing timing windows reused."
   ],
-  "status": "Source-only registry, DBM visible replacement/restoration, Fojji exact clone/deadline replacement/restoration and prior encounter regressions passed in simulated tests. Live frame compatibility and full display unification not yet verified.",
-  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.22-preview.zip",
-  "sha256": "d67bc45390c656cde032277a69c4097e96ddec83c6c68cb8e48ab3be5b10bf02"
+  "status": "Targeted Hybrid NPC, dedup, restricted rejection, Sylvestris phase/repeat, stage priority and Kathris guard simulations passed, plus prior 19-boss lifecycle, ten encounter adapters and DBM/Fojji visible replacement regressions. No live raid validation; unified non-bar displays remain incomplete.",
+  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.23-preview.zip",
+  "sha256": "1b969975441280aa52d4332b5ae404399f64f8ee9237eb53e5d96b8a540b3345"
 }
