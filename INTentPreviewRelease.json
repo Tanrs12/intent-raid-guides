@@ -1,13 +1,13 @@
 {
-  "version": "0.5.23",
+  "version": "0.5.24",
   "date": "2026-12-14",
-  "title": "Hybrid cast continuity",
+  "title": "Khalith timer continuity",
   "changes": [
-    "Hybrid accepts readable casts from verified hostile encounter NPCs on target, focus and nameplates, retaining existing cast deduplication and refusing restricted identities.",
-    "Sylvestris phase openings and repeat windows now have bounded Hybrid fallbacks. Readable phase casts can seed a phase when upstream stage is unavailable; an upstream stage takes precedence.",
-    "Kathris early counted BigWigs Soul Tether messages are ignored in the first 25 seconds; actual readable casts remain accepted. Existing timing windows reused."
+    "Khalith Ruinous Blight fallback now starts at 20.55s, with bounded 24\u201328s repeat estimates. Independently checked against 30 cached pulls across 13 reports: median first 20.5785s, median repeat 25.54s, 117/119 repeat intervals inside window.",
+    "Readable death of the exact Khalith or Arrax NPC cancels its own IRT timer family and rejects late rearming, preserving the surviving boss. Dreadful Pierce visible to tank and healer roles.",
+    "BigWigs Forever v12.1.6 six-file comparison reviewed; remaining changes are emphasis defaults. FojjiCore 4.1.16 public metadata methods remain available. No blanket disabling or restricted identity inference."
   ],
-  "status": "Targeted Hybrid NPC, dedup, restricted rejection, Sylvestris phase/repeat, stage priority and Kathris guard simulations passed, plus prior 19-boss lifecycle, ten encounter adapters and DBM/Fojji visible replacement regressions. No live raid validation; unified non-bar displays remain incomplete.",
-  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.23-preview.zip",
-  "sha256": "1b969975441280aa52d4332b5ae404399f64f8ee9237eb53e5d96b8a540b3345"
+  "status": "New timing/actor-death and prior 19-boss lifecycle, ten encounter adapters, Hybrid continuity and DBM/Fojji replacement simulations passed. Cached log comparison is not live validation. Full external HUD unification remains incomplete.",
+  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.24-preview.zip",
+  "sha256": "c526103d1f2448be8d331967e8a8c3aadbb801bfa3bf5b2ab9dbd3818e6e8cc7"
 }
