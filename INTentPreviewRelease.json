@@ -1,13 +1,13 @@
 {
-  "version": "0.5.28",
-  "date": "2026-12-14",
-  "title": "Native conditional warnings",
+  "version": "0.5.29",
+  "date": "2026-12-15",
+  "title": "Council timers and Onyxia guard cues",
   "changes": [
-    "Chillhowl Snowlder Toss personal warning now uses a native conditional-opacity widget in the IRT text HUD. The targeting boolean is forwarded to the supported display API without being inspected or used for timing, priority, sound or logic.",
-    "Verified exact encounter, source region and readable 2.5-second display lifetime. Original warning is retained/restored on API rejection, invalid state, settings, reset or encounter end. One text slot is reserved independently of target truth; circle layout unchanged.",
-    "Corrected Snowlder Toss identity to 1302770. Independently authored bridge, no private pack code or assets included. Other restricted presentation types still require review."
+    "Council of Thorns gains Rip and Tiger's Fury timers. Cat Form and Empowering Roar also repeat on an estimated 70.4-second cycle. Bear Form gets an opening estimate only.",
+    "Tracker Stillwind gets an Enrage cue on detection.",
+    "Onyxia guard bars gain Ignite Weapon and Blast Nova instructions. Update BigWigs Forever to v12.1.7 for the new guard timers."
   ],
-  "status": "Native UI mock tests for both opaque boolean values, same routing, API failure, settings, mismatch, reset, expiry, wipe and foreign encounter passed; prior Fojji/Naowh HUD, BigWigs cast and 19 native/10 encounter regressions passed. Actual client compatibility is not yet raid-tested.",
-  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.28-preview.zip",
-  "sha256": "2c966bceffae60a1ad42b3c9ad43eefbfb0d33532af38c29e31b2c4fc09aaefc"
+  "status": "Checked against 12 Council and 23 Stillwind kills. Lua 5.1 syntax and simulated encounters in all three modes passed. Live raid testing pending.",
+  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.29-preview.zip",
+  "sha256": "84a19763c327e09aa93d749db1d1171b848c3f60cbf8234a5754f3fa6756ca7b"
 }

@@ -46,3 +46,6 @@ Installed versions checked: BigWigs 431.1, Forever 12.1.6, FojjiCore/RaidTools 4
 
 ## 14 December native conditional warning review
 Reopened actual installed Chillhowl warning and verified event, exact key, region identity, readable duration and supported SetAlphaFromBoolean presentation contract. Native UI API documented at https://warcraft.wiki.gg/wiki/API_Frame_SetAlphaFromBoolean; Blizzard intent https://news.blizzard.com/en-gb/article/24246290/combat-philosophy-and-addon-disarmament-in-midnight. Independent IRT conditional text slot passes predicate directly to supported UI API without evaluating, storing, logging, inspecting resulting opacity, or deriving timing, logic or audio. Corrected Snowlder Toss ID 1302770. Mock tests both predicates and restoration passed; previous encounter and HUD regressions passed; no live validation. Stable unchanged; other opaque presentation contracts remain open.
+
+## 15 December 2026, 0.5.29 preview
+Naowh 2.1.4 and BigWigs Forever 12.1.7 cross-check. Council NPC 250084 cast Rip 50 times and Tiger's Fury 49 times across 12 kills. Stillwind cast Enrage once per kill in 23 kills. No fixed guard timer inferred. Checked against 12 Council and 23 Stillwind kills. Lua 5.1 syntax and simulated encounters in all three modes passed. Live raid testing pending.
