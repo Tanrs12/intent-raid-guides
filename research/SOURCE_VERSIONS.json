@@ -1,0 +1,67 @@
+{
+  "reviewed": "2026-12-16",
+  "baseline": "0.5.35",
+  "sources": {
+    "BigWigsMods/BigWigs_Forever": {
+      "version": "v12.1.10",
+      "commit": "e3c45ce754267f865ca89cb5770bd92e21dd4242",
+      "head": "e3c45ce754267f865ca89cb5770bd92e21dd4242"
+    },
+    "BigWigsMods/BigWigs": {
+      "version": "v431.1",
+      "commit": "ef309f4d584f61e360ed2a088727acc3fc726748",
+      "head": "0fd0ed41efdd5a6f639c2af822e1b09512522d04"
+    },
+    "DeadlyBossMods/DeadlyBossMods": {
+      "version": "12.1.30",
+      "commit": "da317135cb8a5435a74da03a2ac2680f01d28bcc",
+      "head": "c9f30539202fd9144dff9bee6ec21d087bdd8498"
+    },
+    "DeadlyBossMods/DBM-Vanilla": {
+      "version": "r844",
+      "commit": "9231919368bdc21d1275e5b002d9414a94b1b01a",
+      "head": "17ea44b78acc347bc724cd832111d4116ab25ead"
+    },
+    "Fojji - Barrow Deeps Raiding Pack [Forever]": {
+      "version": "1.0.4",
+      "revision": "5",
+      "commit": null
+    },
+    "Fojji - Hyjal Raiding Pack [Forever]": {
+      "version": "1.2.0",
+      "revision": "16",
+      "commit": null
+    },
+    "Fojji - Onyxia Raiding Pack [Forever]": {
+      "version": "1.0.0",
+      "revision": "1",
+      "commit": null
+    },
+    "NaowhForever": {
+      "version": "2.2.0",
+      "commit": null,
+      "compared": [
+        "2.1.5",
+        "2.1.6",
+        "2.2.0"
+      ],
+      "fileIds": [
+        10313184,
+        10319653,
+        10348997
+      ]
+    },
+    "FojjiCore": {
+      "version": "4.1.21",
+      "commit": null,
+      "fileId": 10348829
+    },
+    "ForeverAuras": {
+      "version": "1.4.69",
+      "commit": null,
+      "fileId": 10340090
+    }
+  },
+  "notes": "commit is the release tag target, head is the reviewed default branch. Null means no verified public revision. Installed pack versions come from saved metadata. Blizzard raid notes verified through December 15.",
+  "hotfix": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-15-2026"
+}
