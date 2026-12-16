@@ -1,0 +1,14 @@
+{
+  "id": "IRT-3488-0-berserk-r844plus",
+  "encounter": 3488,
+  "spell": 0,
+  "topic": "berserk",
+  "revision": "r844plus",
+  "claim": "Check the provisional 514-second Umbrinoth enrage before adding a local countdown.",
+  "evidence": "DBM Vanilla added one limited combat timer after r844. No ranked kill at review and three partial pulls end too early. Keep original DBM enabled.",
+  "confidence": "low",
+  "sources": [
+    "https://github.com/DeadlyBossMods/DBM-Vanilla/blob/17ea44b78acc347bc724cd832111d4116ab25ead/DBM-Raids-Forever/BarrowDeeps/Umbrinoth.lua",
+    "https://forever.warcraftlogs.com/zone/rankings/3003/"
+  ]
+}
