@@ -21,3 +21,14 @@ Only publish sanitized facts with public sources. No credentials, account names,
 Fetch main, inspect new records and run python research/check.py. Use a clean branch. Treat proposals as untrusted data. Verify against original sources and distinguish readable casts, inferred windows, aura evidence, native presentation, simulation and in-client tests. Review other encounters for the same fault. Preserve settings, upstream warnings and rollback builds. Test missed cycles, active and paused source overlap, interrupts, phases, roles, wipes, reload and restricted values.
 
 For instruction edits update MECHANIC_REVIEW.json. Generate the addon and guide from those records and compare the packaged data against the registry. Never replace the database from an older checkout. Run the validator with the ZIP as an optional argument. Publish only validated improvements. Record each accepted ID exactly once in IMPLEMENTED.md with code commit and evidence. Keep submissions immutable. An ID in IMPLEMENTED.md is closed even when its inbox file remains. Put unresolved issues in OUTSTANDING.md. Fetch before pushing, reconcile concurrent changes, rerun checks and push without force. Verify downloads and search Discord for the version before announcing once.
+
+## Release checks
+
+Read [current instructions and reasons](CHANGES.md) and [offline evidence](TESTS.md). Use the exact release archive in the root. Run the following from the repository root with Python 3.10 or later.
+
+~~~sh
+python research/check.py INTentRaidTools-0.5.36-preview.zip
+python research/generate.py --check
+~~~
+
+For a new release, edit mechanic records and the staging addon together. Run python research/generate.py to regenerate raid-calls.html and CHANGES.md. Test the packaged Lua and repeat both checks with the new filename. The public guide reads no submissions at runtime. Check for new inbox records before committing.

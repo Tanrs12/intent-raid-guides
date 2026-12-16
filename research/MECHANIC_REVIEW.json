@@ -1,1 +1,4045 @@
-{"schema":1,"baseline":"0.5.35","mechanics":[]}
+{
+  "schema": 1,
+  "baseline": "0.5.35",
+  "version": "0.5.36",
+  "mechanics": [
+    {
+      "id": "IRT-3337-1250316-cue-036",
+      "encounter": 3337,
+      "boss": "Bandalar",
+      "name": "Force of Nature",
+      "spellIds": [
+        1250316
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Off-tank: bring treants to boss for cleave",
+      "new": "Off-tank: bring treants to boss for cleave",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 20.6,
+        "interval": 60.7
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3337-1250381-cue-036",
+      "encounter": 3337,
+      "boss": "Bandalar",
+      "name": "Entangling Roots",
+      "spellIds": [
+        1250381
+      ],
+      "auraIds": [
+        1250381
+      ],
+      "role": "all",
+      "old": "Dispel rooted Wrath targets first",
+      "new": "Dispel rooted Wrath targets first",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 45.9,
+        "interval": 60.7
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3337-1250387-cue-036",
+      "encounter": 3337,
+      "boss": "Bandalar",
+      "name": "Heaven's Wrath",
+      "spellIds": [
+        1250387,
+        1250396
+      ],
+      "auraIds": [
+        1250387
+      ],
+      "role": "all",
+      "old": "Marked players: spread >10 yd from others",
+      "new": "Marked players: spread >10 yd from others",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 49.5,
+        "interval": 60.7
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3337-1250494-cue-036",
+      "encounter": 3337,
+      "boss": "Bandalar",
+      "name": "Wild Slash",
+      "spellIds": [
+        1250494
+      ],
+      "auraIds": [],
+      "role": "tank",
+      "old": "Tank: use a defensive",
+      "new": "Tank: use a defensive",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 10.7,
+        "firstMax": 11,
+        "repeatMin": 17,
+        "repeatMax": 22,
+        "pullWindows": [
+          [
+            31,
+            36
+          ]
+        ]
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3338-1315307-cue-036",
+      "encounter": 3338,
+      "boss": "Old Gloomlurker",
+      "name": "Beseech the Mists",
+      "spellIds": [
+        1315307
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Off-tank: hold adds away from boss",
+      "new": "Off-tank: hold adds away from boss",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 30.3,
+        "repeatMin": 43.7,
+        "repeatMax": 43.7
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3338-1271848-cue-036",
+      "encounter": 3338,
+      "boss": "Old Gloomlurker",
+      "name": "Gruesome Wail",
+      "spellIds": [
+        1271848
+      ],
+      "auraIds": [],
+      "role": "heal",
+      "old": "Heal raid damage",
+      "new": "Heal raid damage",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 15.4,
+        "firstMax": 16,
+        "interval": 15.4,
+        "repeatMin": 15.8,
+        "repeatMax": 20
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3338-1306438-cue-036",
+      "encounter": 3338,
+      "boss": "Old Gloomlurker",
+      "name": "Mournful Blow",
+      "spellIds": [
+        1306438
+      ],
+      "auraIds": [],
+      "role": "tank",
+      "old": "Tank: prepare for heavy damage",
+      "new": "Tank: prepare for heavy damage",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 35.2,
+        "repeatMin": 35.2,
+        "repeatMax": 35.2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3345-1263726-cue-036",
+      "encounter": 3345,
+      "boss": "Gharalis the Abyssal",
+      "name": "Rotting Spit",
+      "spellIds": [
+        1263726,
+        1263733
+      ],
+      "auraIds": [
+        1263738
+      ],
+      "role": "all",
+      "old": "Move out of acid pools",
+      "new": "Move out of acid pools",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 8.1,
+        "repeatMin": 15,
+        "repeatMax": 22,
+        "pullWindows": [
+          [
+            25,
+            28
+          ],
+          [
+            46,
+            49
+          ]
+        ]
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3345-1298627-cue-036",
+      "encounter": 3345,
+      "boss": "Gharalis the Abyssal",
+      "name": "Reeking Miasma",
+      "spellIds": [
+        1298627
+      ],
+      "auraIds": [
+        1298627
+      ],
+      "role": "all",
+      "old": "Clear in water; exit before Boiling Scream",
+      "new": "Clear in water; exit before Boiling Scream",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 12,
+        "repeatMin": 15,
+        "repeatMax": 21,
+        "pullWindows": [
+          [
+            29,
+            37
+          ],
+          [
+            44,
+            58
+          ]
+        ]
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3345-1263129-cue-036",
+      "encounter": 3345,
+      "boss": "Gharalis the Abyssal",
+      "name": "Vicious Bite",
+      "spellIds": [
+        1263129
+      ],
+      "auraIds": [],
+      "role": "tank",
+      "old": "Tank: use a defensive",
+      "new": "Tank: use a defensive",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 20.2,
+        "repeatMin": 18,
+        "repeatMax": 28,
+        "pullWindows": [
+          [
+            38,
+            52
+          ],
+          [
+            56,
+            80
+          ]
+        ]
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3345-1263086-cue-036",
+      "encounter": 3345,
+      "boss": "Gharalis the Abyssal",
+      "name": "Boiling Scream",
+      "spellIds": [
+        1263086
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Heal raid damage",
+      "new": "Heal raid damage",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 11.7,
+        "repeatMin": 17,
+        "repeatMax": 37,
+        "pullWindows": [
+          [
+            29,
+            49
+          ]
+        ]
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3345-0-hull-returns-036",
+      "encounter": 3345,
+      "boss": "Gharalis the Abyssal",
+      "name": "Hull returns",
+      "spellIds": [],
+      "auraIds": [],
+      "role": "all",
+      "old": "Prepare to return to the hull",
+      "new": "Prepare to return to the hull",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "timingPhase": 2,
+        "phaseFirst": {
+          "2": 32.5
+        }
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3346-1269546-cue-036",
+      "encounter": 3346,
+      "boss": "Kathris the Haunted",
+      "name": "Shriek",
+      "spellIds": [
+        1269546
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Interrupt Shriek",
+      "new": "Interrupt Shriek",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 5.7,
+        "repeatMin": 6.9,
+        "repeatMax": 21,
+        "pullWindows": [
+          [
+            12,
+            21
+          ],
+          [
+            19,
+            42
+          ]
+        ]
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3346-1269404-cue-036",
+      "encounter": 3346,
+      "boss": "Kathris the Haunted",
+      "name": "Shrouding Bolt",
+      "spellIds": [
+        1269404
+      ],
+      "auraIds": [],
+      "role": "tank",
+      "old": "Tanks: swap after each bolt",
+      "new": "Tanks: swap after each bolt",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 4.2,
+        "repeatMin": 16.5,
+        "repeatMax": 35,
+        "pullWindows": [
+          [
+            21,
+            49
+          ]
+        ]
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3346-1270498-cue-036",
+      "encounter": 3346,
+      "boss": "Kathris the Haunted",
+      "name": "Soul Tether",
+      "spellIds": [
+        1270498
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Spread soul targets; kill souls before boss",
+      "new": "Spread soul targets; kill souls before boss",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3346-1269555-cue-036",
+      "encounter": 3346,
+      "boss": "Kathris the Haunted",
+      "name": "Soul Rip",
+      "spellIds": [
+        1269555
+      ],
+      "auraIds": [
+        1269555,
+        1286298,
+        1286299
+      ],
+      "role": "all",
+      "old": "Drop souls together; leave space between players",
+      "new": "Drop souls together; leave space between players",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3346-1289435-cue-036",
+      "encounter": 3346,
+      "boss": "Kathris the Haunted",
+      "name": "Tortured Mind",
+      "spellIds": [
+        1289435
+      ],
+      "auraIds": [
+        1289435
+      ],
+      "role": "all",
+      "old": "Decurse promptly; prevent mind control",
+      "new": "Decurse promptly; prevent mind control",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 15
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3346-1269872-cue-036",
+      "encounter": 3346,
+      "boss": "Kathris the Haunted",
+      "name": "Haunt",
+      "spellIds": [
+        1269872
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Heal raid damage",
+      "new": "Heal raid damage",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 20.2,
+        "firstMax": 25.6,
+        "repeatMin": 26.6,
+        "repeatMax": 32,
+        "pullWindows": []
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3341-1271351-cue-036",
+      "encounter": 3341,
+      "boss": "Priestess of the Eclipse",
+      "name": "Lunar Mark",
+      "spellIds": [
+        1271351
+      ],
+      "auraIds": [
+        1271351
+      ],
+      "role": "all",
+      "old": "4 marked players: move out, then dispel",
+      "new": "4 marked players: move out, then dispel",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 12.1,
+        "repeatMin": 21.9,
+        "repeatMax": 24.3,
+        "timingPhase": 1,
+        "phaseFirst": [
+          12.1
+        ],
+        "continuityCycles": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3341-1270650-cue-036",
+      "encounter": 3341,
+      "boss": "Priestess of the Eclipse",
+      "name": "Lunar Fire",
+      "spellIds": [
+        1270650
+      ],
+      "auraIds": [
+        1270650
+      ],
+      "role": "tank,heal",
+      "old": "Swap tanks; debuffed tank moves out before dispel",
+      "new": "Swap tanks; debuffed tank moves out before dispel",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 8.4,
+        "repeatMin": 31.6,
+        "repeatMax": 31.6,
+        "timingPhase": 1,
+        "phaseFirst": [
+          8.4
+        ],
+        "continuityCycles": 1
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3341-1286114-cue-036",
+      "encounter": 3341,
+      "boss": "Priestess of the Eclipse",
+      "name": "Starfall",
+      "spellIds": [
+        1286114
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Move out of Starfall markers when the cast ends",
+      "new": "Move out of Starfall markers when the cast ends",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 18.2,
+        "repeatMin": 18.2,
+        "repeatMax": 18.2,
+        "timingPhase": 1,
+        "phaseFirst": [
+          18.2
+        ],
+        "continuityCycles": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3341-1288388-cue-036",
+      "encounter": 3341,
+      "boss": "Priestess of the Eclipse",
+      "name": "Lunar Cascade",
+      "spellIds": [
+        1288388,
+        1294848
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Stay inside arena through knockbacks",
+      "new": "Stay inside arena through knockbacks",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null,
+        "timingPhase": 1
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3341-1271352-cue-036",
+      "encounter": 3341,
+      "boss": "Priestess of the Eclipse",
+      "name": "Umbral Mark",
+      "spellIds": [
+        1271352
+      ],
+      "auraIds": [
+        1271352
+      ],
+      "role": "all",
+      "old": "3 marked players: separate, then dispel",
+      "new": "3 marked players: separate, then dispel",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null,
+        "repeatMin": 31.6,
+        "repeatMax": 31.6,
+        "timingPhase": 2,
+        "phaseFirst": {
+          "2": 6
+        },
+        "continuityCycles": 1
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3341-1270651-cue-036",
+      "encounter": 3341,
+      "boss": "Priestess of the Eclipse",
+      "name": "Umbral Fire",
+      "spellIds": [
+        1270651
+      ],
+      "auraIds": [
+        1270651
+      ],
+      "role": "tank,heal",
+      "old": "Swap tanks; debuffed tank moves out before dispel",
+      "new": "Swap tanks; debuffed tank moves out before dispel",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null,
+        "repeatMin": 31.6,
+        "repeatMax": 31.6,
+        "timingPhase": 2,
+        "phaseFirst": {
+          "2": 15.7
+        },
+        "continuityCycles": 1
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3341-1293989-cue-036",
+      "encounter": 3341,
+      "boss": "Priestess of the Eclipse",
+      "name": "Singularity",
+      "spellIds": [
+        1293989
+      ],
+      "auraIds": [
+        1293991
+      ],
+      "role": "all",
+      "old": "Run away from centre",
+      "new": "Run away from centre",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null,
+        "phaseFirst": {
+          "2": 64.3
+        }
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3341-1271632-cue-036",
+      "encounter": 3341,
+      "boss": "Priestess of the Eclipse",
+      "name": "Astral Bulwark",
+      "spellIds": [
+        1271632
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Prepare for Lunar Cascade",
+      "new": "Prepare for Lunar Cascade",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 60.7,
+        "phaseFirst": [
+          60.7
+        ]
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3342-1306794-cue-036",
+      "encounter": 3342,
+      "boss": "The Restoration of Ala'ro",
+      "name": "Lunar Rage",
+      "spellIds": [
+        1306794
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Switch huntress; melee move out",
+      "new": "Switch huntress; melee move out",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3342-1288490-cue-036",
+      "encounter": 3342,
+      "boss": "The Restoration of Ala'ro",
+      "name": "Lucent Beam",
+      "spellIds": [
+        1288490
+      ],
+      "auraIds": [
+        1300821
+      ],
+      "role": "all",
+      "old": "Move out of beam",
+      "new": "Move out of beam",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 15.5,
+        "repeatMin": 31.1,
+        "repeatMax": 31.1,
+        "timingPhase": 1,
+        "continuityCycles": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3342-1289916-cue-036",
+      "encounter": 3342,
+      "boss": "The Restoration of Ala'ro",
+      "name": "Cyclone",
+      "spellIds": [
+        1289916
+      ],
+      "auraIds": [
+        1289941
+      ],
+      "role": "all",
+      "old": "Dodge cyclone",
+      "new": "Dodge cyclone",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null,
+        "repeatMin": 22.7,
+        "repeatMax": 24.4,
+        "timingPhase": 2,
+        "phaseFirst": {
+          "2": 13.6
+        },
+        "continuityCycles": 3
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3342-1288561-cue-036",
+      "encounter": 3342,
+      "boss": "The Restoration of Ala'ro",
+      "name": "Faerie Fire",
+      "spellIds": [
+        1288561
+      ],
+      "auraIds": [],
+      "role": "tank",
+      "old": "Tank: watch armour debuff",
+      "new": "Tank: watch armour debuff",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3342-1288559-cue-036",
+      "encounter": 3342,
+      "boss": "The Restoration of Ala'ro",
+      "name": "Bloom",
+      "spellIds": [
+        1288559
+      ],
+      "auraIds": [
+        1288559
+      ],
+      "role": "heal",
+      "old": "Cleanse poison from up to 5 players",
+      "new": "Cleanse poison from up to 5 players",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3342-1288558-cue-036",
+      "encounter": 3342,
+      "boss": "The Restoration of Ala'ro",
+      "name": "Enfeeble",
+      "spellIds": [
+        1288558
+      ],
+      "auraIds": [
+        1288558
+      ],
+      "role": "heal",
+      "old": "Decurse affected players",
+      "new": "Decurse affected players",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3342-1288560-cue-036",
+      "encounter": 3342,
+      "boss": "The Restoration of Ala'ro",
+      "name": "Wither",
+      "spellIds": [
+        1288560
+      ],
+      "auraIds": [
+        1288560
+      ],
+      "role": "heal",
+      "old": "Remove disease",
+      "new": "Remove disease",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3342-1307882-cue-036",
+      "encounter": 3342,
+      "boss": "The Restoration of Ala'ro",
+      "name": "Debilitate",
+      "spellIds": [
+        1307882
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Prepare for Debilitate",
+      "new": "Prepare for Debilitate",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 35,
+        "repeatMin": 30,
+        "repeatMax": 30,
+        "timingPhase": 1,
+        "continuityCycles": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3342-1286043-cue-036",
+      "encounter": 3342,
+      "boss": "The Restoration of Ala'ro",
+      "name": "Prismatic Affliction",
+      "spellIds": [
+        1286043
+      ],
+      "auraIds": [],
+      "role": "heal",
+      "old": "Prepare to dispel affected players",
+      "new": "Prepare to dispel affected players",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null,
+        "repeatMin": 47,
+        "repeatMax": 48,
+        "timingPhase": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3342-1293889-cue-036",
+      "encounter": 3342,
+      "boss": "The Restoration of Ala'ro",
+      "name": "Crystallize",
+      "spellIds": [
+        1293889
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Fire DPS: burst Minderel while he is frozen",
+      "new": "Fire DPS: burst Minderel while he is frozen",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null,
+        "repeatMin": 41.4,
+        "repeatMax": 45,
+        "timingPhase": 2,
+        "phaseFirst": {
+          "2": 3.6
+        },
+        "continuityCycles": 3
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3343-1294270-cue-036",
+      "encounter": 3343,
+      "boss": "Tracker Stillwind",
+      "name": "Fiery Armaments",
+      "spellIds": [
+        1294270
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Prepare for fire mechanics",
+      "new": "Prepare for fire mechanics",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {},
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3343-1294274-cue-036",
+      "encounter": 3343,
+      "boss": "Tracker Stillwind",
+      "name": "Frosted Armaments",
+      "spellIds": [
+        1294274
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Prepare for frost mechanics",
+      "new": "Prepare for frost mechanics",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {},
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3343-1288972-cue-036",
+      "encounter": 3343,
+      "boss": "Tracker Stillwind",
+      "name": "Enrage",
+      "spellIds": [
+        1288972
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Use defensives and finish Stillwind",
+      "new": "Use defensives and finish Stillwind",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {},
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3343-1288961-cue-036",
+      "encounter": 3343,
+      "boss": "Tracker Stillwind",
+      "name": "Multi-Shot",
+      "spellIds": [
+        1288961,
+        1289053
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Sidestep frontal cone",
+      "new": "Sidestep frontal cone",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 10.9,
+        "repeatMin": 20,
+        "repeatMax": 21,
+        "timingPhase": 1,
+        "phaseFirst": [
+          10.9
+        ],
+        "continuityCycles": 1
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3343-1288850-cue-036",
+      "encounter": 3343,
+      "boss": "Tracker Stillwind",
+      "name": "Freezing Arrow",
+      "spellIds": [
+        1288850
+      ],
+      "auraIds": [
+        1294353,
+        1294444
+      ],
+      "role": "all",
+      "old": "Avoid frost traps",
+      "new": "Avoid frost traps",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null,
+        "repeatMin": 16,
+        "repeatMax": 16.4,
+        "timingPhase": 2,
+        "phaseFirst": {
+          "2": 5.7
+        },
+        "continuityCycles": 1
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3343-1285990-cue-036",
+      "encounter": 3343,
+      "boss": "Tracker Stillwind",
+      "name": "Howling Wind",
+      "spellIds": [
+        1285990
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Run against wind; stay inside arena",
+      "new": "Run against wind; stay inside arena",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null,
+        "repeatMin": 28,
+        "repeatMax": 30,
+        "timingPhase": 2,
+        "phaseFirst": {
+          "2": 10.9
+        },
+        "continuityCycles": 1
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3343-1288908-cue-036",
+      "encounter": 3343,
+      "boss": "Tracker Stillwind",
+      "name": "Pierce Armor",
+      "spellIds": [
+        1288908
+      ],
+      "auraIds": [],
+      "role": "tank",
+      "old": "Tank: watch armour debuff",
+      "new": "Tank: watch armour debuff",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null,
+        "repeatMin": 20.6,
+        "repeatMax": 20.6,
+        "timingPhase": 2,
+        "phaseFirst": {
+          "2": 15.8
+        },
+        "continuityCycles": 1
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3343-1287976-cue-036",
+      "encounter": 3343,
+      "boss": "Tracker Stillwind",
+      "name": "Serrated Barb",
+      "spellIds": [
+        1287976
+      ],
+      "auraIds": [],
+      "role": "heal",
+      "old": "Heal players with bleed",
+      "new": "Heal players with bleed",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 5.7,
+        "repeatMin": 20.5,
+        "repeatMax": 30.5,
+        "phaseFirst": [
+          6.1,
+          15.2
+        ],
+        "continuityCycles": 1
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3344-1258747-cue-036",
+      "encounter": 3344,
+      "boss": "Ancient of Decay",
+      "name": "Mycosis",
+      "spellIds": [
+        1258747
+      ],
+      "auraIds": [
+        1258971
+      ],
+      "role": "all",
+      "old": "Marked players: move out before dispel",
+      "new": "Marked players: move out before dispel",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 8.5,
+        "repeatMin": 8.5,
+        "repeatMax": 25.5,
+        "continuityCycles": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3344-1258974-cue-036",
+      "encounter": 3344,
+      "boss": "Ancient of Decay",
+      "name": "Putrefaction",
+      "spellIds": [
+        1258974
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Raid: rotate into clean ground together",
+      "new": "Raid: rotate into clean ground together",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 23.5,
+        "repeatMin": 48.5,
+        "repeatMax": 56,
+        "continuityCycles": 3
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3344-1258572-cue-036",
+      "encounter": 3344,
+      "boss": "Ancient of Decay",
+      "name": "Rotting Breath",
+      "spellIds": [
+        1258572
+      ],
+      "auraIds": [],
+      "role": "tank",
+      "old": "Tank: use a defensive",
+      "new": "Tank: use a defensive",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 15.3,
+        "repeatMin": 15,
+        "repeatMax": 32,
+        "continuityCycles": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3344-1258277-cue-036",
+      "encounter": 3344,
+      "boss": "Ancient of Decay",
+      "name": "Putrid Strike",
+      "spellIds": [
+        1258277
+      ],
+      "auraIds": [],
+      "role": "tank",
+      "old": "Tank: use a defensive",
+      "new": "Tank: use a defensive",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 5.3,
+        "repeatMin": 10,
+        "repeatMax": 28,
+        "continuityCycles": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3339-1290729-cue-036",
+      "encounter": 3339,
+      "boss": "Time-Lost Battalion",
+      "name": "Fel Kindling",
+      "spellIds": [
+        1290729
+      ],
+      "auraIds": [
+        1290729
+      ],
+      "role": "all",
+      "old": "Spread; dispel up to 6 Magic debuffs",
+      "new": "Spread; dispel up to 6 Magic debuffs",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 10.6,
+        "repeatMin": 47.8,
+        "repeatMax": 47.8
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3339-1291019-cue-036",
+      "encounter": 3339,
+      "boss": "Time-Lost Battalion",
+      "name": "Metamorphosis",
+      "spellIds": [
+        1291019
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Spread away from nearby players",
+      "new": "Spread away from nearby players",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 30.1,
+        "repeatMin": 54.6,
+        "repeatMax": 54.6
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3339-1291080-cue-036",
+      "encounter": 3339,
+      "boss": "Time-Lost Battalion",
+      "name": "Boulder Toss",
+      "spellIds": [
+        1291080
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Dodge frontal",
+      "new": "Dodge frontal",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null,
+        "repeatMin": 15.4,
+        "repeatMax": 15.4
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3339-1291107-cue-036",
+      "encounter": 3339,
+      "boss": "Time-Lost Battalion",
+      "name": "Avalanche Wave",
+      "spellIds": [
+        1291107,
+        1291138
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Prepare for knockup; heal raid",
+      "new": "Prepare for knockup; heal raid",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null,
+        "repeatMin": 25.1,
+        "repeatMax": 25.1
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3339-1291148-cue-036",
+      "encounter": 3339,
+      "boss": "Time-Lost Battalion",
+      "name": "Prismatic Aegis",
+      "spellIds": [
+        1291148,
+        1291152
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Break shield; dodge orbs",
+      "new": "Break shield; dodge orbs",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3339-1313152-cue-036",
+      "encounter": 3339,
+      "boss": "Time-Lost Battalion",
+      "name": "Curse of the Mountain",
+      "spellIds": [
+        1313152
+      ],
+      "auraIds": [
+        1313152
+      ],
+      "role": "heal",
+      "old": "Decurse within 5 sec",
+      "new": "Decurse within 5 sec",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3339-1313321-cue-036",
+      "encounter": 3339,
+      "boss": "Time-Lost Battalion",
+      "name": "Arcane Bloom",
+      "spellIds": [
+        1313321
+      ],
+      "auraIds": [
+        1313330
+      ],
+      "role": "heal",
+      "old": "Check aura before Magic dispel",
+      "new": "Check aura before Magic dispel",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3340-1272771-cue-036",
+      "encounter": 3340,
+      "boss": "Sylvestris Dusksong",
+      "name": "Charged Shot",
+      "spellIds": [
+        1272771
+      ],
+      "auraIds": [],
+      "role": "tank,heal",
+      "old": "Tank: defensive; avoid the shot",
+      "new": "Tank: defensive; avoid the shot",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 10.8,
+        "repeatMin": 14,
+        "repeatMax": 20
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3340-1272959-cue-036",
+      "encounter": 3340,
+      "boss": "Sylvestris Dusksong",
+      "name": "Storm Leap",
+      "spellIds": [
+        1272959,
+        1272962
+      ],
+      "auraIds": [
+        1272962
+      ],
+      "role": "all",
+      "old": "Move away from landing spot",
+      "new": "Move away from landing spot",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "repeatMin": 14,
+        "repeatMax": 19
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3340-1272973-cue-036",
+      "encounter": 3340,
+      "boss": "Sylvestris Dusksong",
+      "name": "Ruination",
+      "spellIds": [
+        1272973
+      ],
+      "auraIds": [
+        1272973
+      ],
+      "role": "all",
+      "old": "Decurse marked players promptly",
+      "new": "Decurse marked players promptly",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "repeatMin": 22,
+        "repeatMax": 27
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3340-1272794-cue-036",
+      "encounter": 3340,
+      "boss": "Sylvestris Dusksong",
+      "name": "Elune's Grace",
+      "spellIds": [
+        1272794
+      ],
+      "auraIds": [],
+      "role": "tank,dps",
+      "old": "Switch DPS to Stormwraith",
+      "new": "Switch DPS to Stormwraith",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {},
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3340-1272758-cue-036",
+      "encounter": 3340,
+      "boss": "Sylvestris Dusksong",
+      "name": "Ricochet",
+      "spellIds": [
+        1272758
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Spread; heal hit players",
+      "new": "Spread; heal hit players",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 8.2,
+        "repeatMin": 8,
+        "repeatMax": 15
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3340-1272982-cue-036",
+      "encounter": 3340,
+      "boss": "Sylvestris Dusksong",
+      "name": "Rupture",
+      "spellIds": [
+        1272982
+      ],
+      "auraIds": [
+        1272982
+      ],
+      "role": "tank,heal",
+      "old": "Tank bleed: heal affected tank",
+      "new": "Tank bleed: heal affected tank",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "repeatMin": 9,
+        "repeatMax": 13
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3340-1272606-cue-036",
+      "encounter": 3340,
+      "boss": "Sylvestris Dusksong",
+      "name": "Rain of Arrows",
+      "spellIds": [
+        1272606
+      ],
+      "auraIds": [
+        1272606
+      ],
+      "role": "all",
+      "old": "Move out of arrow ground effects",
+      "new": "Move out of arrow ground effects",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {},
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3340-1307007-cue-036",
+      "encounter": 3340,
+      "boss": "Sylvestris Dusksong",
+      "name": "Mounted phase",
+      "spellIds": [
+        1307007
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Hunter and Stormwraith active",
+      "new": "Hunter and Stormwraith active",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {},
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3347-1289129-cue-036",
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "name": "Hurricane",
+      "spellIds": [
+        1289129
+      ],
+      "auraIds": [
+        1289130
+      ],
+      "role": "all",
+      "old": "Move out of Hurricane",
+      "new": "Move out of Hurricane",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 30.3,
+        "interval": 34,
+        "continuityCycles": 5
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3347-1280634-cue-036",
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "name": "Tranquility",
+      "spellIds": [
+        1280634
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Interrupt Tranquility",
+      "new": "Interrupt Tranquility",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 20.3,
+        "repeatMin": 20,
+        "repeatMax": 23.1,
+        "continuityCycles": 3
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3347-1289133-cue-036",
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "name": "Mass Insect Swarm",
+      "spellIds": [
+        1289133
+      ],
+      "auraIds": [
+        1289133
+      ],
+      "role": "all",
+      "old": "Cleanse poison from up to 10 players",
+      "new": "Cleanse poison from up to 10 players",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 46.1,
+        "firstMax": 49,
+        "repeatMin": 46,
+        "repeatMax": 49,
+        "continuityCycles": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3347-1280468-cue-036",
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "name": "Moonfire",
+      "spellIds": [
+        1280468
+      ],
+      "auraIds": [],
+      "role": "heal",
+      "old": "Dispel Moonfire",
+      "new": "Dispel Moonfire",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 6.1,
+        "repeatMin": 15.7,
+        "repeatMax": 17,
+        "continuityCycles": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3347-1280564-cue-036",
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "name": "Rejuvenation",
+      "spellIds": [
+        1280564
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Purge Rejuvenation from council",
+      "new": "Purge Rejuvenation from council",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3347-1281765-cue-036",
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "name": "Force of Nature",
+      "spellIds": [
+        1281765
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Pick up and kill adds",
+      "new": "Pick up and kill adds",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 15.5,
+        "firstMax": 22,
+        "repeatMin": 25.5,
+        "repeatMax": 30.3,
+        "continuityCycles": 3
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3347-1289141-cue-036",
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "name": "Rip",
+      "spellIds": [
+        1289141
+      ],
+      "auraIds": [],
+      "role": "tank,heal",
+      "old": "Watch the tank bleed",
+      "new": "Watch the tank bleed",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 16.9,
+        "interval": 70.4,
+        "continuityCycles": 3
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3347-1289238-cue-036",
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "name": "Tiger's Fury",
+      "spellIds": [
+        1289238
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Prepare for increased melee damage",
+      "new": "Tank use a defensive for Fury",
+      "confidence": "high",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/hyjal-summit/council-of-thorns",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/HyjalSummit/CouncilOfThorns.lua"
+      ],
+      "timing": {
+        "first": 21.8,
+        "interval": 70.4,
+        "continuityCycles": 3
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "timingEvidence": "Raw cast observations and cycle hit counts in INTentCoverage036.csv",
+      "mechanic": "Fury increases incoming melee pressure.",
+      "why": "Identifies who should mitigate the spike.",
+      "personal": null
+    },
+    {
+      "id": "IRT-3347-1289145-cue-036",
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "name": "Empowering Roar",
+      "spellIds": [
+        1289145
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Prepare for Empowering Roar",
+      "new": "Cover tanks with cooldowns",
+      "confidence": "high",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/hyjal-summit/council-of-thorns",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/HyjalSummit/CouncilOfThorns.lua"
+      ],
+      "timing": {
+        "first": 61.8,
+        "interval": 70.4,
+        "continuityCycles": 3
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "timingEvidence": "Raw cast observations and cycle hit counts in INTentCoverage036.csv",
+      "mechanic": "Roar creates a tank damage window.",
+      "why": "Gives tanks and healers a coordinated response.",
+      "personal": null
+    },
+    {
+      "id": "IRT-3347-1289136-cue-036",
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "name": "Dire Cat Form",
+      "spellIds": [
+        1289136
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Cat form; prepare for melee attacks",
+      "new": "Cat form; prepare for melee attacks",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 6,
+        "interval": 70.4,
+        "continuityCycles": 3
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3347-1289137-cue-036",
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "name": "Dire Bear Form",
+      "spellIds": [
+        1289137
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Bear form; prepare for tank damage",
+      "new": "Bear form; prepare for tank damage",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 36,
+        "repeatMin": 69,
+        "repeatMax": 72,
+        "pullWindows": [
+          [
+            105,
+            108
+          ]
+        ]
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3347-1280472-cue-036",
+      "encounter": 3347,
+      "boss": "Council of Thorns",
+      "name": "Starsurge",
+      "spellIds": [
+        1280472
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Prepare for Starsurge",
+      "new": "Prepare for Starsurge",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 15.1,
+        "firstMax": 19.5,
+        "repeatMin": 23,
+        "repeatMax": 24.3,
+        "continuityCycles": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3348-1315237-cue-036",
+      "encounter": 3348,
+      "boss": "Nythus the Dreambound",
+      "name": "Breath of Decay",
+      "spellIds": [
+        1315237
+      ],
+      "auraIds": [
+        1315237
+      ],
+      "role": "tank",
+      "old": "Tanks: swap at 2 Breath stacks",
+      "new": "Tanks: swap at 2 Breath stacks",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 12.5,
+        "firstMax": 14.5,
+        "repeatMin": 17,
+        "repeatMax": 20.6,
+        "pullWindows": [
+          [
+            30,
+            34
+          ]
+        ]
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3348-1296416-cue-036",
+      "encounter": 3348,
+      "boss": "Nythus the Dreambound",
+      "name": "Emerald Lightning",
+      "spellIds": [
+        1296416
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Spread in small groups; avoid linking groups",
+      "new": "Spread in small groups; avoid linking groups",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 8.3,
+        "firstMax": 10.7,
+        "repeatMin": 14.4,
+        "repeatMax": 20.6,
+        "pullWindows": [
+          [
+            23,
+            27
+          ]
+        ]
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3348-1271000-cue-036",
+      "encounter": 3348,
+      "boss": "Nythus the Dreambound",
+      "name": "Crushing Brambles",
+      "spellIds": [
+        1271000
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Kill brambles to free trapped players",
+      "new": "Kill brambles to free trapped players",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 30.1,
+        "repeatMin": 50.1,
+        "repeatMax": 50.1
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3348-1334278-cue-036",
+      "encounter": 3348,
+      "boss": "Nythus the Dreambound",
+      "name": "Crushing Embrace",
+      "spellIds": [
+        1334278
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Stun bramble before lethal cast finishes",
+      "new": "Stun bramble before lethal cast finishes",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3348-1270643-cue-036",
+      "encounter": 3348,
+      "boss": "Nythus the Dreambound",
+      "name": "Unstable Dream",
+      "spellIds": [
+        1270643
+      ],
+      "auraIds": [
+        1270810
+      ],
+      "role": "heal",
+      "old": "Heal heavily during dream",
+      "new": "Heal heavily during dream",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 47.1
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3348-1270648-cue-036",
+      "encounter": 3348,
+      "boss": "Nythus the Dreambound",
+      "name": "Dreamless Waking",
+      "spellIds": [
+        1270648
+      ],
+      "auraIds": [],
+      "role": "tank,dps",
+      "old": "Burst boss during 10 sec vulnerability",
+      "new": "Burst boss during 10 sec vulnerability",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3349-0-convoke-the-spirits-036",
+      "encounter": 3349,
+      "boss": "The Wild King",
+      "name": "Convoke the Spirits",
+      "spellIds": [],
+      "auraIds": [],
+      "role": "all",
+      "old": "Kite and kill spirits; avoid contact",
+      "new": "Kite and kill spirits; avoid contact",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3349-1269150-cue-036",
+      "encounter": 3349,
+      "boss": "The Wild King",
+      "name": "Wild Form",
+      "spellIds": [
+        1269150
+      ],
+      "auraIds": [],
+      "role": "tank,heal",
+      "old": "Tank: stand apart from raid",
+      "new": "Tank: stand apart from raid",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3349-1269585-cue-036",
+      "encounter": 3349,
+      "boss": "The Wild King",
+      "name": "Dreadful Screech",
+      "spellIds": [
+        1269585
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Break fear; use Tremor Totem",
+      "new": "Break fear; use Tremor Totem",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null,
+        "phaseFirst": {
+          "2": 0.8
+        }
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3349-1269603-cue-036",
+      "encounter": 3349,
+      "boss": "The Wild King",
+      "name": "Dire Laceration",
+      "spellIds": [
+        1269603
+      ],
+      "auraIds": [],
+      "role": "tank",
+      "old": "Tanks: swap on bleed",
+      "new": "Tanks: swap on bleed",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3349-1269868-cue-036",
+      "encounter": 3349,
+      "boss": "The Wild King",
+      "name": "Savage Slam",
+      "spellIds": [
+        1269868
+      ],
+      "auraIds": [
+        1269877
+      ],
+      "role": "all",
+      "old": "Move away from boss for slam",
+      "new": "Move away from boss for slam",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3349-1269632-cue-036",
+      "encounter": 3349,
+      "boss": "The Wild King",
+      "name": "Silken Tomb",
+      "spellIds": [
+        1269632
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Stack together; kill webs to free players",
+      "new": "Stack together; kill webs to free players",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3349-1269532-cue-036",
+      "encounter": 3349,
+      "boss": "The Wild King",
+      "name": "Assimilation",
+      "spellIds": [
+        1269532
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Step out of green pools",
+      "new": "Step out of green pools",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3349-1269904-cue-036",
+      "encounter": 3349,
+      "boss": "The Wild King",
+      "name": "Chain Lightning",
+      "spellIds": [
+        1269904
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Tank: stay isolated; shamans rotate Grounding",
+      "new": "Tank: stay isolated; shamans rotate Grounding",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3349-1269624-cue-036",
+      "encounter": 3349,
+      "boss": "The Wild King",
+      "name": "Malignancy",
+      "spellIds": [
+        1269624
+      ],
+      "auraIds": [
+        1269624
+      ],
+      "role": "heal",
+      "old": "Cleanse poison",
+      "new": "Cleanse poison",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3349-1294510-cue-036",
+      "encounter": 3349,
+      "boss": "The Wild King",
+      "name": "Kingly Conviction",
+      "spellIds": [
+        1294510
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Stop attacking while immune",
+      "new": "Stop attacking while immune",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3349-1298874-cue-036",
+      "encounter": 3349,
+      "boss": "The Wild King",
+      "name": "Royal Defiance",
+      "spellIds": [
+        1298874
+      ],
+      "auraIds": [],
+      "role": "tank",
+      "old": "Tank: prepare for higher damage",
+      "new": "Tank: prepare for higher damage",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3349-0-dreamfall-036",
+      "encounter": 3349,
+      "boss": "The Wild King",
+      "name": "Dreamfall",
+      "spellIds": [],
+      "auraIds": [],
+      "role": "all",
+      "old": "Prepare for Dreamfall",
+      "new": "Prepare for Dreamfall",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3491-1302623-cue-036",
+      "encounter": 3491,
+      "boss": "Chillhowl",
+      "name": "Rime Slam",
+      "spellIds": [
+        1302623
+      ],
+      "auraIds": [],
+      "role": "tank",
+      "old": "Tank: use defensive for slam",
+      "new": "Tank: use defensive for slam",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 8,
+        "interval": 9
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3491-1305105-cue-036",
+      "encounter": 3491,
+      "boss": "Chillhowl",
+      "name": "Stalagmite Upheaval",
+      "spellIds": [
+        1305105
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Spread 5 yd; dodge ice spikes",
+      "new": "Spread 5 yd; dodge ice spikes",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3491-1302770-cue-036",
+      "encounter": 3491,
+      "boss": "Chillhowl",
+      "name": "Snowlder Toss",
+      "spellIds": [
+        1302770
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Move away from snowball landing",
+      "new": "Move away from snowball landing",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 15.1,
+        "interval": 20.6
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3491-1311628-cue-036",
+      "encounter": 3491,
+      "boss": "Chillhowl",
+      "name": "Blizzard",
+      "spellIds": [
+        1311628
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Run away from boss against the pull",
+      "new": "Run away from boss against the pull",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3491-1305338-cue-036",
+      "encounter": 3491,
+      "boss": "Chillhowl",
+      "name": "Snowdrift",
+      "spellIds": [
+        1305338
+      ],
+      "auraIds": [],
+      "role": "tank",
+      "old": "Tank: move boss out of ice",
+      "new": "Tank: move boss out of ice",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3491-1302882-cue-036",
+      "encounter": 3491,
+      "boss": "Chillhowl",
+      "name": "Frigid Squall",
+      "spellIds": [
+        1302882
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Run outward against the pull",
+      "new": "Run outward against the pull",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 30.4,
+        "interval": 50
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3491-1304936-cue-036",
+      "encounter": 3491,
+      "boss": "Chillhowl",
+      "name": "Furious Smash",
+      "spellIds": [
+        1304936
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Move outside 20 yd of the landing point",
+      "new": "Move outside 20 yd of the landing point",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3486-1302131-cue-036",
+      "encounter": 3486,
+      "boss": "Elder Tangleclaw",
+      "name": "Chain Lightning",
+      "spellIds": [
+        1302131
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Spread 5 yd from others",
+      "new": "Spread 5 yd from others",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 4.4,
+        "interval": 12,
+        "continuityCycles": 5
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3486-1298920-cue-036",
+      "encounter": 3486,
+      "boss": "Elder Tangleclaw",
+      "name": "Flame Nova",
+      "spellIds": [
+        1298920
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Kill Fire Totem first",
+      "new": "Kill Fire Totem first",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3486-1301177-cue-036",
+      "encounter": 3486,
+      "boss": "Elder Tangleclaw",
+      "name": "Crushing Waters",
+      "spellIds": [
+        1301177
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Break bubble to free player; kill Water Totem",
+      "new": "Break bubble to free player; kill Water Totem",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3486-1298801-cue-036",
+      "encounter": 3486,
+      "boss": "Elder Tangleclaw",
+      "name": "Summon Totem",
+      "spellIds": [
+        1298801
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Switch to priority totems",
+      "new": "Switch to priority totems",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 12.9,
+        "repeatMin": 42.2,
+        "repeatMax": 42.2,
+        "continuityCycles": 3
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3484-1305867-cue-036",
+      "encounter": 3484,
+      "boss": "Amethrax",
+      "name": "Geode Pulse",
+      "spellIds": [
+        1305867
+      ],
+      "auraIds": [],
+      "role": "heal",
+      "old": "Heal raid to full between pulses",
+      "new": "Heal raid to full between pulses",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 5.6,
+        "repeatMin": 8.7,
+        "repeatMax": 11.9,
+        "pullWindows": [
+          [
+            17,
+            19
+          ]
+        ]
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3484-1322304-cue-036",
+      "encounter": 3484,
+      "boss": "Amethrax",
+      "name": "Crystal Breaker",
+      "spellIds": [
+        1322304
+      ],
+      "auraIds": [],
+      "role": "tank",
+      "old": "Swap tanks after each hit; face boss into wall",
+      "new": "Swap tanks after each hit; face boss into wall",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null,
+        "repeatMin": 8.9,
+        "repeatMax": 9
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3484-1306262-cue-036",
+      "encounter": 3484,
+      "boss": "Amethrax",
+      "name": "Unstable Amethyst",
+      "spellIds": [
+        1306262
+      ],
+      "auraIds": [
+        1306262
+      ],
+      "role": "all",
+      "old": "Move away from large crystal",
+      "new": "Move away from large crystal",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3484-1304518-cue-036",
+      "encounter": 3484,
+      "boss": "Amethrax",
+      "name": "Amethyst Attunement",
+      "spellIds": [
+        1304518
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Prepare for phase change",
+      "new": "Prepare for phase change",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 30,
+        "pullWindows": [
+          [
+            90,
+            93
+          ]
+        ]
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3484-1305127-cue-036",
+      "encounter": 3484,
+      "boss": "Amethrax",
+      "name": "Amethyst Expulsion",
+      "spellIds": [
+        1305127
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Prepare for phase change",
+      "new": "Prepare for phase change",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3483-1311134-cue-036",
+      "encounter": 3483,
+      "boss": "Well of Sorrow",
+      "name": "Power Overwhelming",
+      "spellIds": [
+        1311134
+      ],
+      "auraIds": [
+        1293537
+      ],
+      "role": "all",
+      "old": "Spread 8 yd; clear stacks in green pool when needed",
+      "new": "Spread 8 yd; clear stacks in green pool when needed",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 10,
+        "interval": 30.2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3483-1293569-cue-036",
+      "encounter": 3483,
+      "boss": "Well of Sorrow",
+      "name": "Merciless Flood",
+      "spellIds": [
+        1293569
+      ],
+      "auraIds": [],
+      "role": "heal",
+      "old": "Top up raid before cast",
+      "new": "Top up raid before cast",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 20.3,
+        "interval": 23
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3483-1293599-cue-036",
+      "encounter": 3483,
+      "boss": "Well of Sorrow",
+      "name": "Hydraulic Press",
+      "spellIds": [
+        1293599
+      ],
+      "auraIds": [],
+      "role": "tank",
+      "old": "Tank: use a defensive",
+      "new": "Tank: use a defensive",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3483-0-enrage-036",
+      "encounter": 3483,
+      "boss": "Well of Sorrow",
+      "name": "Enrage",
+      "spellIds": [],
+      "auraIds": [],
+      "role": "all",
+      "old": "Kill boss before 4 min",
+      "new": "Kill boss before 4 min",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 240
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3483-1293400-cue-036",
+      "encounter": 3483,
+      "boss": "Well of Sorrow",
+      "name": "Summon Tears",
+      "spellIds": [
+        1293400
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Pick up and kill adds",
+      "new": "Pick up and kill adds",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 30,
+        "repeatMin": 40,
+        "repeatMax": 40
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3489-1308207-cue-036",
+      "encounter": 3489,
+      "boss": "Khalith the Dreadspinner",
+      "name": "Fixate",
+      "spellIds": [
+        1308207
+      ],
+      "auraIds": [
+        1308207
+      ],
+      "role": "all",
+      "old": "Slow Khalith; kite her near Arrax if fixated",
+      "new": "Slow Khalith; kite her near Arrax if fixated",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null,
+        "repeatMin": 21,
+        "repeatMax": 24
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3489-1292328-cue-036",
+      "encounter": 3489,
+      "boss": "Khalith the Dreadspinner",
+      "name": "Ruinous Blight",
+      "spellIds": [
+        1292328
+      ],
+      "auraIds": [
+        1292328
+      ],
+      "role": "heal",
+      "old": "Cleanse poison; heal raid",
+      "new": "Cleanse poison; heal raid",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 20.55,
+        "repeatMin": 24,
+        "repeatMax": 28,
+        "pullWindows": [
+          [
+            44,
+            49
+          ],
+          [
+            68,
+            77
+          ]
+        ],
+        "continuityCycles": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3489-1292327-cue-036",
+      "encounter": 3489,
+      "boss": "Khalith the Dreadspinner",
+      "name": "Dreadful Pierce",
+      "spellIds": [
+        1292327
+      ],
+      "auraIds": [],
+      "role": "tank,heal",
+      "old": "Tank: use defensive before hit",
+      "new": "Tank: use defensive before hit",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 10,
+        "repeatMin": 12.1,
+        "repeatMax": 12.1,
+        "continuityCycles": 3
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3489-1308194-cue-036",
+      "encounter": 3489,
+      "boss": "Khalith the Dreadspinner",
+      "name": "Coiled Gallows",
+      "spellIds": [
+        1308194
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "DPS: kill the web to free the trapped player",
+      "new": "DPS: kill the web to free the trapped player",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3487-1295752-cue-036",
+      "encounter": 3487,
+      "boss": "Del'lynar Songwood",
+      "name": "Arcane Orb",
+      "spellIds": [
+        1295752
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Watch the orb path",
+      "new": "Assigned group soak, then rotate",
+      "confidence": "high",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/dellynar-songwood",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/DellynarSongwood.lua",
+        "https://forever.warcraftlogs.com/reports/34yFNZfXz6wHDVPk#fight=51",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=1",
+        "https://forever.warcraftlogs.com/reports/c9gRYT64H7KQL8Fn#fight=59",
+        "https://forever.warcraftlogs.com/reports/hyd6tXGfHqzKJk4b#fight=50"
+      ],
+      "timing": {
+        "first": 19,
+        "firstMax": 21,
+        "pullWindows": [
+          [
+            39,
+            44
+          ],
+          [
+            74,
+            84
+          ]
+        ]
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "rankedKills": 4,
+      "killVideoReference": "https://www.youtube.com/watch?v=UqSWPU3RVQE",
+      "timingEvidence": {
+        "firstObservedSeconds": [
+          19.4,
+          19.0,
+          20.6,
+          20.3
+        ],
+        "appliedDebuffs": 0,
+        "killsWithDebuff": 0
+      },
+      "mechanic": "The orb loses charges on contact but leaves a vulnerability.",
+      "why": "Calls the rotation without assigning an unverified group.",
+      "personal": null
+    },
+    {
+      "id": "IRT-3487-1296873-cue-036",
+      "encounter": 3487,
+      "boss": "Del'lynar Songwood",
+      "name": "Runic Tempest",
+      "spellIds": [
+        1296873
+      ],
+      "auraIds": [
+        1295651
+      ],
+      "role": "all",
+      "old": "Move clear of runes",
+      "new": "Rune target spread 5 yd",
+      "confidence": "high",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/dellynar-songwood",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/DellynarSongwood.lua",
+        "https://forever.warcraftlogs.com/reports/34yFNZfXz6wHDVPk#fight=51",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=1",
+        "https://forever.warcraftlogs.com/reports/c9gRYT64H7KQL8Fn#fight=59",
+        "https://forever.warcraftlogs.com/reports/hyd6tXGfHqzKJk4b#fight=50"
+      ],
+      "timing": {
+        "first": 25.1,
+        "firstMax": 28
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "rankedKills": 4,
+      "killVideoReference": "https://www.youtube.com/watch?v=UqSWPU3RVQE",
+      "timingEvidence": {
+        "firstObservedSeconds": [
+          26.7,
+          26.3,
+          26.6,
+          26.4
+        ],
+        "appliedDebuffs": 12,
+        "killsWithDebuff": 4
+      },
+      "mechanic": "The carrier pulses damage to nearby players.",
+      "why": "Names the mover and safe spacing.",
+      "personal": "Rune on you - spread 5 yd"
+    },
+    {
+      "id": "IRT-3487-1297898-cue-036",
+      "encounter": 3487,
+      "boss": "Del'lynar Songwood",
+      "name": "Inexorable Advance",
+      "spellIds": [
+        1297898,
+        1296945
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Move out of the charge path",
+      "new": "Get 10 yd from boss and images",
+      "confidence": "high",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/dellynar-songwood",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/DellynarSongwood.lua",
+        "https://forever.warcraftlogs.com/reports/34yFNZfXz6wHDVPk#fight=51",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=1",
+        "https://forever.warcraftlogs.com/reports/c9gRYT64H7KQL8Fn#fight=59",
+        "https://forever.warcraftlogs.com/reports/hyd6tXGfHqzKJk4b#fight=50"
+      ],
+      "timing": {
+        "first": 46.1,
+        "firstMax": 53
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "rankedKills": 4,
+      "killVideoReference": "https://www.youtube.com/watch?v=UqSWPU3RVQE",
+      "timingEvidence": {
+        "firstObservedSeconds": [
+          46.2,
+          48.1,
+          47.4,
+          54.4
+        ],
+        "appliedDebuffs": 0,
+        "killsWithDebuff": 0
+      },
+      "mechanic": "The teleport damages players near the boss and each image.",
+      "why": "Replaces the misleading charge description with the actual danger area.",
+      "personal": null
+    },
+    {
+      "id": "IRT-3487-1297966-cue-036",
+      "encounter": 3487,
+      "boss": "Del'lynar Songwood",
+      "name": "Time Stop",
+      "spellIds": [
+        1297966
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Prepare for Time Stop",
+      "new": "Top raid before the stun",
+      "confidence": "medium",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/dellynar-songwood",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/DellynarSongwood.lua",
+        "https://forever.warcraftlogs.com/reports/34yFNZfXz6wHDVPk#fight=51",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=1",
+        "https://forever.warcraftlogs.com/reports/c9gRYT64H7KQL8Fn#fight=59",
+        "https://forever.warcraftlogs.com/reports/hyd6tXGfHqzKJk4b#fight=50"
+      ],
+      "timing": {},
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "rankedKills": 4,
+      "killVideoReference": "https://www.youtube.com/watch?v=UqSWPU3RVQE",
+      "timingEvidence": {
+        "firstObservedSeconds": [
+          178.7,
+          161.8,
+          172.7,
+          168.7
+        ],
+        "appliedDebuffs": 0,
+        "killsWithDebuff": 0
+      },
+      "mechanic": "A late raid stun prevents normal healing.",
+      "why": "Gives healers a preparation cue. A cast-only warning can arrive too late.",
+      "personal": null
+    },
+    {
+      "id": "IRT-3487-1297971-cue-036",
+      "encounter": 3487,
+      "boss": "Del'lynar Songwood",
+      "name": "Open Portal",
+      "spellIds": [
+        1297971
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Watch the portal",
+      "new": "Hold until encounter ends",
+      "confidence": "medium",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/dellynar-songwood",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/DellynarSongwood.lua",
+        "https://forever.warcraftlogs.com/reports/34yFNZfXz6wHDVPk#fight=51",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=1",
+        "https://forever.warcraftlogs.com/reports/c9gRYT64H7KQL8Fn#fight=59",
+        "https://forever.warcraftlogs.com/reports/hyd6tXGfHqzKJk4b#fight=50"
+      ],
+      "timing": {},
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "rankedKills": 4,
+      "killVideoReference": "https://www.youtube.com/watch?v=UqSWPU3RVQE",
+      "timingEvidence": {
+        "firstObservedSeconds": [
+          181.1,
+          163.1,
+          177.5,
+          172.3
+        ],
+        "appliedDebuffs": 0,
+        "killsWithDebuff": 0
+      },
+      "mechanic": "The portal appears near the scripted end.",
+      "why": "Avoids treating the visual as a kill signal.",
+      "personal": null
+    },
+    {
+      "id": "IRT-3487-1298674-cue-036",
+      "encounter": 3487,
+      "boss": "Del'lynar Songwood",
+      "name": "Arcane Vulnerability",
+      "spellIds": [],
+      "auraIds": [
+        1298674
+      ],
+      "role": "all",
+      "old": null,
+      "new": "Skip the next orb soak",
+      "confidence": "high",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/dellynar-songwood",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/DellynarSongwood.lua",
+        "https://forever.warcraftlogs.com/reports/34yFNZfXz6wHDVPk#fight=51",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=1",
+        "https://forever.warcraftlogs.com/reports/c9gRYT64H7KQL8Fn#fight=59",
+        "https://forever.warcraftlogs.com/reports/hyd6tXGfHqzKJk4b#fight=50"
+      ],
+      "timing": {},
+      "trigger": "harmful player aura only",
+      "liveVerified": false,
+      "rankedKills": 4,
+      "killVideoReference": "https://www.youtube.com/watch?v=UqSWPU3RVQE",
+      "timingEvidence": {
+        "firstObservedSeconds": [],
+        "appliedDebuffs": 104,
+        "killsWithDebuff": 4
+      },
+      "mechanic": "Soaking increases damage from further orbs.",
+      "why": "Prevents repeat soaking.",
+      "personal": "Vulnerable - skip next soak"
+    },
+    {
+      "id": "IRT-3487-1297904-cue-036",
+      "encounter": 3487,
+      "boss": "Del'lynar Songwood",
+      "name": "Overflowing Mana",
+      "spellIds": [],
+      "auraIds": [
+        1297904
+      ],
+      "role": "all",
+      "old": null,
+      "new": "Leave the mana pool",
+      "confidence": "high",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/dellynar-songwood",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/DellynarSongwood.lua",
+        "https://forever.warcraftlogs.com/reports/34yFNZfXz6wHDVPk#fight=51",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=1",
+        "https://forever.warcraftlogs.com/reports/c9gRYT64H7KQL8Fn#fight=59"
+      ],
+      "timing": {},
+      "trigger": "harmful player aura only",
+      "liveVerified": false,
+      "rankedKills": 4,
+      "killVideoReference": "https://www.youtube.com/watch?v=UqSWPU3RVQE",
+      "timingEvidence": {
+        "firstObservedSeconds": [],
+        "appliedDebuffs": 22,
+        "killsWithDebuff": 3
+      },
+      "mechanic": "The teleport leaves damaging pools.",
+      "why": "Provides an exit cue from a confirmed harmful aura.",
+      "personal": "Move out of mana"
+    },
+    {
+      "id": "IRT-3485-1292397-cue-036",
+      "encounter": 3485,
+      "boss": "Ravus and Darlissa",
+      "name": "Out With a Bang",
+      "spellIds": [
+        1292397,
+        1292407
+      ],
+      "auraIds": [
+        1292397,
+        1292407
+      ],
+      "role": "all",
+      "old": "Watch both bosses",
+      "new": "Bombs out 15 yd to edge",
+      "confidence": "high",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/ravus-and-darlissa",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/RavusAndDarlissa.lua",
+        "https://forever.warcraftlogs.com/reports/6X4RnzNwgMWQ2VvC#fight=37",
+        "https://forever.warcraftlogs.com/reports/8dCAvZBWbzRqDhQP#fight=44",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=5",
+        "https://forever.warcraftlogs.com/reports/k9frzMFbNwVm4nRh#fight=9"
+      ],
+      "timing": {
+        "first": 15.65,
+        "interval": 30.4,
+        "continuityCycles": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "rankedKills": 4,
+      "killVideoReference": "https://www.youtube.com/watch?v=qxyA_XlU9l4",
+      "timingEvidence": {
+        "firstObservedSeconds": [
+          15.7,
+          15.9,
+          15.3,
+          15.4
+        ],
+        "appliedDebuffs": 56,
+        "killsWithDebuff": 4
+      },
+      "mechanic": "Each twin can mark a player. The blasts leave pools.",
+      "why": "States placement and clearance for both bombs.",
+      "personal": "Bomb on you - move 15 yd out"
+    },
+    {
+      "id": "IRT-3485-1292375-cue-036",
+      "encounter": 3485,
+      "boss": "Ravus and Darlissa",
+      "name": "Primal Attraction",
+      "spellIds": [
+        1292375,
+        1292376
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Watch the pull",
+      "new": "Stop charmed allies before boss",
+      "confidence": "high",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/ravus-and-darlissa",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/RavusAndDarlissa.lua",
+        "https://forever.warcraftlogs.com/reports/6X4RnzNwgMWQ2VvC#fight=37",
+        "https://forever.warcraftlogs.com/reports/8dCAvZBWbzRqDhQP#fight=44",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=5",
+        "https://forever.warcraftlogs.com/reports/k9frzMFbNwVm4nRh#fight=9"
+      ],
+      "timing": {
+        "first": 25.4,
+        "interval": 40.15,
+        "continuityCycles": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "rankedKills": 4,
+      "killVideoReference": "https://www.youtube.com/watch?v=qxyA_XlU9l4",
+      "timingEvidence": {
+        "firstObservedSeconds": [
+          25.4,
+          25.6,
+          25.0,
+          25.6
+        ],
+        "appliedDebuffs": 0,
+        "killsWithDebuff": 0
+      },
+      "mechanic": "Charmed players approaching a boss risk Heartbreak.",
+      "why": "Calls for crowd control rather than simply announcing movement.",
+      "personal": null
+    },
+    {
+      "id": "IRT-3485-1293180-cue-036",
+      "encounter": 3485,
+      "boss": "Ravus and Darlissa",
+      "name": "Passion Nova",
+      "spellIds": [
+        1293180
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Avoid the nova",
+      "new": "Tanks keep bosses over 30 yd apart",
+      "confidence": "medium",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/ravus-and-darlissa",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/RavusAndDarlissa.lua",
+        "https://forever.warcraftlogs.com/reports/6X4RnzNwgMWQ2VvC#fight=37",
+        "https://forever.warcraftlogs.com/reports/8dCAvZBWbzRqDhQP#fight=44",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=5",
+        "https://forever.warcraftlogs.com/reports/k9frzMFbNwVm4nRh#fight=9"
+      ],
+      "timing": {
+        "first": 15.4,
+        "firstMax": 20,
+        "repeatMin": 17,
+        "repeatMax": 22,
+        "continuityCycles": 2,
+        "identifiedActorWindowSeconds": [
+          18.2,
+          22
+        ],
+        "actorNPCs": [
+          259905,
+          259906
+        ]
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "rankedKills": 4,
+      "killVideoReference": "https://www.youtube.com/watch?v=qxyA_XlU9l4",
+      "timingEvidence": {
+        "firstObservedSeconds": [
+          18.6,
+          17.1,
+          16.6,
+          18.3
+        ],
+        "appliedDebuffs": 0,
+        "killsWithDebuff": 0
+      },
+      "mechanic": "Both bosses emit a damaging aura around the caster.",
+      "why": "Prevents the two damage areas overlapping at the tanks.",
+      "personal": null
+    },
+    {
+      "id": "IRT-3485-1292412-cue-036",
+      "encounter": 3485,
+      "boss": "Ravus and Darlissa",
+      "name": "Wicked Discharge",
+      "spellIds": [
+        1292412
+      ],
+      "auraIds": [
+        1292412
+      ],
+      "role": "all",
+      "old": "Watch the discharge",
+      "new": "Step out of shadow pools",
+      "confidence": "high",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/ravus-and-darlissa",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/RavusAndDarlissa.lua",
+        "https://forever.warcraftlogs.com/reports/6X4RnzNwgMWQ2VvC#fight=37",
+        "https://forever.warcraftlogs.com/reports/8dCAvZBWbzRqDhQP#fight=44",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=5",
+        "https://forever.warcraftlogs.com/reports/k9frzMFbNwVm4nRh#fight=9"
+      ],
+      "timing": {},
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "rankedKills": 4,
+      "killVideoReference": "https://www.youtube.com/watch?v=qxyA_XlU9l4",
+      "timingEvidence": {
+        "firstObservedSeconds": [
+          22.4,
+          22.5,
+          21.9,
+          22.0
+        ],
+        "appliedDebuffs": 95,
+        "killsWithDebuff": 4
+      },
+      "mechanic": "Bomb residue repeatedly damages players inside.",
+      "why": "Gives an immediate movement instruction.",
+      "personal": "Move out of shadow"
+    },
+    {
+      "id": "IRT-3485-1292465-cue-036",
+      "encounter": 3485,
+      "boss": "Ravus and Darlissa",
+      "name": "Ravish",
+      "spellIds": [
+        1292465
+      ],
+      "auraIds": [],
+      "role": "tank,heal",
+      "old": null,
+      "new": "Tanks hold one boss each",
+      "confidence": "high",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/ravus-and-darlissa",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/RavusAndDarlissa.lua",
+        "https://forever.warcraftlogs.com/reports/6X4RnzNwgMWQ2VvC#fight=37",
+        "https://forever.warcraftlogs.com/reports/8dCAvZBWbzRqDhQP#fight=44",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=5",
+        "https://forever.warcraftlogs.com/reports/k9frzMFbNwVm4nRh#fight=9"
+      ],
+      "timing": {
+        "identifiedActorWindowSeconds": [
+          12,
+          15.7
+        ],
+        "actorNPCs": [
+          259905,
+          259906
+        ]
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "rankedKills": 4,
+      "killVideoReference": "https://www.youtube.com/watch?v=qxyA_XlU9l4",
+      "timingEvidence": {
+        "firstObservedSeconds": [
+          13.3,
+          13.5,
+          12.9,
+          13.4
+        ],
+        "appliedDebuffs": 0,
+        "killsWithDebuff": 0
+      },
+      "mechanic": "Each twin uses a heavy strike against its target.",
+      "why": "Identifies the tank responsibility without guessing which tank is hit.",
+      "personal": null
+    },
+    {
+      "id": "IRT-3490-1292753-cue-036",
+      "encounter": 3490,
+      "boss": "Sonya Darkhallow",
+      "name": "Forceful Kick",
+      "spellIds": [
+        1292753
+      ],
+      "auraIds": [],
+      "role": "tank",
+      "old": "Tank: prepare for knockback",
+      "new": "Tank with clear ground behind",
+      "confidence": "high",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=26",
+        "https://forever.warcraftlogs.com/reports/hLmZn2V4GWR6c9Qw#fight=50"
+      ],
+      "timing": {
+        "first": 15.4,
+        "interval": 15.7,
+        "timingPhase": 1,
+        "continuityCycles": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "rankedKills": 2,
+      "timingEvidence": {
+        "firstObservedSeconds": [
+          15.7,
+          15.8
+        ],
+        "appliedDebuffs": 0,
+        "killsWithDebuff": 0
+      },
+      "mechanic": "A knockback can send the tank into persistent pools.",
+      "why": "Specifies the positioning check.",
+      "personal": null
+    },
+    {
+      "id": "IRT-3490-1292387-cue-036",
+      "encounter": 3490,
+      "boss": "Sonya Darkhallow",
+      "name": "Shadow Strike",
+      "spellIds": [
+        1292387
+      ],
+      "auraIds": [
+        1292387
+      ],
+      "role": "tank,heal",
+      "old": "Prepare for the follow-up hit",
+      "new": "Tanks swap when clear of Strike",
+      "confidence": "medium",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=26",
+        "https://forever.warcraftlogs.com/reports/hLmZn2V4GWR6c9Qw#fight=50"
+      ],
+      "timing": {
+        "timingPhase": 1
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "rankedKills": 2,
+      "timingEvidence": {
+        "firstObservedSeconds": [
+          16.9,
+          16.7
+        ],
+        "appliedDebuffs": 13,
+        "killsWithDebuff": 2
+      },
+      "mechanic": "The tank suffers armor loss and periodic damage.",
+      "why": "Defines when the other tank can take over.",
+      "personal": "Armor down - call for swap"
+    },
+    {
+      "id": "IRT-3490-1292396-cue-036",
+      "encounter": 3490,
+      "boss": "Sonya Darkhallow",
+      "name": "Fan of Knives",
+      "spellIds": [
+        1292396
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Watch the blink and move clear",
+      "new": "Move away from Sonya after Blink",
+      "confidence": "high",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=26",
+        "https://forever.warcraftlogs.com/reports/hLmZn2V4GWR6c9Qw#fight=50"
+      ],
+      "timing": {
+        "first": 20.6,
+        "interval": 20.2,
+        "timingPhase": 1,
+        "continuityCycles": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "rankedKills": 2,
+      "timingEvidence": {
+        "firstObservedSeconds": [
+          21.0,
+          20.8
+        ],
+        "appliedDebuffs": 0,
+        "killsWithDebuff": 0
+      },
+      "mechanic": "The close attack leaves a bleed.",
+      "why": "Names the hazard and the movement reference.",
+      "personal": null
+    },
+    {
+      "id": "IRT-3490-1292989-cue-036",
+      "encounter": 3490,
+      "boss": "Sonya Darkhallow",
+      "name": "Enveloping Shadows",
+      "spellIds": [
+        1292989
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Prepare for three barrages",
+      "new": "Healers ready for 3 barrages",
+      "confidence": "medium",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=26",
+        "https://forever.warcraftlogs.com/reports/hLmZn2V4GWR6c9Qw#fight=50"
+      ],
+      "timing": {},
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "rankedKills": 2,
+      "timingEvidence": {
+        "firstObservedSeconds": [
+          43.5,
+          41.0
+        ],
+        "appliedDebuffs": 0,
+        "killsWithDebuff": 0
+      },
+      "mechanic": "The intermission applies raid damage and starts three attacks.",
+      "why": "Signals the healing window.",
+      "personal": null
+    },
+    {
+      "id": "IRT-3490-1305053-cue-036",
+      "encounter": 3490,
+      "boss": "Sonya Darkhallow",
+      "name": "Shadow Barrage",
+      "spellIds": [
+        1305053
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Dodge the barrage",
+      "new": "Bait near edge, leave the pool",
+      "confidence": "medium",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=26",
+        "https://forever.warcraftlogs.com/reports/hLmZn2V4GWR6c9Qw#fight=50"
+      ],
+      "timing": {
+        "timingPhase": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "rankedKills": 2,
+      "timingEvidence": {
+        "firstObservedSeconds": [
+          50.8,
+          48.3
+        ],
+        "appliedDebuffs": 0,
+        "killsWithDebuff": 0
+      },
+      "mechanic": "Each volley targets a location and leaves a pool.",
+      "why": "Keeps the middle clear without telling everyone to stack.",
+      "personal": null
+    },
+    {
+      "id": "IRT-3490-1308908-cue-036",
+      "encounter": 3490,
+      "boss": "Sonya Darkhallow",
+      "name": "Mark of the Raven",
+      "spellIds": [
+        1308908,
+        1308915
+      ],
+      "auraIds": [
+        1308908
+      ],
+      "role": "all",
+      "old": "Fixated players kite",
+      "new": "Beam target break line of sight",
+      "confidence": "medium",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=26",
+        "https://forever.warcraftlogs.com/reports/hLmZn2V4GWR6c9Qw#fight=50"
+      ],
+      "timing": {
+        "timingPhase": 1
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "rankedKills": 2,
+      "timingEvidence": {
+        "firstObservedSeconds": [
+          80.1,
+          78.2
+        ],
+        "appliedDebuffs": 0,
+        "killsWithDebuff": 0
+      },
+      "mechanic": "Effigies track a target. Damage alone does not establish a fixate.",
+      "why": "Gives the escape condition and removes a false personal trigger.",
+      "personal": "Beam on you - break line of sight"
+    },
+    {
+      "id": "IRT-3490-1292836-cue-036",
+      "encounter": 3490,
+      "boss": "Sonya Darkhallow",
+      "name": "Avatar of Vengeance",
+      "spellIds": [
+        1292836,
+        1285606,
+        1285610,
+        1295565
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Prepare for Avatar",
+      "new": "Off-tank grab Avatar, DPS switch",
+      "confidence": "high",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=26",
+        "https://forever.warcraftlogs.com/reports/hLmZn2V4GWR6c9Qw#fight=50"
+      ],
+      "timing": {
+        "timingPhase": 1
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "rankedKills": 2,
+      "timingEvidence": {
+        "firstObservedSeconds": [
+          200.6,
+          202.6
+        ],
+        "appliedDebuffs": 0,
+        "killsWithDebuff": 0
+      },
+      "mechanic": "Sonya gains substantial damage reduction while the Avatar lives.",
+      "why": "Separates tank pickup from the damage priority.",
+      "personal": null
+    },
+    {
+      "id": "IRT-3490-1293002-cue-036",
+      "encounter": 3490,
+      "boss": "Sonya Darkhallow",
+      "name": "Deepening Shadows",
+      "spellIds": [
+        1293002
+      ],
+      "auraIds": [
+        1293002
+      ],
+      "role": "all",
+      "old": "Watch your debuff",
+      "new": "Healers cover raid damage",
+      "confidence": "high",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=26",
+        "https://forever.warcraftlogs.com/reports/hLmZn2V4GWR6c9Qw#fight=50"
+      ],
+      "timing": {},
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "rankedKills": 2,
+      "timingEvidence": {
+        "firstObservedSeconds": [],
+        "appliedDebuffs": 60,
+        "killsWithDebuff": 2
+      },
+      "mechanic": "Shadows ticks across the raid.",
+      "why": "Avoids implying this raid-wide effect is a single-player assignment.",
+      "personal": null
+    },
+    {
+      "id": "IRT-3490-1295482-cue-036",
+      "encounter": 3490,
+      "boss": "Sonya Darkhallow",
+      "name": "Traps of Night",
+      "spellIds": [
+        1295482
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Avoid traps",
+      "new": "Spread to avoid shared roots",
+      "confidence": "high",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua"
+      ],
+      "timing": {},
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "rankedKills": 2,
+      "timingEvidence": {
+        "firstObservedSeconds": [],
+        "appliedDebuffs": 0,
+        "killsWithDebuff": 0
+      },
+      "mechanic": "A trap roots nearby allies.",
+      "why": "Explains why spacing matters.",
+      "personal": null
+    },
+    {
+      "id": "IRT-3490-1305343-cue-036",
+      "encounter": 3490,
+      "boss": "Sonya Darkhallow",
+      "name": "Shadow Pool",
+      "spellIds": [],
+      "auraIds": [
+        1305343
+      ],
+      "role": "all",
+      "old": null,
+      "new": "Leave the shadow pool",
+      "confidence": "high",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua",
+        "https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=26",
+        "https://forever.warcraftlogs.com/reports/hLmZn2V4GWR6c9Qw#fight=50"
+      ],
+      "timing": {},
+      "trigger": "harmful player aura only",
+      "liveVerified": false,
+      "rankedKills": 2,
+      "timingEvidence": {
+        "firstObservedSeconds": [],
+        "appliedDebuffs": 2,
+        "killsWithDebuff": 2
+      },
+      "mechanic": "Barrage leaves damaging ground.",
+      "why": "Triggers an exit prompt only on a matching player debuff.",
+      "personal": "Move out of the pool"
+    },
+    {
+      "id": "IRT-3488-1295903-cue-036",
+      "encounter": 3488,
+      "boss": "Umbrinoth",
+      "name": "Infernal Slash",
+      "spellIds": [
+        1295903,
+        1295687
+      ],
+      "auraIds": [],
+      "role": "tank",
+      "old": "Tank: prepare for Slash",
+      "new": "Tank: prepare for Slash",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 10,
+        "firstMax": 11.5,
+        "repeatMin": 17,
+        "repeatMax": 28,
+        "continuityCycles": 1
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3488-1296016-cue-036",
+      "encounter": 3488,
+      "boss": "Umbrinoth",
+      "name": "Marks of the Legion",
+      "spellIds": [
+        1296016,
+        1295767,
+        1295704
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Check your mark",
+      "new": "Check your mark",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 15.4,
+        "interval": 41,
+        "continuityCycles": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3488-1295719-cue-036",
+      "encounter": 3488,
+      "boss": "Umbrinoth",
+      "name": "Rain of Chaos",
+      "spellIds": [
+        1295719
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Dodge impacts",
+      "new": "Dodge impacts",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 30.5,
+        "interval": 31.5,
+        "continuityCycles": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3488-1295984-cue-036",
+      "encounter": 3488,
+      "boss": "Umbrinoth",
+      "name": "Nether Tear",
+      "spellIds": [
+        1295984
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Watch the tear",
+      "new": "Watch the tear",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {},
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-3488-1295874-cue-036",
+      "encounter": 3488,
+      "boss": "Umbrinoth",
+      "name": "Hellfire",
+      "spellIds": [
+        1295874
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Move clear of Hellfire",
+      "new": "Move clear of Hellfire",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {},
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-1084-18435-cue-036",
+      "encounter": 1084,
+      "boss": "Onyxia",
+      "name": "Flame Breath",
+      "spellIds": [
+        18435
+      ],
+      "auraIds": [],
+      "role": "tank",
+      "old": "Tank: face boss away; use defensive",
+      "new": "Tank: face boss away; use defensive",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 10.5,
+        "firstMax": 15,
+        "repeatMin": 7.3,
+        "repeatMax": 12.1,
+        "phaseFirst": {
+          "1": 10.5,
+          "3": 6.1
+        },
+        "continuityCycles": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-1084-18500-cue-036",
+      "encounter": 1084,
+      "boss": "Onyxia",
+      "name": "Wing Buffet",
+      "spellIds": [
+        18500
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Avoid frontal; tank stays at wall",
+      "new": "Avoid frontal; tank stays at wall",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": 10.5,
+        "repeatMin": 17,
+        "repeatMax": 17,
+        "timingPhase": 1,
+        "continuityCycles": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-1084-19633-cue-036",
+      "encounter": 1084,
+      "boss": "Onyxia",
+      "name": "Knock Away",
+      "spellIds": [
+        19633
+      ],
+      "auraIds": [],
+      "role": "tank,dps",
+      "old": "DPS: let tank regain threat",
+      "new": "DPS: let tank regain threat",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-1084-18392-cue-036",
+      "encounter": 1084,
+      "boss": "Onyxia",
+      "name": "Fireball",
+      "spellIds": [
+        18392
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Spread 8 yd; dodge fire",
+      "new": "Spread 8 yd; dodge fire",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null,
+        "timingPhase": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-1084-17086-cue-036",
+      "encounter": 1084,
+      "boss": "Onyxia",
+      "name": "Deep Breath",
+      "spellIds": [
+        17086,
+        1297517
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Run sideways out of flight path",
+      "new": "Run sideways out of flight path",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null,
+        "timingPhase": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-1084-22686-cue-036",
+      "encounter": 1084,
+      "boss": "Onyxia",
+      "name": "Bellowing Roar",
+      "spellIds": [
+        22686
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Protect tank from fear: Fear Ward/Tremor",
+      "new": "Protect tank from fear: Fear Ward/Tremor",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null,
+        "repeatMin": 12.1,
+        "repeatMax": 12.1,
+        "timingPhase": 3,
+        "phaseFirst": {
+          "3": 12.1
+        },
+        "continuityCycles": 3
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-1084-22191-cue-036",
+      "encounter": 1084,
+      "boss": "Onyxia",
+      "name": "Heated Ground",
+      "spellIds": [
+        22191
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Move off floor cracks",
+      "new": "Move off floor cracks",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-1084-15847-cue-036",
+      "encounter": 1084,
+      "boss": "Onyxia",
+      "name": "Tail Sweep",
+      "spellIds": [
+        15847
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Stay at flanks; avoid tail",
+      "new": "Stay at flanks; avoid tail",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-1084-19983-cue-036",
+      "encounter": 1084,
+      "boss": "Onyxia",
+      "name": "Cleave",
+      "spellIds": [
+        19983
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Stand at flanks; avoid frontal",
+      "new": "Stand at flanks; avoid frontal",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-1084-1297589-cue-036",
+      "encounter": 1084,
+      "boss": "Onyxia",
+      "name": "Engulfing Flames",
+      "spellIds": [],
+      "auraIds": [
+        1297589
+      ],
+      "role": "all",
+      "old": "Get out of the fire",
+      "new": "Get out of the fire",
+      "confidence": "inherited",
+      "sources": [],
+      "timing": {
+        "first": null
+      },
+      "trigger": "harmful player aura only",
+      "liveVerified": false
+    },
+    {
+      "id": "IRT-1084-1298428-cue-036",
+      "encounter": 1084,
+      "boss": "Onyxia",
+      "name": "Blast Nova",
+      "spellIds": [
+        1298428
+      ],
+      "auraIds": [],
+      "role": "all",
+      "old": "Move clear; prepare for guard blast",
+      "new": "Move over 12 yd from guard",
+      "confidence": "high",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/onyxias-lair/onyxia",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/OnyxiasLair/Onyxia.lua"
+      ],
+      "timing": {
+        "timingPhase": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "timingEvidence": "Raw cast observations and cycle hit counts in INTentCoverage036.csv",
+      "mechanic": "The guard blasts nearby players after a five-second cast.",
+      "why": "Gives melee a distance and identifies the caster.",
+      "personal": null
+    },
+    {
+      "id": "IRT-1084-1298437-cue-036",
+      "encounter": 1084,
+      "boss": "Onyxia",
+      "name": "Ignite Weapon",
+      "spellIds": [
+        1298437
+      ],
+      "auraIds": [],
+      "role": "tank",
+      "old": "Tank: watch the guard weapon buff",
+      "new": "Tank guard away from raid",
+      "confidence": "high",
+      "sources": [
+        "https://umbralmarket.com/forever/guides/onyxias-lair/onyxia",
+        "https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/OnyxiasLair/Onyxia.lua"
+      ],
+      "timing": {
+        "timingPhase": 2
+      },
+      "trigger": "readable cast or matched source where available",
+      "liveVerified": false,
+      "timingEvidence": "Raw cast observations and cycle hit counts in INTentCoverage036.csv",
+      "mechanic": "Empowered hits splash around the tank.",
+      "why": "Converts a buff reminder into positioning.",
+      "personal": null
+    }
+  ]
+}
