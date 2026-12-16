@@ -1,3 +1,7 @@
+# 0.5.37 icon checks
+
+All 49 registered harmful aura IDs across 45 mechanics were exercised in all three modes with readable and unavailable durations. The 294 simulated cases check both action and name. No countdown is drawn for an untimed notice. The three-slot icon row gives personal auras priority. No live client or font-fit verification. The historical 55,589 observations and recent 13,494 observations retained the prior scores.
+
 # 0.5.36 evidence and limitations
 
 Compared with the byte-verified [0.5.35 release](https://github.com/Tanrs12/intent-raid-guides/commit/9725da6). No live IRT raid test. The [coverage matrix](../INTentCoverage036.csv) includes 23 encounters, 157 mechanics and 83 historical candidates. A candidate is not an implemented mechanic. Missing data, event-only mechanics and estimates must be interpreted separately. The guide and ZIP are checked against the same registry.

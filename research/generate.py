@@ -12,7 +12,7 @@ parts=['''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewp
 </style><main><nav><a href="./">Hyjal Summit</a><a href="barrow-deeps.html">Barrow Deeps</a><a href="onyxia.html">Onyxia</a><a href="updates.html">Release notes</a></nav><h1>Raid calls</h1>''']
 parts.append(f'<p>INTent {h(version)} · {len(rows)} mechanics. These are instructions, not a guarantee of advance warnings. Keep original boss warnings enabled. Personal calls require a matching player aura.</p>')
 parts.append('''<form onsubmit="return false"><input type="search" aria-label="Find a boss or ability" placeholder="Boss or ability"><select aria-label="Role"><option value="">All roles</option><option value="tank">Tank</option><option value="heal">Healer</option><option value="dps">DPS</option></select></form><small id="count" aria-live="polite"></small>''')
-review=['# Instruction changes in '+version,'','Generated from [the mechanic database](MECHANIC_REVIEW.json). Confidence concerns tactics, not live addon delivery.']
+review=['# Instruction changes since 0.5.35 through '+version,'','Generated from [the mechanic database](MECHANIC_REVIEW.json). Confidence concerns tactics, not live addon delivery.']
 for i,rs in itertools.groupby(rows,key=lambda x:x['encounter']):
  group=list(rs);name=group[0]['boss']
  parts.append(f'<section id="boss-{i}"><h2>{h(name)}</h2>')
@@ -20,11 +20,13 @@ for i,rs in itertools.groupby(rows,key=lambda x:x['encounter']):
  for r in group:
   role=r['role'];label={'all':'All roles','tank':'Tank','heal':'Healer','dps':'DPS','tank,heal':'Tank and healer','tank,dps':'Tank and DPS'}.get(role,role)
   parts.append(f'<article data-role="{h(role)}"><div><strong>{h(r["name"])}</strong><small>{h(label)}</small></div><div>{h(r["new"])}')
+  if r.get('iconAction'):parts.append('<em>Debuff icon · '+h(r['iconAction'])+'</em>')
   if r.get('personal'):parts.append('<em>On you · '+h(r['personal'])+'</em>')
   if r['old']!=r['new']:
    links=' '.join(f'<a href="{h(s)}">Source {j+1}</a>' for j,s in enumerate(r['sources']))
    parts.append(f'<details><summary>Mechanic and evidence</summary><p>{h(r["mechanic"])}</p><small>{h(r["confidence"].capitalize())} confidence · Offline review</small>{links}</details>')
    review+=['',f'## {name} · {r["name"]}', '',f'- Previous · {r["old"] or "No prior cue"}',f'- Current · {r["new"]}',f'- Mechanic · {r["mechanic"]}',f'- Reason · {r["why"]}',f'- Confidence · {r["confidence"]}', '- Evidence · '+' · '.join(f'[Source {j+1}]({s})' for j,s in enumerate(r['sources']))]
+   if r.get('iconAction'):review.append('- Icon · '+r['iconAction'])
    if r.get('personal'):review.append('- Personal · '+r['personal'])
   parts.append('</div></article>')
  parts.append('</section>')

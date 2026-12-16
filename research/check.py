@@ -31,6 +31,7 @@ if len(sys.argv)>1:
   check(keys==set(data),'different mechanic inventory')
   for r in rows:
    q=data[r['encounter'],r['name']]
+   check(q.get('iconAction')==r.get('iconAction'),r['id'])
    check(q['action']==r['new'] and q['ids']==r['spellIds'] and q['auraIDs']==r['auraIds'],r['id'])
    check('action="'+r['new']+'"' in raw,r['id'])
 print('Validated',len(rows),'mechanics')

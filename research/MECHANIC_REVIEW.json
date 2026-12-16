@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "baseline": "0.5.35",
-  "version": "0.5.36",
+  "version": "0.5.37",
   "mechanics": [
     {
       "id": "IRT-3337-1250316-cue-036",
@@ -45,7 +45,8 @@
         "interval": 60.7
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Call for root dispel"
     },
     {
       "id": "IRT-3337-1250387-cue-036",
@@ -69,7 +70,8 @@
         "interval": 60.7
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Spread over 10 yd"
     },
     {
       "id": "IRT-3337-1250494-cue-036",
@@ -201,7 +203,8 @@
         ]
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Leave acid pool"
     },
     {
       "id": "IRT-3345-1298627-cue-036",
@@ -235,7 +238,8 @@
         ]
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Water, then get out"
     },
     {
       "id": "IRT-3345-1263129-cue-036",
@@ -420,7 +424,8 @@
         "first": null
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Drop at ghost spot"
     },
     {
       "id": "IRT-3346-1289435-cue-036",
@@ -442,7 +447,8 @@
         "first": 15
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Call for decurse"
     },
     {
       "id": "IRT-3346-1269872-cue-036",
@@ -495,7 +501,8 @@
         "continuityCycles": 2
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Move out for dispel"
     },
     {
       "id": "IRT-3341-1270650-cue-036",
@@ -524,7 +531,8 @@
         "continuityCycles": 1
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Move out for dispel"
     },
     {
       "id": "IRT-3341-1286114-cue-036",
@@ -602,7 +610,8 @@
         "continuityCycles": 1
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Spread for dispel"
     },
     {
       "id": "IRT-3341-1270651-cue-036",
@@ -631,7 +640,8 @@
         "continuityCycles": 1
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Move out for dispel"
     },
     {
       "id": "IRT-3341-1293989-cue-036",
@@ -656,7 +666,8 @@
         }
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Run from centre"
     },
     {
       "id": "IRT-3341-1271632-cue-036",
@@ -725,7 +736,8 @@
         "continuityCycles": 2
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Leave the beam"
     },
     {
       "id": "IRT-3342-1289916-cue-036",
@@ -754,7 +766,8 @@
         "continuityCycles": 3
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Avoid cyclones"
     },
     {
       "id": "IRT-3342-1288561-cue-036",
@@ -796,7 +809,8 @@
         "first": null
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Get poison cleanse"
     },
     {
       "id": "IRT-3342-1288558-cue-036",
@@ -818,7 +832,8 @@
         "first": null
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Call for decurse"
     },
     {
       "id": "IRT-3342-1288560-cue-036",
@@ -840,7 +855,8 @@
         "first": null
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Cleanse disease"
     },
     {
       "id": "IRT-3342-1307882-cue-036",
@@ -1026,7 +1042,8 @@
         "continuityCycles": 1
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Avoid frost traps"
     },
     {
       "id": "IRT-3343-1285990-cue-036",
@@ -1132,7 +1149,8 @@
         "continuityCycles": 2
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Move out for dispel"
     },
     {
       "id": "IRT-3344-1258974-cue-036",
@@ -1225,7 +1243,8 @@
         "repeatMax": 47.8
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Spread for dispel"
     },
     {
       "id": "IRT-3339-1291019-cue-036",
@@ -1335,7 +1354,8 @@
         "first": null
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Decurse within 5s"
     },
     {
       "id": "IRT-3339-1313321-cue-036",
@@ -1357,7 +1377,8 @@
         "first": null
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Check before dispel"
     },
     {
       "id": "IRT-3340-1272771-cue-036",
@@ -1403,7 +1424,8 @@
         "repeatMax": 19
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Clear landing spot"
     },
     {
       "id": "IRT-3340-1272973-cue-036",
@@ -1426,7 +1448,8 @@
         "repeatMax": 27
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Call for decurse"
     },
     {
       "id": "IRT-3340-1272794-cue-036",
@@ -1489,7 +1512,8 @@
         "repeatMax": 13
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Call for healing"
     },
     {
       "id": "IRT-3340-1272606-cue-036",
@@ -1509,7 +1533,8 @@
       "sources": [],
       "timing": {},
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Leave arrow zone"
     },
     {
       "id": "IRT-3340-1307007-cue-036",
@@ -1551,7 +1576,8 @@
         "continuityCycles": 5
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Leave Hurricane"
     },
     {
       "id": "IRT-3347-1280634-cue-036",
@@ -1600,7 +1626,8 @@
         "continuityCycles": 2
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Get poison cleanse"
     },
     {
       "id": "IRT-3347-1280468-cue-036",
@@ -1852,7 +1879,8 @@
         ]
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Swap at 2 stacks"
     },
     {
       "id": "IRT-3348-1296416-cue-036",
@@ -1945,7 +1973,8 @@
         "first": 47.1
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Use a defensive"
     },
     {
       "id": "IRT-3348-1270648-cue-036",
@@ -2068,7 +2097,8 @@
         "first": null
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Move away from boss"
     },
     {
       "id": "IRT-3349-1269632-cue-036",
@@ -2150,7 +2180,8 @@
         "first": null
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Get poison cleanse"
     },
     {
       "id": "IRT-3349-1294510-cue-036",
@@ -2508,7 +2539,8 @@
         "first": null
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Move off crystal"
     },
     {
       "id": "IRT-3484-1304518-cue-036",
@@ -2577,7 +2609,8 @@
         "interval": 30.2
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Spread 8 yd"
     },
     {
       "id": "IRT-3483-1293569-cue-036",
@@ -2682,7 +2715,8 @@
         "repeatMax": 24
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Kite near Arrax"
     },
     {
       "id": "IRT-3489-1292328-cue-036",
@@ -2717,7 +2751,8 @@
         "continuityCycles": 2
       },
       "trigger": "readable cast or matched source where available",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Get poison cleanse"
     },
     {
       "id": "IRT-3489-1292327-cue-036",
@@ -2858,7 +2893,8 @@
       },
       "mechanic": "The carrier pulses damage to nearby players.",
       "why": "Names the mover and safe spacing.",
-      "personal": "Rune on you - spread 5 yd"
+      "personal": "Rune on you - spread 5 yd",
+      "iconAction": "Spread 5 yd"
     },
     {
       "id": "IRT-3487-1297898-cue-036",
@@ -3017,7 +3053,8 @@
       },
       "mechanic": "Soaking increases damage from further orbs.",
       "why": "Prevents repeat soaking.",
-      "personal": "Vulnerable - skip next soak"
+      "personal": "Vulnerable - skip next soak",
+      "iconAction": "Skip next soak"
     },
     {
       "id": "IRT-3487-1297904-cue-036",
@@ -3051,7 +3088,8 @@
       },
       "mechanic": "The teleport leaves damaging pools.",
       "why": "Provides an exit cue from a confirmed harmful aura.",
-      "personal": "Move out of mana"
+      "personal": "Move out of mana",
+      "iconAction": "Leave mana pool"
     },
     {
       "id": "IRT-3485-1292397-cue-036",
@@ -3099,7 +3137,8 @@
       },
       "mechanic": "Each twin can mark a player. The blasts leave pools.",
       "why": "States placement and clearance for both bombs.",
-      "personal": "Bomb on you - move 15 yd out"
+      "personal": "Bomb on you - move 15 yd out",
+      "iconAction": "Edge, 15 yd clear"
     },
     {
       "id": "IRT-3485-1292375-cue-036",
@@ -3240,7 +3279,8 @@
       },
       "mechanic": "Bomb residue repeatedly damages players inside.",
       "why": "Gives an immediate movement instruction.",
-      "personal": "Move out of shadow"
+      "personal": "Move out of shadow",
+      "iconAction": "Leave shadow pool"
     },
     {
       "id": "IRT-3485-1292465-cue-036",
@@ -3368,7 +3408,8 @@
       },
       "mechanic": "The tank suffers armor loss and periodic damage.",
       "why": "Defines when the other tank can take over.",
-      "personal": "Armor down - call for swap"
+      "personal": "Armor down - call for swap",
+      "iconAction": "Call for tank swap"
     },
     {
       "id": "IRT-3490-1292396-cue-036",
@@ -3520,7 +3561,8 @@
       },
       "mechanic": "Effigies track a target. Damage alone does not establish a fixate.",
       "why": "Gives the escape condition and removes a false personal trigger.",
-      "personal": "Beam on you - break line of sight"
+      "personal": "Beam on you - break line of sight",
+      "iconAction": "Break line of sight"
     },
     {
       "id": "IRT-3490-1292836-cue-036",
@@ -3594,7 +3636,8 @@
       },
       "mechanic": "Shadows ticks across the raid.",
       "why": "Avoids implying this raid-wide effect is a single-player assignment.",
-      "personal": null
+      "personal": null,
+      "iconAction": "Call for healing"
     },
     {
       "id": "IRT-3490-1295482-cue-036",
@@ -3656,7 +3699,8 @@
       },
       "mechanic": "Barrage leaves damaging ground.",
       "why": "Triggers an exit prompt only on a matching player debuff.",
-      "personal": "Move out of the pool"
+      "personal": "Move out of the pool",
+      "iconAction": "Leave shadow pool"
     },
     {
       "id": "IRT-3488-1295903-cue-036",
@@ -3985,7 +4029,8 @@
         "first": null
       },
       "trigger": "harmful player aura only",
-      "liveVerified": false
+      "liveVerified": false,
+      "iconAction": "Get out of fire"
     },
     {
       "id": "IRT-1084-1298428-cue-036",

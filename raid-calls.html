@@ -2,14 +2,16 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#0b111c;color:#ecf2fa;font:16px/1.5 system-ui}main{max-width:970px;margin:auto;padding:28px 20px 70px}nav{display:flex;flex-wrap:wrap;gap:8px 18px}a{color:#86d3ff}h1{font-size:clamp(34px,6vw,58px);letter-spacing:-.04em;margin:28px 0 4px}p,small{color:#b4c5d6}h2{font-size:24px;margin:36px 0 12px}section{scroll-margin-top:100px}article{display:grid;grid-template-columns:1fr 1.65fr;gap:6px 18px;padding:14px 16px;border-top:1px solid #293849;background:#121e2d}article:first-of-type{border-radius:10px 10px 0 0}article:last-child{border-radius:0 0 10px 10px}strong{color:#f9da8d}small{display:block}em{color:#78e1cc;font-style:normal;display:block}form{position:sticky;top:0;background:#0b111cf7;padding:12px 0;display:flex;gap:8px;z-index:1}input,select{min-width:0;background:#17283a;color:white;border:1px solid #425f78;font:inherit;border-radius:8px;padding:10px}input{flex:1}select{max-width:45%}[hidden]{display:none}summary{cursor:pointer;color:#86d3ff;font-size:14px}details{margin-top:5px}details p{font-size:15px;margin:.4em 0}details a{margin-right:12px}@media(max-width:580px){article{grid-template-columns:1fr}section{scroll-margin-top:90px}}
 </style><main><nav><a href="./">Hyjal Summit</a><a href="barrow-deeps.html">Barrow Deeps</a><a href="onyxia.html">Onyxia</a><a href="updates.html">Release notes</a></nav><h1>Raid calls</h1>
-<p>INTent 0.5.36 · 157 mechanics. These are instructions, not a guarantee of advance warnings. Keep original boss warnings enabled. Personal calls require a matching player aura.</p>
+<p>INTent 0.5.37 · 157 mechanics. These are instructions, not a guarantee of advance warnings. Keep original boss warnings enabled. Personal calls require a matching player aura.</p>
 <form onsubmit="return false"><input type="search" aria-label="Find a boss or ability" placeholder="Boss or ability"><select aria-label="Role"><option value="">All roles</option><option value="tank">Tank</option><option value="heal">Healer</option><option value="dps">DPS</option></select></form><small id="count" aria-live="polite"></small>
 <section id="boss-3337"><h2>Bandalar</h2>
 <article data-role="all"><div><strong>Force of Nature</strong><small>All roles</small></div><div>Off-tank: bring treants to boss for cleave
 </div></article>
 <article data-role="all"><div><strong>Entangling Roots</strong><small>All roles</small></div><div>Dispel rooted Wrath targets first
+<em>Debuff icon · Call for root dispel</em>
 </div></article>
 <article data-role="all"><div><strong>Heaven&#x27;s Wrath</strong><small>All roles</small></div><div>Marked players: spread &gt;10 yd from others
+<em>Debuff icon · Spread over 10 yd</em>
 </div></article>
 <article data-role="tank"><div><strong>Wild Slash</strong><small>Tank</small></div><div>Tank: use a defensive
 </div></article>
@@ -24,8 +26,10 @@
 </section>
 <section id="boss-3345"><h2>Gharalis the Abyssal</h2>
 <article data-role="all"><div><strong>Rotting Spit</strong><small>All roles</small></div><div>Move out of acid pools
+<em>Debuff icon · Leave acid pool</em>
 </div></article>
 <article data-role="all"><div><strong>Reeking Miasma</strong><small>All roles</small></div><div>Clear in water; exit before Boiling Scream
+<em>Debuff icon · Water, then get out</em>
 </div></article>
 <article data-role="tank"><div><strong>Vicious Bite</strong><small>Tank</small></div><div>Tank: use a defensive
 </div></article>
@@ -42,26 +46,33 @@
 <article data-role="all"><div><strong>Soul Tether</strong><small>All roles</small></div><div>Spread soul targets; kill souls before boss
 </div></article>
 <article data-role="all"><div><strong>Soul Rip</strong><small>All roles</small></div><div>Drop souls together; leave space between players
+<em>Debuff icon · Drop at ghost spot</em>
 </div></article>
 <article data-role="all"><div><strong>Tortured Mind</strong><small>All roles</small></div><div>Decurse promptly; prevent mind control
+<em>Debuff icon · Call for decurse</em>
 </div></article>
 <article data-role="all"><div><strong>Haunt</strong><small>All roles</small></div><div>Heal raid damage
 </div></article>
 </section>
 <section id="boss-3341"><h2>Priestess of the Eclipse</h2>
 <article data-role="all"><div><strong>Lunar Mark</strong><small>All roles</small></div><div>4 marked players: move out, then dispel
+<em>Debuff icon · Move out for dispel</em>
 </div></article>
 <article data-role="tank,heal"><div><strong>Lunar Fire</strong><small>Tank and healer</small></div><div>Swap tanks; debuffed tank moves out before dispel
+<em>Debuff icon · Move out for dispel</em>
 </div></article>
 <article data-role="all"><div><strong>Starfall</strong><small>All roles</small></div><div>Move out of Starfall markers when the cast ends
 </div></article>
 <article data-role="all"><div><strong>Lunar Cascade</strong><small>All roles</small></div><div>Stay inside arena through knockbacks
 </div></article>
 <article data-role="all"><div><strong>Umbral Mark</strong><small>All roles</small></div><div>3 marked players: separate, then dispel
+<em>Debuff icon · Spread for dispel</em>
 </div></article>
 <article data-role="tank,heal"><div><strong>Umbral Fire</strong><small>Tank and healer</small></div><div>Swap tanks; debuffed tank moves out before dispel
+<em>Debuff icon · Move out for dispel</em>
 </div></article>
 <article data-role="all"><div><strong>Singularity</strong><small>All roles</small></div><div>Run away from centre
+<em>Debuff icon · Run from centre</em>
 </div></article>
 <article data-role="all"><div><strong>Astral Bulwark</strong><small>All roles</small></div><div>Prepare for Lunar Cascade
 </div></article>
@@ -70,16 +81,21 @@
 <article data-role="all"><div><strong>Lunar Rage</strong><small>All roles</small></div><div>Switch huntress; melee move out
 </div></article>
 <article data-role="all"><div><strong>Lucent Beam</strong><small>All roles</small></div><div>Move out of beam
+<em>Debuff icon · Leave the beam</em>
 </div></article>
 <article data-role="all"><div><strong>Cyclone</strong><small>All roles</small></div><div>Dodge cyclone
+<em>Debuff icon · Avoid cyclones</em>
 </div></article>
 <article data-role="tank"><div><strong>Faerie Fire</strong><small>Tank</small></div><div>Tank: watch armour debuff
 </div></article>
 <article data-role="heal"><div><strong>Bloom</strong><small>Healer</small></div><div>Cleanse poison from up to 5 players
+<em>Debuff icon · Get poison cleanse</em>
 </div></article>
 <article data-role="heal"><div><strong>Enfeeble</strong><small>Healer</small></div><div>Decurse affected players
+<em>Debuff icon · Call for decurse</em>
 </div></article>
 <article data-role="heal"><div><strong>Wither</strong><small>Healer</small></div><div>Remove disease
+<em>Debuff icon · Cleanse disease</em>
 </div></article>
 <article data-role="all"><div><strong>Debilitate</strong><small>All roles</small></div><div>Prepare for Debilitate
 </div></article>
@@ -98,6 +114,7 @@
 <article data-role="all"><div><strong>Multi-Shot</strong><small>All roles</small></div><div>Sidestep frontal cone
 </div></article>
 <article data-role="all"><div><strong>Freezing Arrow</strong><small>All roles</small></div><div>Avoid frost traps
+<em>Debuff icon · Avoid frost traps</em>
 </div></article>
 <article data-role="all"><div><strong>Howling Wind</strong><small>All roles</small></div><div>Run against wind; stay inside arena
 </div></article>
@@ -108,6 +125,7 @@
 </section>
 <section id="boss-3344"><h2>Ancient of Decay</h2>
 <article data-role="all"><div><strong>Mycosis</strong><small>All roles</small></div><div>Marked players: move out before dispel
+<em>Debuff icon · Move out for dispel</em>
 </div></article>
 <article data-role="all"><div><strong>Putrefaction</strong><small>All roles</small></div><div>Raid: rotate into clean ground together
 </div></article>
@@ -118,6 +136,7 @@
 </section>
 <section id="boss-3339"><h2>Time-Lost Battalion</h2>
 <article data-role="all"><div><strong>Fel Kindling</strong><small>All roles</small></div><div>Spread; dispel up to 6 Magic debuffs
+<em>Debuff icon · Spread for dispel</em>
 </div></article>
 <article data-role="all"><div><strong>Metamorphosis</strong><small>All roles</small></div><div>Spread away from nearby players
 </div></article>
@@ -128,34 +147,42 @@
 <article data-role="all"><div><strong>Prismatic Aegis</strong><small>All roles</small></div><div>Break shield; dodge orbs
 </div></article>
 <article data-role="heal"><div><strong>Curse of the Mountain</strong><small>Healer</small></div><div>Decurse within 5 sec
+<em>Debuff icon · Decurse within 5s</em>
 </div></article>
 <article data-role="heal"><div><strong>Arcane Bloom</strong><small>Healer</small></div><div>Check aura before Magic dispel
+<em>Debuff icon · Check before dispel</em>
 </div></article>
 </section>
 <section id="boss-3340"><h2>Sylvestris Dusksong</h2>
 <article data-role="tank,heal"><div><strong>Charged Shot</strong><small>Tank and healer</small></div><div>Tank: defensive; avoid the shot
 </div></article>
 <article data-role="all"><div><strong>Storm Leap</strong><small>All roles</small></div><div>Move away from landing spot
+<em>Debuff icon · Clear landing spot</em>
 </div></article>
 <article data-role="all"><div><strong>Ruination</strong><small>All roles</small></div><div>Decurse marked players promptly
+<em>Debuff icon · Call for decurse</em>
 </div></article>
 <article data-role="tank,dps"><div><strong>Elune&#x27;s Grace</strong><small>Tank and DPS</small></div><div>Switch DPS to Stormwraith
 </div></article>
 <article data-role="all"><div><strong>Ricochet</strong><small>All roles</small></div><div>Spread; heal hit players
 </div></article>
 <article data-role="tank,heal"><div><strong>Rupture</strong><small>Tank and healer</small></div><div>Tank bleed: heal affected tank
+<em>Debuff icon · Call for healing</em>
 </div></article>
 <article data-role="all"><div><strong>Rain of Arrows</strong><small>All roles</small></div><div>Move out of arrow ground effects
+<em>Debuff icon · Leave arrow zone</em>
 </div></article>
 <article data-role="all"><div><strong>Mounted phase</strong><small>All roles</small></div><div>Hunter and Stormwraith active
 </div></article>
 </section>
 <section id="boss-3347"><h2>Council of Thorns</h2>
 <article data-role="all"><div><strong>Hurricane</strong><small>All roles</small></div><div>Move out of Hurricane
+<em>Debuff icon · Leave Hurricane</em>
 </div></article>
 <article data-role="all"><div><strong>Tranquility</strong><small>All roles</small></div><div>Interrupt Tranquility
 </div></article>
 <article data-role="all"><div><strong>Mass Insect Swarm</strong><small>All roles</small></div><div>Cleanse poison from up to 10 players
+<em>Debuff icon · Get poison cleanse</em>
 </div></article>
 <article data-role="heal"><div><strong>Moonfire</strong><small>Healer</small></div><div>Dispel Moonfire
 </div></article>
@@ -180,6 +207,7 @@
 </section>
 <section id="boss-3348"><h2>Nythus the Dreambound</h2>
 <article data-role="tank"><div><strong>Breath of Decay</strong><small>Tank</small></div><div>Tanks: swap at 2 Breath stacks
+<em>Debuff icon · Swap at 2 stacks</em>
 </div></article>
 <article data-role="all"><div><strong>Emerald Lightning</strong><small>All roles</small></div><div>Spread in small groups; avoid linking groups
 </div></article>
@@ -188,6 +216,7 @@
 <article data-role="all"><div><strong>Crushing Embrace</strong><small>All roles</small></div><div>Stun bramble before lethal cast finishes
 </div></article>
 <article data-role="heal"><div><strong>Unstable Dream</strong><small>Healer</small></div><div>Heal heavily during dream
+<em>Debuff icon · Use a defensive</em>
 </div></article>
 <article data-role="tank,dps"><div><strong>Dreamless Waking</strong><small>Tank and DPS</small></div><div>Burst boss during 10 sec vulnerability
 </div></article>
@@ -202,6 +231,7 @@
 <article data-role="tank"><div><strong>Dire Laceration</strong><small>Tank</small></div><div>Tanks: swap on bleed
 </div></article>
 <article data-role="all"><div><strong>Savage Slam</strong><small>All roles</small></div><div>Move away from boss for slam
+<em>Debuff icon · Move away from boss</em>
 </div></article>
 <article data-role="all"><div><strong>Silken Tomb</strong><small>All roles</small></div><div>Stack together; kill webs to free players
 </div></article>
@@ -210,6 +240,7 @@
 <article data-role="all"><div><strong>Chain Lightning</strong><small>All roles</small></div><div>Tank: stay isolated; shamans rotate Grounding
 </div></article>
 <article data-role="heal"><div><strong>Malignancy</strong><small>Healer</small></div><div>Cleanse poison
+<em>Debuff icon · Get poison cleanse</em>
 </div></article>
 <article data-role="all"><div><strong>Kingly Conviction</strong><small>All roles</small></div><div>Stop attacking while immune
 </div></article>
@@ -250,6 +281,7 @@
 <article data-role="tank"><div><strong>Crystal Breaker</strong><small>Tank</small></div><div>Swap tanks after each hit; face boss into wall
 </div></article>
 <article data-role="all"><div><strong>Unstable Amethyst</strong><small>All roles</small></div><div>Move away from large crystal
+<em>Debuff icon · Move off crystal</em>
 </div></article>
 <article data-role="all"><div><strong>Amethyst Attunement</strong><small>All roles</small></div><div>Prepare for phase change
 </div></article>
@@ -258,6 +290,7 @@
 </section>
 <section id="boss-3483"><h2>Well of Sorrow</h2>
 <article data-role="all"><div><strong>Power Overwhelming</strong><small>All roles</small></div><div>Spread 8 yd; clear stacks in green pool when needed
+<em>Debuff icon · Spread 8 yd</em>
 </div></article>
 <article data-role="heal"><div><strong>Merciless Flood</strong><small>Healer</small></div><div>Top up raid before cast
 </div></article>
@@ -270,8 +303,10 @@
 </section>
 <section id="boss-3489"><h2>Khalith the Dreadspinner</h2>
 <article data-role="all"><div><strong>Fixate</strong><small>All roles</small></div><div>Slow Khalith; kite her near Arrax if fixated
+<em>Debuff icon · Kite near Arrax</em>
 </div></article>
 <article data-role="heal"><div><strong>Ruinous Blight</strong><small>Healer</small></div><div>Cleanse poison; heal raid
+<em>Debuff icon · Get poison cleanse</em>
 </div></article>
 <article data-role="tank,heal"><div><strong>Dreadful Pierce</strong><small>Tank and healer</small></div><div>Tank: use defensive before hit
 </div></article>
@@ -283,6 +318,7 @@
 <details><summary>Mechanic and evidence</summary><p>The orb loses charges on contact but leaves a vulnerability.</p><small>High confidence · Offline review</small><a href="https://umbralmarket.com/forever/guides/barrow-deeps/dellynar-songwood">Source 1</a> <a href="https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/DellynarSongwood.lua">Source 2</a> <a href="https://forever.warcraftlogs.com/reports/34yFNZfXz6wHDVPk#fight=51">Source 3</a> <a href="https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=1">Source 4</a> <a href="https://forever.warcraftlogs.com/reports/c9gRYT64H7KQL8Fn#fight=59">Source 5</a> <a href="https://forever.warcraftlogs.com/reports/hyd6tXGfHqzKJk4b#fight=50">Source 6</a></details>
 </div></article>
 <article data-role="all"><div><strong>Runic Tempest</strong><small>All roles</small></div><div>Rune target spread 5 yd
+<em>Debuff icon · Spread 5 yd</em>
 <em>On you · Rune on you - spread 5 yd</em>
 <details><summary>Mechanic and evidence</summary><p>The carrier pulses damage to nearby players.</p><small>High confidence · Offline review</small><a href="https://umbralmarket.com/forever/guides/barrow-deeps/dellynar-songwood">Source 1</a> <a href="https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/DellynarSongwood.lua">Source 2</a> <a href="https://forever.warcraftlogs.com/reports/34yFNZfXz6wHDVPk#fight=51">Source 3</a> <a href="https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=1">Source 4</a> <a href="https://forever.warcraftlogs.com/reports/c9gRYT64H7KQL8Fn#fight=59">Source 5</a> <a href="https://forever.warcraftlogs.com/reports/hyd6tXGfHqzKJk4b#fight=50">Source 6</a></details>
 </div></article>
@@ -296,16 +332,19 @@
 <details><summary>Mechanic and evidence</summary><p>The portal appears near the scripted end.</p><small>Medium confidence · Offline review</small><a href="https://umbralmarket.com/forever/guides/barrow-deeps/dellynar-songwood">Source 1</a> <a href="https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/DellynarSongwood.lua">Source 2</a> <a href="https://forever.warcraftlogs.com/reports/34yFNZfXz6wHDVPk#fight=51">Source 3</a> <a href="https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=1">Source 4</a> <a href="https://forever.warcraftlogs.com/reports/c9gRYT64H7KQL8Fn#fight=59">Source 5</a> <a href="https://forever.warcraftlogs.com/reports/hyd6tXGfHqzKJk4b#fight=50">Source 6</a></details>
 </div></article>
 <article data-role="all"><div><strong>Arcane Vulnerability</strong><small>All roles</small></div><div>Skip the next orb soak
+<em>Debuff icon · Skip next soak</em>
 <em>On you · Vulnerable - skip next soak</em>
 <details><summary>Mechanic and evidence</summary><p>Soaking increases damage from further orbs.</p><small>High confidence · Offline review</small><a href="https://umbralmarket.com/forever/guides/barrow-deeps/dellynar-songwood">Source 1</a> <a href="https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/DellynarSongwood.lua">Source 2</a> <a href="https://forever.warcraftlogs.com/reports/34yFNZfXz6wHDVPk#fight=51">Source 3</a> <a href="https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=1">Source 4</a> <a href="https://forever.warcraftlogs.com/reports/c9gRYT64H7KQL8Fn#fight=59">Source 5</a> <a href="https://forever.warcraftlogs.com/reports/hyd6tXGfHqzKJk4b#fight=50">Source 6</a></details>
 </div></article>
 <article data-role="all"><div><strong>Overflowing Mana</strong><small>All roles</small></div><div>Leave the mana pool
+<em>Debuff icon · Leave mana pool</em>
 <em>On you · Move out of mana</em>
 <details><summary>Mechanic and evidence</summary><p>The teleport leaves damaging pools.</p><small>High confidence · Offline review</small><a href="https://umbralmarket.com/forever/guides/barrow-deeps/dellynar-songwood">Source 1</a> <a href="https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/DellynarSongwood.lua">Source 2</a> <a href="https://forever.warcraftlogs.com/reports/34yFNZfXz6wHDVPk#fight=51">Source 3</a> <a href="https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=1">Source 4</a> <a href="https://forever.warcraftlogs.com/reports/c9gRYT64H7KQL8Fn#fight=59">Source 5</a></details>
 </div></article>
 </section>
 <section id="boss-3485"><h2>Ravus and Darlissa</h2>
 <article data-role="all"><div><strong>Out With a Bang</strong><small>All roles</small></div><div>Bombs out 15 yd to edge
+<em>Debuff icon · Edge, 15 yd clear</em>
 <em>On you · Bomb on you - move 15 yd out</em>
 <details><summary>Mechanic and evidence</summary><p>Each twin can mark a player. The blasts leave pools.</p><small>High confidence · Offline review</small><a href="https://umbralmarket.com/forever/guides/barrow-deeps/ravus-and-darlissa">Source 1</a> <a href="https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/RavusAndDarlissa.lua">Source 2</a> <a href="https://forever.warcraftlogs.com/reports/6X4RnzNwgMWQ2VvC#fight=37">Source 3</a> <a href="https://forever.warcraftlogs.com/reports/8dCAvZBWbzRqDhQP#fight=44">Source 4</a> <a href="https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=5">Source 5</a> <a href="https://forever.warcraftlogs.com/reports/k9frzMFbNwVm4nRh#fight=9">Source 6</a></details>
 </div></article>
@@ -316,6 +355,7 @@
 <details><summary>Mechanic and evidence</summary><p>Both bosses emit a damaging aura around the caster.</p><small>Medium confidence · Offline review</small><a href="https://umbralmarket.com/forever/guides/barrow-deeps/ravus-and-darlissa">Source 1</a> <a href="https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/RavusAndDarlissa.lua">Source 2</a> <a href="https://forever.warcraftlogs.com/reports/6X4RnzNwgMWQ2VvC#fight=37">Source 3</a> <a href="https://forever.warcraftlogs.com/reports/8dCAvZBWbzRqDhQP#fight=44">Source 4</a> <a href="https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=5">Source 5</a> <a href="https://forever.warcraftlogs.com/reports/k9frzMFbNwVm4nRh#fight=9">Source 6</a></details>
 </div></article>
 <article data-role="all"><div><strong>Wicked Discharge</strong><small>All roles</small></div><div>Step out of shadow pools
+<em>Debuff icon · Leave shadow pool</em>
 <em>On you · Move out of shadow</em>
 <details><summary>Mechanic and evidence</summary><p>Bomb residue repeatedly damages players inside.</p><small>High confidence · Offline review</small><a href="https://umbralmarket.com/forever/guides/barrow-deeps/ravus-and-darlissa">Source 1</a> <a href="https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/RavusAndDarlissa.lua">Source 2</a> <a href="https://forever.warcraftlogs.com/reports/6X4RnzNwgMWQ2VvC#fight=37">Source 3</a> <a href="https://forever.warcraftlogs.com/reports/8dCAvZBWbzRqDhQP#fight=44">Source 4</a> <a href="https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=5">Source 5</a> <a href="https://forever.warcraftlogs.com/reports/k9frzMFbNwVm4nRh#fight=9">Source 6</a></details>
 </div></article>
@@ -328,6 +368,7 @@
 <details><summary>Mechanic and evidence</summary><p>A knockback can send the tank into persistent pools.</p><small>High confidence · Offline review</small><a href="https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow">Source 1</a> <a href="https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua">Source 2</a> <a href="https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=26">Source 3</a> <a href="https://forever.warcraftlogs.com/reports/hLmZn2V4GWR6c9Qw#fight=50">Source 4</a></details>
 </div></article>
 <article data-role="tank,heal"><div><strong>Shadow Strike</strong><small>Tank and healer</small></div><div>Tanks swap when clear of Strike
+<em>Debuff icon · Call for tank swap</em>
 <em>On you · Armor down - call for swap</em>
 <details><summary>Mechanic and evidence</summary><p>The tank suffers armor loss and periodic damage.</p><small>Medium confidence · Offline review</small><a href="https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow">Source 1</a> <a href="https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua">Source 2</a> <a href="https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=26">Source 3</a> <a href="https://forever.warcraftlogs.com/reports/hLmZn2V4GWR6c9Qw#fight=50">Source 4</a></details>
 </div></article>
@@ -341,6 +382,7 @@
 <details><summary>Mechanic and evidence</summary><p>Each volley targets a location and leaves a pool.</p><small>Medium confidence · Offline review</small><a href="https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow">Source 1</a> <a href="https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua">Source 2</a> <a href="https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=26">Source 3</a> <a href="https://forever.warcraftlogs.com/reports/hLmZn2V4GWR6c9Qw#fight=50">Source 4</a></details>
 </div></article>
 <article data-role="all"><div><strong>Mark of the Raven</strong><small>All roles</small></div><div>Beam target break line of sight
+<em>Debuff icon · Break line of sight</em>
 <em>On you · Beam on you - break line of sight</em>
 <details><summary>Mechanic and evidence</summary><p>Effigies track a target. Damage alone does not establish a fixate.</p><small>Medium confidence · Offline review</small><a href="https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow">Source 1</a> <a href="https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua">Source 2</a> <a href="https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=26">Source 3</a> <a href="https://forever.warcraftlogs.com/reports/hLmZn2V4GWR6c9Qw#fight=50">Source 4</a></details>
 </div></article>
@@ -348,12 +390,14 @@
 <details><summary>Mechanic and evidence</summary><p>Sonya gains substantial damage reduction while the Avatar lives.</p><small>High confidence · Offline review</small><a href="https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow">Source 1</a> <a href="https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua">Source 2</a> <a href="https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=26">Source 3</a> <a href="https://forever.warcraftlogs.com/reports/hLmZn2V4GWR6c9Qw#fight=50">Source 4</a></details>
 </div></article>
 <article data-role="all"><div><strong>Deepening Shadows</strong><small>All roles</small></div><div>Healers cover raid damage
+<em>Debuff icon · Call for healing</em>
 <details><summary>Mechanic and evidence</summary><p>Shadows ticks across the raid.</p><small>High confidence · Offline review</small><a href="https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow">Source 1</a> <a href="https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua">Source 2</a> <a href="https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=26">Source 3</a> <a href="https://forever.warcraftlogs.com/reports/hLmZn2V4GWR6c9Qw#fight=50">Source 4</a></details>
 </div></article>
 <article data-role="all"><div><strong>Traps of Night</strong><small>All roles</small></div><div>Spread to avoid shared roots
 <details><summary>Mechanic and evidence</summary><p>A trap roots nearby allies.</p><small>High confidence · Offline review</small><a href="https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow">Source 1</a> <a href="https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua">Source 2</a></details>
 </div></article>
 <article data-role="all"><div><strong>Shadow Pool</strong><small>All roles</small></div><div>Leave the shadow pool
+<em>Debuff icon · Leave shadow pool</em>
 <em>On you · Move out of the pool</em>
 <details><summary>Mechanic and evidence</summary><p>Barrage leaves damaging ground.</p><small>High confidence · Offline review</small><a href="https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow">Source 1</a> <a href="https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua">Source 2</a> <a href="https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=26">Source 3</a> <a href="https://forever.warcraftlogs.com/reports/hLmZn2V4GWR6c9Qw#fight=50">Source 4</a></details>
 </div></article>
@@ -391,6 +435,7 @@
 <article data-role="all"><div><strong>Cleave</strong><small>All roles</small></div><div>Stand at flanks; avoid frontal
 </div></article>
 <article data-role="all"><div><strong>Engulfing Flames</strong><small>All roles</small></div><div>Get out of the fire
+<em>Debuff icon · Get out of fire</em>
 </div></article>
 <article data-role="all"><div><strong>Blast Nova</strong><small>All roles</small></div><div>Move over 12 yd from guard
 <details><summary>Mechanic and evidence</summary><p>The guard blasts nearby players after a five-second cast.</p><small>High confidence · Offline review</small><a href="https://umbralmarket.com/forever/guides/onyxias-lair/onyxia">Source 1</a> <a href="https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/OnyxiasLair/Onyxia.lua">Source 2</a></details>

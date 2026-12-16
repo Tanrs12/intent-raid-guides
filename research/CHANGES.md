@@ -1,4 +1,4 @@
-# Instruction changes in 0.5.36
+# Instruction changes since 0.5.35 through 0.5.37
 
 Generated from [the mechanic database](MECHANIC_REVIEW.json). Confidence concerns tactics, not live addon delivery.
 
@@ -37,6 +37,7 @@ Generated from [the mechanic database](MECHANIC_REVIEW.json). Confidence concern
 - Reason · Names the mover and safe spacing.
 - Confidence · high
 - Evidence · [Source 1](https://umbralmarket.com/forever/guides/barrow-deeps/dellynar-songwood) · [Source 2](https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/DellynarSongwood.lua) · [Source 3](https://forever.warcraftlogs.com/reports/34yFNZfXz6wHDVPk#fight=51) · [Source 4](https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=1) · [Source 5](https://forever.warcraftlogs.com/reports/c9gRYT64H7KQL8Fn#fight=59) · [Source 6](https://forever.warcraftlogs.com/reports/hyd6tXGfHqzKJk4b#fight=50)
+- Icon · Spread 5 yd
 - Personal · Rune on you - spread 5 yd
 
 ## Del'lynar Songwood · Inexorable Advance
@@ -74,6 +75,7 @@ Generated from [the mechanic database](MECHANIC_REVIEW.json). Confidence concern
 - Reason · Prevents repeat soaking.
 - Confidence · high
 - Evidence · [Source 1](https://umbralmarket.com/forever/guides/barrow-deeps/dellynar-songwood) · [Source 2](https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/DellynarSongwood.lua) · [Source 3](https://forever.warcraftlogs.com/reports/34yFNZfXz6wHDVPk#fight=51) · [Source 4](https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=1) · [Source 5](https://forever.warcraftlogs.com/reports/c9gRYT64H7KQL8Fn#fight=59) · [Source 6](https://forever.warcraftlogs.com/reports/hyd6tXGfHqzKJk4b#fight=50)
+- Icon · Skip next soak
 - Personal · Vulnerable - skip next soak
 
 ## Del'lynar Songwood · Overflowing Mana
@@ -84,6 +86,7 @@ Generated from [the mechanic database](MECHANIC_REVIEW.json). Confidence concern
 - Reason · Provides an exit cue from a confirmed harmful aura.
 - Confidence · high
 - Evidence · [Source 1](https://umbralmarket.com/forever/guides/barrow-deeps/dellynar-songwood) · [Source 2](https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/DellynarSongwood.lua) · [Source 3](https://forever.warcraftlogs.com/reports/34yFNZfXz6wHDVPk#fight=51) · [Source 4](https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=1) · [Source 5](https://forever.warcraftlogs.com/reports/c9gRYT64H7KQL8Fn#fight=59)
+- Icon · Leave mana pool
 - Personal · Move out of mana
 
 ## Ravus and Darlissa · Out With a Bang
@@ -94,6 +97,7 @@ Generated from [the mechanic database](MECHANIC_REVIEW.json). Confidence concern
 - Reason · States placement and clearance for both bombs.
 - Confidence · high
 - Evidence · [Source 1](https://umbralmarket.com/forever/guides/barrow-deeps/ravus-and-darlissa) · [Source 2](https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/RavusAndDarlissa.lua) · [Source 3](https://forever.warcraftlogs.com/reports/6X4RnzNwgMWQ2VvC#fight=37) · [Source 4](https://forever.warcraftlogs.com/reports/8dCAvZBWbzRqDhQP#fight=44) · [Source 5](https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=5) · [Source 6](https://forever.warcraftlogs.com/reports/k9frzMFbNwVm4nRh#fight=9)
+- Icon · Edge, 15 yd clear
 - Personal · Bomb on you - move 15 yd out
 
 ## Ravus and Darlissa · Primal Attraction
@@ -122,6 +126,7 @@ Generated from [the mechanic database](MECHANIC_REVIEW.json). Confidence concern
 - Reason · Gives an immediate movement instruction.
 - Confidence · high
 - Evidence · [Source 1](https://umbralmarket.com/forever/guides/barrow-deeps/ravus-and-darlissa) · [Source 2](https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/RavusAndDarlissa.lua) · [Source 3](https://forever.warcraftlogs.com/reports/6X4RnzNwgMWQ2VvC#fight=37) · [Source 4](https://forever.warcraftlogs.com/reports/8dCAvZBWbzRqDhQP#fight=44) · [Source 5](https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=5) · [Source 6](https://forever.warcraftlogs.com/reports/k9frzMFbNwVm4nRh#fight=9)
+- Icon · Leave shadow pool
 - Personal · Move out of shadow
 
 ## Ravus and Darlissa · Ravish
@@ -150,6 +155,7 @@ Generated from [the mechanic database](MECHANIC_REVIEW.json). Confidence concern
 - Reason · Defines when the other tank can take over.
 - Confidence · medium
 - Evidence · [Source 1](https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow) · [Source 2](https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua) · [Source 3](https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=26) · [Source 4](https://forever.warcraftlogs.com/reports/hLmZn2V4GWR6c9Qw#fight=50)
+- Icon · Call for tank swap
 - Personal · Armor down - call for swap
 
 ## Sonya Darkhallow · Fan of Knives
@@ -187,6 +193,7 @@ Generated from [the mechanic database](MECHANIC_REVIEW.json). Confidence concern
 - Reason · Gives the escape condition and removes a false personal trigger.
 - Confidence · medium
 - Evidence · [Source 1](https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow) · [Source 2](https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua) · [Source 3](https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=26) · [Source 4](https://forever.warcraftlogs.com/reports/hLmZn2V4GWR6c9Qw#fight=50)
+- Icon · Break line of sight
 - Personal · Beam on you - break line of sight
 
 ## Sonya Darkhallow · Avatar of Vengeance
@@ -206,6 +213,7 @@ Generated from [the mechanic database](MECHANIC_REVIEW.json). Confidence concern
 - Reason · Avoids implying this raid-wide effect is a single-player assignment.
 - Confidence · high
 - Evidence · [Source 1](https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow) · [Source 2](https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua) · [Source 3](https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=26) · [Source 4](https://forever.warcraftlogs.com/reports/hLmZn2V4GWR6c9Qw#fight=50)
+- Icon · Call for healing
 
 ## Sonya Darkhallow · Traps of Night
 
@@ -224,6 +232,7 @@ Generated from [the mechanic database](MECHANIC_REVIEW.json). Confidence concern
 - Reason · Triggers an exit prompt only on a matching player debuff.
 - Confidence · high
 - Evidence · [Source 1](https://umbralmarket.com/forever/guides/barrow-deeps/sonya-darkhallow) · [Source 2](https://github.com/BigWigsMods/BigWigs_Forever/blob/e3c45ce754267f865ca89cb5770bd92e21dd4242/TheBarrowDeeps/SonyaDarkhallow.lua) · [Source 3](https://forever.warcraftlogs.com/reports/8T7mAkfxJWhrgnPd#fight=26) · [Source 4](https://forever.warcraftlogs.com/reports/hLmZn2V4GWR6c9Qw#fight=50)
+- Icon · Leave shadow pool
 - Personal · Move out of the pool
 
 ## Onyxia · Blast Nova

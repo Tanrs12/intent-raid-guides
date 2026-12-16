@@ -34,3 +34,5 @@
 - IRT-3490-1305343-cue-036 — Sonya Darkhallow / Shadow Pool · ZIP and registry checked, live pending.
 - IRT-1084-1298428-cue-036 — Onyxia / Blast Nova · ZIP and registry checked, live pending.
 - IRT-1084-1298437-cue-036 — Onyxia / Ignite Weapon · ZIP and registry checked, live pending.
+
+- IRT-0-0-icons-037 — Personal icon actions in 0.5.37. 294 simulated cases. See [release history](https://github.com/Tanrs12/intent-raid-guides/commits/main/INTentRaidTools-0.5.37-preview.zip).

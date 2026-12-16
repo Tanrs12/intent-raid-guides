@@ -27,8 +27,10 @@ For instruction edits update MECHANIC_REVIEW.json. Generate the addon and guide 
 Read [current instructions and reasons](CHANGES.md) and [offline evidence](TESTS.md). Use the exact release archive in the root. Run the following from the repository root with Python 3.10 or later.
 
 ~~~sh
-python research/check.py INTentRaidTools-0.5.36-preview.zip
+python research/check.py INTentRaidTools-0.5.37-preview.zip
 python research/generate.py --check
 ~~~
 
 For a new release, edit mechanic records and the staging addon together. Run python research/generate.py to regenerate raid-calls.html and CHANGES.md. Test the packaged Lua and repeat both checks with the new filename. The public guide reads no submissions at runtime. Check for new inbox records before committing.
+
+For authorized releases, post only the direct versioned ZIP URL to Discord once. Check recent messages before posting. Keep setup, changelog, testing and rollback details on the site.

@@ -1,14 +1,12 @@
 {
-  "version": "0.5.36",
+  "version": "0.5.37",
   "date": "2026-12-16",
-  "title": "Prison wing assignments and paired boss timers",
+  "title": "Personal debuff instructions",
   "changes": [
-    "Alternate Orb soaks and skip while vulnerable. Take bombs to the edge. Break line of sight if targeted by Raven.",
-    "The twins have separate Ravish and Nova estimates when NPC identity is readable. The HUD selects the earlier prediction.",
-    "Player auras are separated from damage effects. Personal icons with hidden durations show no invented countdown.",
-    "Updated Council defensive calls and Onyxia guard distances. Reduced duplicate health rendering and added cancellation tracking."
+    "Show the short action above the spell name under personal debuff icons.",
+    "Personal debuffs get priority in the three icon slots. Hidden durations show no countdown."
   ],
-  "status": "Offline preview. Keep original BigWigs, Naowh and Fojji warnings active. No live verification.",
-  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.36-preview.zip",
-  "sha256": "fef38109416eb126ba0a98efc31c086d5020fcf99b178438fb90909be378ecde"
+  "status": "Offline preview. For Option 2 enable INTent Raid Tools, BigWigs and BigWigs Forever. DBM, Naowh and Fojji are optional.",
+  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.37-preview.zip",
+  "sha256": "f05783ded502aaa1d615a89b49574895b9dea54deeda26c7043a65a8b23b4d0c"
 }
