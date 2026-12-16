@@ -1,13 +1,14 @@
 {
-  "version": "0.5.29",
-  "date": "2026-12-15",
-  "title": "Council timers and Onyxia guard cues",
+  "version": "0.5.35",
+  "date": "2026-12-16",
+  "title": "Phase recovery and Barrow Deeps",
   "changes": [
-    "Council of Thorns gains Rip and Tiger's Fury timers. Cat Form and Empowering Roar also repeat on an estimated 70.4-second cycle. Bear Form gets an opening estimate only.",
-    "Tracker Stillwind gets an Enrage cue on detection.",
-    "Onyxia guard bars gain Ignite Weapon and Blast Nova instructions. Update BigWigs Forever to v12.1.7 for the new guard timers."
+    "Council form changes reset Rip, Tiger’s Fury and Roar. Priestess alternates Lunar and Umbral timers. Four Lunar Mark targets move out before dispels.",
+    "Onyxia guard casts help time Blast Nova. Keep BigWigs enabled for flight and movement warnings.",
+    "Barrow Deeps gains paired Orb predictions, both bosses’ spell IDs on Ravus and Darlissa, three Barrages during Sonya’s intermission and preliminary Umbrinoth cues.",
+    "Matching interrupts cancel linked estimates. The unified HUD and saved settings carry forward across all three modes."
   ],
-  "status": "Checked against 12 Council and 23 Stillwind kills. Lua 5.1 syntax and simulated encounters in all three modes passed. Live raid testing pending.",
-  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.29-preview.zip",
-  "sha256": "84a19763c327e09aa93d749db1d1171b848c3f60cbf8234a5754f3fa6756ca7b"
+  "status": "Offline preview tested in three modes. Timing and coverage vary. Keep original BigWigs Forever, Naowh and Fojji warnings enabled.",
+  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.35-preview.zip",
+  "sha256": "d4bf28fc0af8fc1803056db48870c8a5cea2d3266b5b5a4f51ccae1d38880056"
 }

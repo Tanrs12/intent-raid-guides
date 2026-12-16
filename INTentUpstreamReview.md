@@ -1,3 +1,32 @@
+# INTent Raid Tools 0.5.35 preview
+
+16 December 2026 · Compared against the verified 0.5.34 guild archive. The stable channel remains unchanged.
+
+## How to read the tests
+
+The engine replays readable enemy casts with simulated time. An estimate counts as a window match if the observation falls inside the predicted range or within two seconds of it. The stricter measure checks the earliest deadline within two seconds. Neither score measures live warning reliability. A cast-only mechanic can have no advance timer. The replay cannot reproduce restricted client data, latency or personal targeting.
+
+* On the same 55,589 observations across 2,014 historical pulls, window matches increased from 33,853 to 37,479. Earliest deadlines increased from 20,928 to 23,174. Fourth and later window matches reached 18,691 of 27,047.
+* The 399 recent pulls from 28 reports include 171 kills. The preview mapped 12,040 observations with 7,147 window matches and 5,703 earliest-deadline matches. The old build mapped 8,019 observations. These samples informed tuning. They are not a blind validation set.
+* Dropping second and third triggers gave 35,855 window matches versus 32,338 previously, including 717 individual losses. Older Priestess openings differ from recent pulls. Onyxia ground timings, overlapping novas and unobserved intermissions still need live data.
+* Lua 5.1 compilation, 207 simulated role and mode combinations, overlapping sources, 20,000 randomized operations, channel and interrupt cases, and kill and wipe resets were exercised. The [coverage matrix](INTentCoverage035.csv) separates recent observed casts, simulations and unverified candidates.
+
+## Source review
+
+[BigWigs Forever changes](https://github.com/BigWigsMods/BigWigs_Forever/compare/v12.1.6...v12.1.10) · [Blizzard hotfixes](https://worldofwarcraft.blizzard.com/en-us/news/24315281/wow-forever-hotfixes-december-15-2026)
+
+* d8b49c3 and 61373c1 changed Onyxia cast correlation and guard timing. Use the first air cast as a fallback and allow Ignite to refine Nova. NPC 267197 appears in the logs. The original source handles off-screen polling.
+* 61373c1 and 02adf76 changed Council actors, form callbacks and Priestess phases. Logs place Cat about 14.55 seconds after the recorded Roar, so the shorter callback offset is unsuitable for a raw cast. Recent Priestess pulls open Fire, Mark, Starfall. Four players receive Lunar Mark after the hotfix.
+* b514e6f changed Bandalar and Gloomlurker duration checks and fallback schedules. Roots now anchors Wrath. Beseech and Wail can delay an imminent Blow.
+* 7d67938 and e3c45ce added the prison encounters and revised Orb pairs, twin casts and Shadows. The 26.5-second return is timed from the start of Shadows. Mark of the Raven uses separate cast and personal aura IDs.
+* a5c476e registered Umbrinoth without ability logic. Five provisional groups come from just three partial pulls.
+* Naowh 2.1.5 and 2.1.6 reminder import, sharing, roster and combat changes do not provide a new boss clock. The local 2.2.0 spell lists and display hooks were also checked. FojjiCore 4.1.21 and ForeverAuras 1.4.69 remain independent safety sources. Restricted values are never used to guess a player's identity. Keep original warnings active.
+
+Archive SHA-256 `d4bf28fc0af8fc1803056db48870c8a5cea2d3266b5b5a4f51ccae1d38880056`
+
+
+---
+
 ﻿# INTent Raid Tools upstream review - 2026-12-13
 
 Baseline: preview 0.5.6, commit 3ebea59; stable 0.4.3. Local preview verified installed. No live pull validation obtained in this review.
