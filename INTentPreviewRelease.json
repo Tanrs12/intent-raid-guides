@@ -1,12 +1,12 @@
 {
-  "version": "0.5.37",
+  "version": "0.5.38",
   "date": "2026-12-16",
-  "title": "Personal debuff instructions",
+  "title": "Compact raid dispels",
   "changes": [
-    "Show the short action above the spell name under personal debuff icons.",
-    "Personal debuffs get priority in the three icon slots. Hidden durations show no countdown."
+    "Auto mode for raid leaders and players with learned removal spells.",
+    "Optional fixed mouseover grid for user-bound spells."
   ],
-  "status": "Offline preview. For Option 2 enable INTent Raid Tools, BigWigs and BigWigs Forever. DBM, Naowh and Fojji are optional.",
-  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.37-preview.zip",
-  "sha256": "f05783ded502aaa1d615a89b49574895b9dea54deeda26c7043a65a8b23b4d0c"
+  "status": "Offline preview. Live mouseover unverified. Keep native raid frames available.",
+  "download": "https://tanrs12.github.io/intent-raid-guides/INTentRaidTools-0.5.38-preview.zip",
+  "sha256": "2f4c4a5f9910a5f5f9f487ea4de72c19e16c9e95d1fab07a09c76dd013d6fc88"
 }

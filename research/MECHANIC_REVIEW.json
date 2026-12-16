@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "baseline": "0.5.35",
-  "version": "0.5.37",
+  "version": "0.5.38",
   "mechanics": [
     {
       "id": "IRT-3337-1250316-cue-036",

@@ -27,7 +27,7 @@ For instruction edits update MECHANIC_REVIEW.json. Generate the addon and guide 
 Read [current instructions and reasons](CHANGES.md) and [offline evidence](TESTS.md). Use the exact release archive in the root. Run the following from the repository root with Python 3.10 or later.
 
 ~~~sh
-python research/check.py INTentRaidTools-0.5.37-preview.zip
+python research/check.py INTentRaidTools-0.5.38-preview.zip
 python research/generate.py --check
 ~~~
 

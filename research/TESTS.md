@@ -1,3 +1,9 @@
+# 0.5.38 raid dispels
+
+Auto mode checks leadership and known friendly removal spells. Simulated mage, druid, shaman, priest, paladin and warlock pet spells, mixed effects, promotion, blocked fields, preview, removal, 40 fixed unit buttons and combat lockdown. These tests do not exercise Blizzard secure execution, real spell range, immunity or live combat restrictions. Unknown types are skipped. Verify keypress targeting on a friendly raid member outside combat first. Keep native raid frames visible.
+
+The 55,589 historical and 13,494 recent mapped observations retained prior timing scores. Three missed-event patterns, 207 combinations and the 135,000 update stress simulation passed.
+
 # 0.5.37 icon checks
 
 All 49 registered harmful aura IDs across 45 mechanics were exercised in all three modes with readable and unavailable durations. The 294 simulated cases check both action and name. No countdown is drawn for an untimed notice. The three-slot icon row gives personal auras priority. No live client or font-fit verification. The historical 55,589 observations and recent 13,494 observations retained the prior scores.

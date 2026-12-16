@@ -36,3 +36,5 @@
 - IRT-1084-1298437-cue-036 — Onyxia / Ignite Weapon · ZIP and registry checked, live pending.
 
 - IRT-0-0-icons-037 — Personal icon actions in 0.5.37. 294 simulated cases. See [release history](https://github.com/Tanrs12/intent-raid-guides/commits/main/INTentRaidTools-0.5.37-preview.zip).
+
+- IRT-0-0-dispels-038 — Compact leader and known-spell panel with optional fixed mouseover unit buttons. [0.5.38 release](https://github.com/Tanrs12/intent-raid-guides/commits/main/INTentRaidTools-0.5.38-preview.zip). Mock checks passed, live mouseover unverified.

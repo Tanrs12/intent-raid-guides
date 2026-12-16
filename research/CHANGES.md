@@ -1,4 +1,4 @@
-# Instruction changes since 0.5.35 through 0.5.37
+# Instruction changes since 0.5.35 through 0.5.38
 
 Generated from [the mechanic database](MECHANIC_REVIEW.json). Confidence concerns tactics, not live addon delivery.
 
